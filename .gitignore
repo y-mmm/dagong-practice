@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env
+.env.local
+*.log
+*.tsbuildinfo
+.vercel/
+.render/
+work/*
+!work/innovation-question-bank.json

@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: dagong-practice
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npx prisma db push && npm run db:seed && npm run build
+    startCommand: npm run start -- -p $PORT
+    envVars:
+      - key: DATABASE_URL
+        sync: false

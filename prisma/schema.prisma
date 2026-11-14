@@ -1,0 +1,129 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum QuestionKind {
+  WRITING
+  READING
+  KATAKANA
+  MEANING
+}
+
+enum SelectionMode {
+  SINGLE
+  MULTIPLE
+}
+
+model Vocabulary {
+  id        String            @id @default(cuid())
+  lesson    Int
+  surface   String
+  reading   String
+  meaning   String
+  category  String
+  hasKanji  Boolean           @default(false)
+  attempts  PracticeAttempt[]
+  createdAt DateTime          @default(now())
+  updatedAt DateTime          @updatedAt
+
+  @@unique([lesson, surface])
+  @@index([lesson])
+}
+
+model PracticeAttempt {
+  id           String       @id @default(cuid())
+  deviceId     String
+  vocabularyId String
+  questionKind QuestionKind
+  selected     String
+  isCorrect    Boolean
+  attemptedAt  DateTime     @default(now())
+  vocabulary   Vocabulary   @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+
+  @@index([deviceId, attemptedAt])
+  @@index([vocabularyId])
+}
+
+model CourseQuestion {
+  id            String                @id
+  lesson        Int
+  source        String
+  sourceName    String
+  position      Int
+  questionKind  QuestionKind
+  prompt        String
+  stem          String
+  options       Json
+  correctAnswer String
+  focusTerm     String?
+  focusReading  String?
+  focusMeaning  String?
+  attempts      CourseQuestionAttempt[]
+  createdAt     DateTime              @default(now())
+  updatedAt     DateTime              @updatedAt
+
+  @@unique([source, position])
+  @@index([lesson])
+}
+
+model CourseQuestionAttempt {
+  id               String         @id @default(cuid())
+  deviceId         String
+  courseQuestionId String
+  selected         String
+  isCorrect        Boolean
+  attemptedAt      DateTime       @default(now())
+  courseQuestion   CourseQuestion @relation(fields: [courseQuestionId], references: [id], onDelete: Cascade)
+
+  @@index([deviceId, attemptedAt])
+  @@index([courseQuestionId])
+}
+
+model InnovationQuestion {
+  id             String             @id
+  source         String             @default("章节作业")
+  sourceName     String             @default("学习通章节作业")
+  chapter        Int
+  position       Int
+  selectionMode  SelectionMode
+  stem           String
+  options        Json
+  correctAnswers Json
+  attempts       InnovationAttempt[]
+  createdAt      DateTime           @default(now())
+  updatedAt      DateTime           @updatedAt
+
+  @@unique([source, chapter, position])
+  @@index([chapter])
+  @@index([source])
+}
+
+model InnovationAttempt {
+  id           String             @id @default(cuid())
+  deviceId     String
+  questionId   String
+  selected     Json
+  isCorrect    Boolean
+  attemptedAt  DateTime           @default(now())
+  question     InnovationQuestion @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@index([deviceId, attemptedAt])
+  @@index([questionId])
+}
+
+model MistakeDismissal {
+  id          String   @id @default(cuid())
+  deviceId    String
+  scope       String
+  targetId    String
+  targetKind  String   @default("")
+  dismissedAt DateTime @default(now())
+
+  @@unique([deviceId, scope, targetId, targetKind])
+  @@index([deviceId, scope])
+}
