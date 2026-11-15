@@ -50,15 +50,15 @@ function loadImportedInnovationQuestions() {
 }
 
 async function main() {
-  await Promise.all(
-    vocabulary.map((word) =>
-      prisma.vocabulary.upsert({
-        where: { lesson_surface: { lesson: word.lesson, surface: word.surface } },
-        update: word,
-        create: word,
-      })
-    )
-  );
+  // Supabase free-tier session pooler has a small connection limit. 逐条写入可避免
+  // 首次部署时几百个并发 upsert 同时耗尽连接池。
+  for (const word of vocabulary) {
+    await prisma.vocabulary.upsert({
+      where: { lesson_surface: { lesson: word.lesson, surface: word.surface } },
+      update: word,
+      create: word,
+    });
+  }
   // 早期词库中这三项的写法与用户提供的课本不一致。
   // 迁移作答记录后再删除旧词条，避免校正词表时丢失练习记录。
   const corrections = [
@@ -76,17 +76,21 @@ async function main() {
       await prisma.vocabulary.delete({ where: { id: legacy.id } });
     }
   }
-  await Promise.all(chaoxingVocabularyQuestions.map((question) => {
+  for (const question of chaoxingVocabularyQuestions) {
     const data = { ...question, ...chaoxingVocabularyPoints[question.id] };
-    return prisma.courseQuestion.upsert({
-    where: { id: question.id },
-    update: data,
-    create: data,
-  });
-  }));
-  await Promise.all(innovationQuestions.map((question) => prisma.innovationQuestion.upsert({
-    where: { id: question.id }, update: question, create: question,
-  })));
+    await prisma.courseQuestion.upsert({
+      where: { id: question.id },
+      update: data,
+      create: data,
+    });
+  }
+  for (const question of innovationQuestions) {
+    await prisma.innovationQuestion.upsert({
+      where: { id: question.id },
+      update: question,
+      create: question,
+    });
+  }
   const importedQuestions = loadImportedInnovationQuestions();
   const chapterQuestions = await prisma.innovationQuestion.findMany({ where: { source: "章节作业" } });
   const novelImportedQuestions = importedQuestions.filter((candidate) => !chapterQuestions.some((existing) => {
@@ -99,7 +103,13 @@ async function main() {
     return (sameOptions && sharedCorrect && stemSimilarity >= 0.3) || (sharedCorrect && stemSimilarity >= 0.62);
   }));
   await prisma.innovationQuestion.deleteMany({ where: { source: "最新题库", id: { notIn: novelImportedQuestions.map((question) => question.id) } } });
-  await Promise.all(novelImportedQuestions.map((question) => prisma.innovationQuestion.upsert({ where: { id: question.id }, update: question, create: question })));
+  for (const question of novelImportedQuestions) {
+    await prisma.innovationQuestion.upsert({
+      where: { id: question.id },
+      update: question,
+      create: question,
+    });
+  }
   console.log(`题库已写入 ${vocabulary.length} 个词条、${chaoxingVocabularyQuestions.length} 道学习通词汇题和 ${innovationQuestions.length + novelImportedQuestions.length} 道创新方法题（最新题库新增 ${novelImportedQuestions.length} 道，已过滤 ${importedQuestions.length - novelImportedQuestions.length} 道重复题）。`);
 }
 
