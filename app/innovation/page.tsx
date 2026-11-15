@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { deviceProfile } from "@/lib/profile";
 
 type Mode = "SINGLE" | "MULTIPLE";
 type View = "practice" | "mistakes";
@@ -10,15 +11,6 @@ type Mistake = { id: string; targetId: string; source: string; chapter: number; 
 
 const chapters = Array.from({ length: 12 }, (_, index) => index + 1);
 const letters = ["A", "B", "C", "D", "E", "F"];
-
-function deviceKey() {
-  const key = "innovation-practice-device";
-  const saved = window.localStorage.getItem(key);
-  if (saved) return saved;
-  const value = crypto.randomUUID();
-  window.localStorage.setItem(key, value);
-  return value;
-}
 
 export default function InnovationPage() {
   const [view, setView] = useState<View>("practice");
@@ -37,7 +29,7 @@ export default function InnovationPage() {
   const [correct, setCorrect] = useState(0);
   const [finished, setFinished] = useState(false);
   const [available, setAvailable] = useState<number | null>(null);
-  const deviceId = useMemo(() => (typeof window === "undefined" ? "" : deviceKey()), []);
+  const deviceId = useMemo(() => (typeof window === "undefined" ? "" : deviceProfile("innovation-practice-device")), []);
   const current = questions[index];
   const practicing = questions.length > 0 && !finished;
 

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { deviceProfile } from "@/lib/profile";
 
 type Kind = "WRITING" | "READING" | "KATAKANA";
 type View = "home" | "list" | "overview" | "mistakes";
@@ -18,15 +19,6 @@ const modes: { key: Kind; title: string; detail: string }[] = [
   { key: "WRITING", title: "平假名 → 汉字", detail: "看读音，选择汉字" },
   { key: "KATAKANA", title: "片假名习题", detail: "片假名与情境填空" },
 ];
-
-function deviceKey() {
-  const key = "zongri-practice-device";
-  const saved = window.localStorage.getItem(key);
-  if (saved) return saved;
-  const value = crypto.randomUUID();
-  window.localStorage.setItem(key, value);
-  return value;
-}
 
 export default function Home() {
   const [view, setView] = useState<View>("home");
@@ -54,7 +46,7 @@ export default function Home() {
   const [message, setMessage] = useState<string | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
   const [finished, setFinished] = useState(false);
-  const deviceId = useMemo(() => (typeof window === "undefined" ? "" : deviceKey()), []);
+  const deviceId = useMemo(() => (typeof window === "undefined" ? "" : deviceProfile("zongri-practice-device")), []);
 
   const refreshOverview = async () => {
     try {
