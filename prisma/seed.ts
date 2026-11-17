@@ -62,9 +62,9 @@ async function main() {
   // 早期词库中这三项的写法与用户提供的课本不一致。
   // 迁移作答记录后再删除旧词条，避免校正词表时丢失练习记录。
   const corrections = [
-    { lesson: 44, from: "倍", to: "一倍" },
-    { lesson: 45, from: "位", to: "一位" },
-    { lesson: 46, from: "帰って来ます", to: "帰ってきます" },
+    { lesson: 44, from: "一倍", to: "倍" },
+    { lesson: 45, from: "一位", to: "位" },
+    { lesson: 46, from: "帰ってきます", to: "帰って来ます" },
   ];
   for (const correction of corrections) {
     const [legacy, canonical] = await Promise.all([
