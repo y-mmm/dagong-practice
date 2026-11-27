@@ -12,6 +12,7 @@ import { lesson48Grammar } from "../data/grammar-lesson48";
 import { lesson49Grammar } from "../data/grammar-lesson49";
 import { lesson50Grammar } from "../data/grammar-lesson50";
 import { grammarHomework } from "../data/grammar-homework";
+import { reviewQuestions } from "../data/grammar-review";
 
 const prisma = new PrismaClient();
 
@@ -58,6 +59,11 @@ function loadImportedInnovationQuestions() {
 }
 
 async function main() {
+  for (const [sourceIndex, group] of reviewQuestions.entries()) for (const [number, stem, options, correctAnswer] of group.questions) {
+    const source = `grammar-review-${sourceIndex}`;
+    const data = { id: `${source}-${number}`, lesson: 0, source, sourceName: `学习通 · ${group.source}`, position: number, questionKind: "MEANING" as const, prompt: "请选择一个最合适的答案。", stem, options, correctAnswer };
+    await prisma.courseQuestion.upsert({ where: { id: data.id }, update: data, create: data });
+  }
   const grammarLessons = [lesson44Grammar, lesson45Grammar, lesson46Grammar.filter(q => !('needsReview' in q && q.needsReview)), lesson47Grammar, lesson48Grammar, lesson49Grammar, lesson50Grammar];
   for (const [index, questions] of grammarLessons.entries()) for (const q of questions) {
     const lesson = index + 44;

@@ -22,7 +22,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({
       isCorrect,
       correctAnswer: question.correctAnswer,
-      explanation: `${question.sourceName} · 第 ${question.lesson} 课 · 第 ${question.position} 题`,
+      explanation: `${question.sourceName} · ${question.lesson === 0 ? "综合复习" : `第 ${question.lesson} 课`} · 第 ${question.position} 题`,
     });
   }
 
