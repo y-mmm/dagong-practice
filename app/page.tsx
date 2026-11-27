@@ -138,6 +138,7 @@ export default function Home() {
           <button className="subject-link" onClick={() => navigate("home")}>综合日语3</button>
           <div className="subject-subnav">
             <button className={view === "home" ? "nav-item active" : "nav-item"} onClick={() => navigate("home")}>单词练习</button>
+            <a className="nav-item" href="/grammar">语法练习</a>
             <button className={view === "list" ? "nav-item active" : "nav-item"} onClick={() => navigate("list")}>单词表</button>
             <button className={view === "overview" ? "nav-item active" : "nav-item"} onClick={() => navigate("overview")}>题目总览</button>
             <button className={view === "mistakes" ? "nav-item active" : "nav-item"} onClick={() => navigate("mistakes")}>错题本{overview && overview.mistakes > 0 ? ` · ${overview.mistakes}` : ""}</button>

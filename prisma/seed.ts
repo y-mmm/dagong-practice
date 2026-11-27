@@ -4,6 +4,13 @@ import path from "node:path";
 import { vocabulary } from "../data/vocabulary";
 import { chaoxingVocabularyPoints, chaoxingVocabularyQuestions } from "../data/chaoxing-vocabulary-questions";
 import { innovationQuestions } from "../data/innovation-questions";
+import { lesson44Grammar } from "../data/grammar-lesson44";
+import { lesson45Grammar } from "../data/grammar-lesson45";
+import { lesson46Grammar } from "../data/grammar-lesson46";
+import { lesson47Grammar } from "../data/grammar-lesson47";
+import { lesson48Grammar } from "../data/grammar-lesson48";
+import { lesson49Grammar } from "../data/grammar-lesson49";
+import { lesson50Grammar } from "../data/grammar-lesson50";
 
 const prisma = new PrismaClient();
 
@@ -50,6 +57,12 @@ function loadImportedInnovationQuestions() {
 }
 
 async function main() {
+  const grammarLessons = [lesson44Grammar, lesson45Grammar, lesson46Grammar.filter(q => !('needsReview' in q && q.needsReview)), lesson47Grammar, lesson48Grammar, lesson49Grammar, lesson50Grammar];
+  for (const [index, questions] of grammarLessons.entries()) for (const q of questions) {
+    const lesson = index + 44;
+    const data = { id: `grammar-${lesson}-${q.number}`, lesson, source: `grammar-${lesson}`, sourceName: "学习通语法小测", position: q.number, questionKind: "MEANING" as const, prompt: "请选择一个最合适的答案。", stem: q.stem, options: q.options, correctAnswer: q.answer };
+    await prisma.courseQuestion.upsert({ where: { id: data.id }, update: data, create: data });
+  }
   // Supabase free-tier session pooler has a small connection limit. 逐条写入可避免
   // 首次部署时几百个并发 upsert 同时耗尽连接池。
   for (const word of vocabulary) {
