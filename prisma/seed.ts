@@ -13,6 +13,7 @@ import { lesson49Grammar } from "../data/grammar-lesson49";
 import { lesson50Grammar } from "../data/grammar-lesson50";
 import { grammarHomework } from "../data/grammar-homework";
 import { reviewQuestions } from "../data/grammar-review";
+import { extraReviewQuestions } from "../data/grammar-review-extra";
 
 const prisma = new PrismaClient();
 
@@ -59,9 +60,13 @@ function loadImportedInnovationQuestions() {
 }
 
 async function main() {
-  for (const [sourceIndex, group] of reviewQuestions.entries()) for (const [number, stem, options, correctAnswer] of group.questions) {
+  for (const group of [...reviewQuestions, ...extraReviewQuestions]) for (const [number, stem, options, correctAnswer] of group.questions) {
+    const sourceIndex = ({ "総復習": 0, "復習L": 1, "復習K": 2, "復習J": 3 } as Record<string, number>)[group.source];
+    if (sourceIndex === undefined) throw new Error(`Unknown review source: ${group.source}`);
     const source = `grammar-review-${sourceIndex}`;
-    const data = { id: `${source}-${number}`, lesson: 0, source, sourceName: `学习通 · ${group.source}`, position: number, questionKind: "MEANING" as const, prompt: "请选择一个最合适的答案。", stem, options, correctAnswer };
+    const adapted = (group.source === "復習K" && number <= 41) || (group.source === "復習L" && number <= 21) || (group.source === "復習J" && number <= 35) || (group.source === "総復習" && number > 26);
+    const position = group.source === "総復習" && number >= 100 ? Math.floor(number / 10) : number;
+    const data = { id: `${source}-${number}`, lesson: 0, source, sourceName: `学习通 · ${group.source}${adapted ? "（改编）" : ""}`, position, questionKind: "MEANING" as const, prompt: "请选择一个最合适的答案。", stem, options, correctAnswer };
     await prisma.courseQuestion.upsert({ where: { id: data.id }, update: data, create: data });
   }
   const grammarLessons = [lesson44Grammar, lesson45Grammar, lesson46Grammar.filter(q => !('needsReview' in q && q.needsReview)), lesson47Grammar, lesson48Grammar, lesson49Grammar, lesson50Grammar];
