@@ -83,6 +83,7 @@ export default function Home() {
     } catch (error) { setMessage(error instanceof Error ? error.message : "删除错题失败。"); }
   };
   useEffect(() => { void refreshOverview(); }, []);
+  useEffect(() => { const requested = new URLSearchParams(window.location.search).get('view'); if (requested === 'list' || requested === 'overview' || requested === 'mistakes') setView(requested); }, []);
   useEffect(() => { if (view !== "home") void loadVocabulary(); }, [view]);
   useEffect(() => { if (view === "mistakes") void loadMistakes(); }, [view]);
 
@@ -134,14 +135,17 @@ export default function Home() {
       <button className="brand" onClick={() => navigate("home")}>大工刷题</button>
       <nav aria-label="科目导航">
         <p className="nav-caption">科目</p>
-        <div className="subject-group active">
+        <div className="subject-group active japanese-group">
           <button className="subject-link" onClick={() => navigate("home")}>综合日语3</button>
           <div className="subject-subnav">
+            <p className="nav-section-label">单词</p>
             <button className={view === "home" ? "nav-item active" : "nav-item"} onClick={() => navigate("home")}>单词练习</button>
-            <a className="nav-item" href="/grammar">语法练习</a>
             <button className={view === "list" ? "nav-item active" : "nav-item"} onClick={() => navigate("list")}>单词表</button>
-            <button className={view === "overview" ? "nav-item active" : "nav-item"} onClick={() => navigate("overview")}>题目总览</button>
-            <button className={view === "mistakes" ? "nav-item active" : "nav-item"} onClick={() => navigate("mistakes")}>错题本{overview && overview.mistakes > 0 ? ` · ${overview.mistakes}` : ""}</button>
+            <button className={view === "overview" ? "nav-item active" : "nav-item"} onClick={() => navigate("overview")}>单词题目总览</button>
+            <button className={view === "mistakes" ? "nav-item active" : "nav-item"} onClick={() => navigate("mistakes")}>单词错题本</button>
+            <p className="nav-section-label">语法</p>
+            <a className="nav-item" href="/grammar">语法练习</a>
+            <a className="nav-item" href="/grammar?view=mistakes">语法错题本</a>
           </div>
         </div>
         <a className="subject-link" href="/innovation">创造性思维与创新方法</a>

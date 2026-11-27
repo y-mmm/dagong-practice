@@ -14,6 +14,7 @@ function automaticQuestion(word: { surface: string; reading: string }, kind: str
 
 export async function GET(request: NextRequest) {
   const deviceId = request.nextUrl.searchParams.get("deviceId");
+  const grammarOnly = request.nextUrl.searchParams.get("category") === "grammar";
   if (!deviceId) return NextResponse.json({ items: [] });
   const [history, courseHistory, dismissals] = await Promise.all([
     prisma.practiceAttempt.findMany({ where: { deviceId }, orderBy: { attemptedAt: "desc" }, include: { vocabulary: true } }),
@@ -37,10 +38,10 @@ export async function GET(request: NextRequest) {
     const current = courseWrong.get(attempt.courseQuestionId);
     courseWrong.set(attempt.courseQuestionId, { attempt: current?.attempt ?? attempt, wrongCount: (current?.wrongCount ?? 0) + 1 });
   }
-  const courseItems = [...courseWrong.values()].filter(({ attempt }) => !dismissed.has(key("course", attempt.courseQuestionId))).map(({ attempt, wrongCount }) => ({
+  const courseItems = [...courseWrong.values()].filter(({ attempt }) => attempt.courseQuestionId.startsWith("grammar-") === grammarOnly && !dismissed.has(key("course", attempt.courseQuestionId))).map(({ attempt, wrongCount }) => ({
     id: key("course", attempt.courseQuestionId), scope: "course", targetId: attempt.courseQuestionId, targetKind: "", lesson: attempt.courseQuestion.lesson, kindLabel: `${kindLabel[attempt.courseQuestion.questionKind]} · 学习通小测`, prompt: attempt.courseQuestion.prompt, stem: attempt.courseQuestion.stem, options: attempt.courseQuestion.options as string[], selected: attempt.selected, correctAnswer: attempt.courseQuestion.correctAnswer, wrongCount, attemptedAt: attempt.attemptedAt,
   }));
-  return NextResponse.json({ items: [...courseItems, ...vocabularyItems].sort((a, b) => b.attemptedAt.getTime() - a.attemptedAt.getTime()) });
+  return NextResponse.json({ items: [...courseItems, ...(grammarOnly ? [] : vocabularyItems)].sort((a, b) => b.attemptedAt.getTime() - a.attemptedAt.getTime()) });
 }
 
 export async function DELETE(request: NextRequest) {

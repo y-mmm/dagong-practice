@@ -81,6 +81,7 @@ button.subject-link { cursor:pointer; }
 .subject-link.active, .subject-group.active > .subject-link { background:var(--soft); color:var(--navy-deep); }
 .subject-subnav { display:grid; gap:2px; margin:2px 0 7px 12px; padding-left:10px; border-left:1px solid var(--line); }
 .subject-subnav .nav-item { padding:8px 10px; font-size:14px; }
+.nav-section-label { margin:12px 10px 2px; color:var(--muted); font-size:12px; font-weight:700; }
 .nav-item { width:100%; padding:11px 12px; border:0; border-radius:10px; background:transparent; color:#536173; font-size:15px; text-align:left; }
 .nav-item:hover { background:#f0f4f6; color:var(--navy-deep); }
 .nav-item.active { background:var(--soft); color:var(--navy-deep); font-weight:700; }
@@ -144,6 +145,8 @@ td:nth-child(2), td:nth-child(3) { font-family:"Yu Mincho", "Noto Serif JP", ser
   .subject-group { display:flex; align-items:center; flex:none; gap:5px; }
   .subject-group.active > .subject-link { display:none; }
   .subject-group.active::before { content:"创新方法"; flex:none; padding:8px 10px; border-radius:10px; background:var(--soft); color:var(--navy-deep); font-size:13px; font-weight:700; line-height:1.3; }
+  .subject-group.japanese-group.active::before { content:"综合日语3"; }
+  .nav-section-label { display:none; }
   .subject-subnav { display:flex; gap:3px; margin:0; padding:0; border-left:0; }
   .subject-subnav .nav-item { flex:none; width:auto; min-width:max-content; padding:8px 10px; font-size:13px; }
   .workspace { width:min(100% - 24px, 900px); padding:16px 0 32px; }
