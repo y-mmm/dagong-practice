@@ -1,6 +1,12 @@
 // 学习通已完成作业：原始填空及官方认可答案，尚未生成选择题。
 // answers 按空位排列；每个空位中的数组列出平台认可的写法。
 export const grammarHomework = [
+  { lesson: 44, source: "第44课助词填空", number: 1, stem: "いくら好きでも、飲みすぎると、体（　）悪いですよ。", answers: [["に"]] },
+  { lesson: 44, source: "第44课助词填空", number: 2, stem: "私は今日本の会社（　）働いています。国の会社（　）どちらが働きやすい（　）、時々聞かれますが、ちょっと答えにくいです。", answers: [["で"], ["と"], ["か"]] },
+  { lesson: 44, source: "第44课助词填空", number: 3, stem: "晩ご飯はカレーライス（　）しようと思います。", answers: [["に"]] },
+  { lesson: 44, source: "第44课助词填空", number: 4, stem: "髪（　）もう少し短くしたいです。", answers: [["を"]] },
+  { lesson: 44, source: "第44课助词填空", number: 5, stem: "赤ちゃん（　）寝ていますから、テレビの音（　）小さくしてください。", answers: [["が"], ["を"]] },
+  { lesson: 44, source: "第44课助词填空", number: 6, stem: "昨日、テニス（　）しすぎたので、今日は体（　）痛いです。", answers: [["を"], ["が"]] },
   { lesson: 45, source: "第45课助词填空", number: 1, stem: "コピー機（　）故障した場合は、この番号（　）電話してください。", answers: [["が"], ["に"]] },
   { lesson: 45, source: "第45课助词填空", number: 2, stem: "途中（　）コピーをやめたい場合は、ここ（　）押します。", answers: [["で"], ["を"]] },
   { lesson: 45, source: "第45课助词填空", number: 3, stem: "海外旅行（　）場合は、現金（　）持って行かないほうがいいです。", answers: [["の"], ["で", "を"]], needsReview: true },

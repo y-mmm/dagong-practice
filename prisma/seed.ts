@@ -11,6 +11,7 @@ import { lesson47Grammar } from "../data/grammar-lesson47";
 import { lesson48Grammar } from "../data/grammar-lesson48";
 import { lesson49Grammar } from "../data/grammar-lesson49";
 import { lesson50Grammar } from "../data/grammar-lesson50";
+import { grammarHomework } from "../data/grammar-homework";
 
 const prisma = new PrismaClient();
 
@@ -61,6 +62,15 @@ async function main() {
   for (const [index, questions] of grammarLessons.entries()) for (const q of questions) {
     const lesson = index + 44;
     const data = { id: `grammar-${lesson}-${q.number}`, lesson, source: `grammar-${lesson}`, sourceName: "学习通语法小测", position: q.number, questionKind: "MEANING" as const, prompt: "请选择一个最合适的答案。", stem: q.stem, options: q.options, correctAnswer: q.answer };
+    await prisma.courseQuestion.upsert({ where: { id: data.id }, update: data, create: data });
+  }
+  for (const q of grammarHomework) {
+    // Each option fills every blank in order. The incorrect choices deliberately
+    // use non-particle forms, so accepted particle alternatives are never distractors.
+    const chosen = q.answers.map((variants, i) => q.lesson === 45 && q.number === 3 && i === 1 ? "を" : variants[0]);
+    const correctAnswer = chosen.join(" / ");
+    const options = [correctAnswer, ...["です", "ます", "でした"].map(wrong => [wrong, ...chosen.slice(1)].join(" / "))];
+    const data = { id: `grammar-homework-${q.lesson}-${q.number}`, lesson: q.lesson, source: `grammar-homework-${q.lesson}`, sourceName: `学习通 · ${q.source}`, position: q.number, questionKind: "MEANING" as const, prompt: "按顺序选择填入各空的答案。", stem: q.stem, options, correctAnswer };
     await prisma.courseQuestion.upsert({ where: { id: data.id }, update: data, create: data });
   }
   // Supabase free-tier session pooler has a small connection limit. 逐条写入可避免
