@@ -2,11 +2,13 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { deviceProfile } from "@/lib/profile";
+import { ResumeDialog, usePracticeSession } from "@/lib/practice-session";
 
 type Mode = "SINGLE" | "MULTIPLE";
 type View = "practice" | "mistakes";
 type Question = { id: string; source: string; sourceName: string; chapter: number; position: number; selectionMode: Mode; stem: string; options: string[] };
 type Feedback = { isCorrect: boolean; correctAnswers: string[]; explanation: string };
+type PracticeSession = { questions: Question[]; index: number; selected: string[]; feedback: Feedback | null; correct: number; available: number | null };
 type Mistake = { id: string; targetId: string; source: string; chapter: number; position: number; selectionMode: Mode; stem: string; options: string[]; selected: string[]; correctAnswers: string[]; wrongCount: number };
 
 const chapters = Array.from({ length: 12 }, (_, index) => index + 1);
@@ -29,6 +31,7 @@ export default function InnovationPage() {
   const [correct, setCorrect] = useState(0);
   const [finished, setFinished] = useState(false);
   const [available, setAvailable] = useState<number | null>(null);
+  const session = usePracticeSession<PracticeSession>("dagong-innovation-session", questions.length && !finished ? { questions, index, selected, feedback, correct, available } : null);
   const deviceId = useMemo(() => (typeof window === "undefined" ? "" : deviceProfile("innovation-practice-device")), []);
   const current = questions[index];
   const practicing = questions.length > 0 && !finished;
@@ -56,6 +59,7 @@ export default function InnovationPage() {
   useEffect(() => { if (view === "mistakes") void loadMistakes(); }, [view]);
 
   const navigate = (next: View) => {
+    if (next === "practice" && view !== "practice") session.offer();
     setView(next); setQuestions([]); setFinished(false); setFeedback(null); setMessage(null);
   };
   const toggleChapter = (chapter: number) => setSelectedChapters((items) => items.includes(chapter) ? items.filter((item) => item !== chapter) : [...items, chapter]);
@@ -94,7 +98,7 @@ export default function InnovationPage() {
     }
   };
   const next = () => {
-    if (index + 1 >= questions.length) { setFinished(true); return; }
+    if (index + 1 >= questions.length) { session.discard(); setFinished(true); return; }
     setIndex((value) => value + 1); setSelected([]); setFeedback(null);
   };
 
@@ -121,6 +125,7 @@ export default function InnovationPage() {
       {view === "practice" && finished && <section className="result"><p className="section-kicker">本次练习完成</p><h2>{correct} <span>/ {questions.length}</span></h2><p>正确率 {questions.length ? Math.round((correct / questions.length) * 100) : 0}%</p><button className="primary" onClick={() => { setQuestions([]); setFinished(false); }}>返回开始</button></section>}
       {view === "mistakes" && <InnovationMistakeBook loading={mistakesLoading} items={mistakes} chapter={mistakeChapter} setChapter={setMistakeChapter} count={count} setCount={setCount} all={all} setAll={setAll} loadingPractice={loading} onDelete={removeMistake} onPractice={() => { const scope = mistakeChapter === "all" ? selectedChapters : [mistakeChapter]; if (mistakeChapter !== "all") setSelectedChapters(scope); void start(true, scope); }} />}
     </main>
+    {session.pending && <ResumeDialog onDiscard={session.discard} onResume={() => { const saved = session.pending; if (saved && Array.isArray(saved.questions) && saved.questions.length && Number.isInteger(saved.index) && saved.index >= 0 && saved.index < saved.questions.length) { setQuestions(saved.questions); setIndex(saved.index); setSelected(saved.selected); setFeedback(saved.feedback); setCorrect(saved.correct); setAvailable(saved.available); setFinished(false); setView("practice"); } session.resume(); }} />}
   </div>;
 }
 

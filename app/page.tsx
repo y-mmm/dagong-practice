@@ -2,12 +2,14 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { deviceProfile } from "@/lib/profile";
+import { ResumeDialog, usePracticeSession } from "@/lib/practice-session";
 
 type Kind = "WRITING" | "READING" | "KATAKANA";
 type View = "home" | "list" | "overview" | "mistakes";
 type Question = { vocabularyId?: string; courseQuestionId?: string; source: "AUTO" | "COURSE"; lesson: number; kind: Kind; prompt: string; stem: string; options: string[] };
 type Overview = { total: number; covered: number; attempts: number; correct: number; mistakes: number };
 type Feedback = { isCorrect: boolean; correctAnswer: string; explanation: string };
+type PracticeSession = { questions: Question[]; index: number; choice: string | null; feedback: Feedback | null; correctCount: number };
 type Vocabulary = { id: string; lesson: number; surface: string; reading: string; meaning: string; category: string; questionTypes: { writing: boolean; reading: boolean; katakana: boolean } };
 type CoursePoint = { id: string; lesson: number; position: number; focusTerm: string; focusReading: string; focusMeaning: string };
 type Mistake = { id: string; scope: "vocabulary" | "course"; targetId: string; targetKind: string; lesson: number; kindLabel: string; prompt: string; stem: string; options: string[] | null; selected: string; correctAnswer: string; wrongCount: number; attemptedAt: string };
@@ -46,6 +48,7 @@ export default function Home() {
   const [message, setMessage] = useState<string | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
   const [finished, setFinished] = useState(false);
+  const session = usePracticeSession<PracticeSession>("dagong-vocabulary-session", questions.length && !finished ? { questions, index, choice, feedback, correctCount } : null);
   const deviceId = useMemo(() => (typeof window === "undefined" ? "" : deviceProfile("zongri-practice-device")), []);
 
   const refreshOverview = async () => {
@@ -87,7 +90,7 @@ export default function Home() {
   useEffect(() => { if (view !== "home") void loadVocabulary(); }, [view]);
   useEffect(() => { if (view === "mistakes") void loadMistakes(); }, [view]);
 
-  const navigate = (next: View) => { setView(next); setQuestions([]); setFinished(false); setMessage(null); };
+  const navigate = (next: View) => { if (next === "home" && view !== "home") session.offer(); setView(next); setQuestions([]); setFinished(false); setMessage(null); };
   const toggleLesson = (lesson: number) => setSelectedLessons((current) => current.includes(lesson) ? current.filter((item) => item !== lesson) : [...current, lesson]);
   const toggleKind = (kind: Kind) => setSelectedKinds((current) => current.includes(kind) ? current.filter((item) => item !== kind) : [...current, kind]);
   const start = async ({ lessonsScope = selectedLessons, kindsScope = selectedKinds, onlyMistakes = mistakesOnly, requestedCount = questionCount, practiceAll = allPractice, returnToHome = false }: { lessonsScope?: number[]; kindsScope?: Kind[]; onlyMistakes?: boolean; requestedCount?: string; practiceAll?: boolean; returnToHome?: boolean } = {}) => {
@@ -114,7 +117,7 @@ export default function Home() {
     } catch (error) { setMessage(error instanceof Error ? error.message : "提交失败。"); setChoice(null); }
   };
   const next = () => {
-    if (index + 1 >= questions.length) { setFinished(true); return; }
+    if (index + 1 >= questions.length) { session.discard(); setFinished(true); return; }
     setIndex((value) => value + 1); setChoice(null); setFeedback(null);
   };
 
@@ -145,6 +148,7 @@ export default function Home() {
             <button className={view === "mistakes" ? "nav-item active" : "nav-item"} onClick={() => navigate("mistakes")}>单词错题本</button>
             <p className="nav-section-label">语法</p>
             <a className="nav-item" href="/grammar">语法练习</a>
+            <a className="nav-item" href="/grammar?view=overview">语法题目总览</a>
             <a className="nav-item" href="/grammar?view=mistakes">语法错题本</a>
           </div>
         </div>
@@ -172,6 +176,7 @@ export default function Home() {
       {view === "overview" && <section className="catalog"><div className="summary-grid"><div><strong>{vocabulary.length}</strong><span>词条</span></div><div><strong>{totalQuestions + 40}</strong><span>题目</span></div><div><strong>40</strong><span>学习通词汇题</span></div><div><strong>{typeCount("reading")}</strong><span>汉字 → 平假名</span></div><div><strong>{typeCount("writing")}</strong><span>平假名 → 汉字</span></div><div><strong>{typeCount("katakana")}</strong><span>片假名题</span></div></div><Catalog title="题目明细（课后生词自动题）" loading={catalogLoading} items={questionItems} lesson={catalogLesson} setLesson={setCatalogLesson} showTypes /></section>}
       {view === "mistakes" && <MistakeBook loading={mistakesLoading} items={mistakes} lesson={mistakeLesson} setLesson={setMistakeLesson} count={mistakeQuestionCount} setCount={setMistakeQuestionCount} all={mistakeAllPractice} setAll={setMistakeAllPractice} loadingPractice={loading} onDelete={removeMistake} onPractice={() => { const scope = mistakeLesson === "all" ? lessons : [mistakeLesson]; setSelectedLessons(scope); void start({ lessonsScope: scope, onlyMistakes: true, requestedCount: mistakeQuestionCount, practiceAll: mistakeAllPractice, returnToHome: true }); }} />}
     </main>
+    {session.pending && <ResumeDialog onDiscard={session.discard} onResume={() => { const saved = session.pending; if (saved && Array.isArray(saved.questions) && saved.questions.length && Number.isInteger(saved.index) && saved.index >= 0 && saved.index < saved.questions.length) { setQuestions(saved.questions); setIndex(saved.index); setChoice(saved.choice); setFeedback(saved.feedback); setCorrectCount(saved.correctCount); setFinished(false); setView("home"); } session.resume(); }} />}
   </div>;
 }
 
