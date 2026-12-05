@@ -7,7 +7,7 @@ export async function GET(request: NextRequest) {
   const deviceId = request.nextUrl.searchParams.get("deviceId");
   if (!deviceId) return NextResponse.json({ items: [] });
   const [attempts, dismissals] = await Promise.all([
-    prisma.innovationAttempt.findMany({ where: { deviceId }, orderBy: { attemptedAt: "desc" }, include: { question: true } }),
+    prisma.innovationAttempt.findMany({ where: { deviceId, question: { source: { not: "马原题库" } } }, orderBy: { attemptedAt: "desc" }, include: { question: true } }),
     prisma.mistakeDismissal.findMany({ where: { deviceId, scope: "innovation" } }),
   ]);
   const dismissed = new Set(dismissals.map((item) => item.targetId));

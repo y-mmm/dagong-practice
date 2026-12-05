@@ -153,7 +153,7 @@ export default function Home() {
           </div>
         </div>
         <a className="subject-link" href="/innovation">创造性思维与创新方法</a>
-      </nav>
+      <a className="subject-link" href="/mayuan">马克思主义基本原理</a></nav>
     </aside>
     <main className="workspace">
       <header className="topbar"><div><p className="eyebrow">综合日语3 · 单词</p><h1>{view === "list" ? "单词表" : view === "overview" ? "题目总览" : view === "mistakes" ? "错题本" : "单词刷题"}</h1></div>{overview && <p className="coverage">已练 <strong>{overview.covered}</strong> / {overview.total} 词</p>}</header>

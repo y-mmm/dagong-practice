@@ -145,6 +145,11 @@ async function main() {
       create: question,
     });
   }
+  const mayuanQuestions = JSON.parse(readFileSync("data/mayuan-bank.json", "utf8")) as Array<{id:string;chapter:number;position:number;selectionMode:"SINGLE"|"MULTIPLE";stem:string;options:string[];correctAnswers:string[];sourceName:string}>;
+  for (const q of mayuanQuestions) {
+    const data = {...q, source: "马原题库"};
+    await prisma.innovationQuestion.upsert({where:{id:q.id},update:data,create:data});
+  }
   console.log(`题库已写入 ${vocabulary.length} 个词条、${chaoxingVocabularyQuestions.length} 道学习通词汇题和 ${innovationQuestions.length + novelImportedQuestions.length} 道创新方法题（最新题库新增 ${novelImportedQuestions.length} 道，已过滤 ${importedQuestions.length - novelImportedQuestions.length} 道重复题）。`);
 }
 

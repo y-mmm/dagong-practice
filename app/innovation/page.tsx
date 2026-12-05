@@ -115,7 +115,7 @@ export default function InnovationPage() {
             <button className={view === "mistakes" ? "nav-item active" : "nav-item"} onClick={() => navigate("mistakes")}>错题本{mistakes.length ? ` · ${mistakes.length}` : ""}</button>
           </div>
         </div>
-      </nav>
+      <a className="subject-link" href="/mayuan">马克思主义基本原理</a></nav>
     </aside>
     <main className="workspace">
       <header className="topbar"><div><p className="eyebrow">创造性思维与创新方法</p><h1>{view === "mistakes" ? "错题本" : "章节刷题"}</h1></div><p className="coverage">{available ? <>当前范围 <strong>{available}</strong> 题</> : "章节作业 + 最新题库"}</p></header>

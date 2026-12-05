@@ -14,7 +14,7 @@ export async function GET(request: NextRequest) {
   const mistakesOnly = params.get("mistakes") === "1";
   if (!selectedChapters.length) return NextResponse.json({ error: "请至少选择一个章节。" }, { status: 400 });
 
-  const allQuestions = await prisma.innovationQuestion.findMany({ where: { chapter: { in: selectedChapters } }, orderBy: [{ chapter: "asc" }, { source: "asc" }, { position: "asc" }] });
+  const allQuestions = await prisma.innovationQuestion.findMany({ where: { source: { not: "马原题库" }, chapter: { in: selectedChapters } }, orderBy: [{ chapter: "asc" }, { source: "asc" }, { position: "asc" }] });
   const [history, dismissals] = deviceId ? await Promise.all([
     prisma.innovationAttempt.findMany({ where: { deviceId }, orderBy: { attemptedAt: "desc" }, select: { questionId: true, isCorrect: true } }),
     prisma.mistakeDismissal.findMany({ where: { deviceId, scope: "innovation" }, select: { targetId: true } }),

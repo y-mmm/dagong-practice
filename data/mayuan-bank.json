@@ -1,0 +1,6888 @@
+[
+  {
+    "id": "mayuan-0-single-1",
+    "chapter": 0,
+    "position": 1,
+    "selectionMode": "SINGLE",
+    "stem": "狭义的马克思主义是指：（）",
+    "options": [
+      "马克思恩格斯创立的基本理论基本观点和学说的体系",
+      "列宁主义",
+      "毛泽东思想",
+      "邓小平理论"
+    ],
+    "correctAnswers": [
+      "马克思恩格斯创立的基本理论基本观点和学说的体系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-2",
+    "chapter": 0,
+    "position": 2,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义产生的客观条件是：（）",
+    "options": [
+      "无产阶级作为独立的政治力量登上历史舞台",
+      "马克思恩格斯完成了世界观和阶级立场的转变",
+      "马克思恩格斯汲取了人类文明的优秀成果",
+      "资本主义社会的相当发展和基本矛盾的显现"
+    ],
+    "correctAnswers": [
+      "资本主义社会的相当发展和基本矛盾的显现"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-3",
+    "chapter": 0,
+    "position": 3,
+    "selectionMode": "SINGLE",
+    "stem": "第一次工业革命的内容是：（）",
+    "options": [
+      "机器大工业取代工场手工业",
+      "提高社会劳动生产率",
+      "促进资本主义社会生产力的发展",
+      "推动资本主义进入新的阶段"
+    ],
+    "correctAnswers": [
+      "机器大工业取代工场手工业"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-4",
+    "chapter": 0,
+    "position": 4,
+    "selectionMode": "SINGLE",
+    "stem": "在马克思恩格斯创立的理论体系中，被列宁称为“科学思想中的最大成果”的是：（）",
+    "options": [
+      "马克思主义哲学",
+      "马克思主义政治经济学",
+      "科学社会主义",
+      "剩余价值学说"
+    ],
+    "correctAnswers": [
+      "马克思主义哲学"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-5",
+    "chapter": 0,
+    "position": 5,
+    "selectionMode": "SINGLE",
+    "stem": "早期无产阶级反对资产阶级的斗争具有自发性，导致这种自发性的根本原因是：（）",
+    "options": [
+      "人工捣毁机器烧毁厂房",
+      "工人要求改善工作条件提高待遇",
+      "资本家剥削压迫工人日益深重和残酷",
+      "缺乏科学理论和无产阶级政党的领导"
+    ],
+    "correctAnswers": [
+      "缺乏科学理论和无产阶级政党的领导"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-6",
+    "chapter": 0,
+    "position": 6,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义哲学吸取的黑格尔哲学中的“合理内核”是：（）",
+    "options": [
+      "唯物主义思想",
+      "辩证法思想",
+      "可知论思想",
+      "认识论思想"
+    ],
+    "correctAnswers": [
+      "辩证法思想"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-7",
+    "chapter": 0,
+    "position": 7,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义哲学吸取的费尔马哈哲学中的“基本内核”是：（）",
+    "options": [
+      "唯物主义思想",
+      "辩证法思想",
+      "可知论思想",
+      "认识论思想"
+    ],
+    "correctAnswers": [
+      "唯物主义思想"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-8",
+    "chapter": 0,
+    "position": 8,
+    "selectionMode": "SINGLE",
+    "stem": "马克思从资产阶级古典政治经济学家那里继承的最重要的思想是：（）",
+    "options": [
+      "劳动价值论",
+      "剩余价值学说",
+      "唯物论",
+      "辩证法"
+    ],
+    "correctAnswers": [
+      "劳动价值论"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-9",
+    "chapter": 0,
+    "position": 9,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义最根本的世界观和方法论是：（）",
+    "options": [
+      "辩证唯物主义与历史唯物主义",
+      "唯物主义和辩证法",
+      "剩余价值学说和劳动价值论",
+      "科学社会主义"
+    ],
+    "correctAnswers": [
+      "辩证唯物主义与历史唯物主义"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-10",
+    "chapter": 0,
+    "position": 10,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义最重要的理论品质是：（）",
+    "options": [
+      "辩证唯物主义与历史唯物主义",
+      "实现共产主义社会",
+      "致力于实现以劳动人民为主体的最广大人民的根本利益",
+      "坚持一切从实际出发，理论联系实际，实事求是，在实践中检验和发展真理"
+    ],
+    "correctAnswers": [
+      "坚持一切从实际出发，理论联系实际，实事求是，在实践中检验和发展真理"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-11",
+    "chapter": 0,
+    "position": 11,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义最崇高的社会理想是（）",
+    "options": [
+      "推翻资本主义社会",
+      "实现共产主义社会",
+      "建立生产资料公有制",
+      "建立无产阶级专政"
+    ],
+    "correctAnswers": [
+      "实现共产主义社会"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-12",
+    "chapter": 0,
+    "position": 12,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义最鲜明的政治立场是：（）",
+    "options": [
+      "实现无产阶级政党执政",
+      "于实现共产主义社会制度",
+      "推翻资本主义社会",
+      "致力于实现最广大人民的根本利益"
+    ],
+    "correctAnswers": [
+      "致力于实现最广大人民的根本利益"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-single-13",
+    "chapter": 0,
+    "position": 13,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义生命力的根源在于：（）",
+    "options": [
+      "唯物论与辩证法的统一",
+      "科学性与阶级性的统一",
+      "以实践为基础的科学性与革命性的统一",
+      "以唯物史观和剩余价值学说为基础"
+    ],
+    "correctAnswers": [
+      "以实践为基础的科学性与革命性的统一"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-multiple-1",
+    "chapter": 0,
+    "position": 101,
+    "selectionMode": "MULTIPLE",
+    "stem": "作为中国共产党和社会主义事业指导思想的马克思主义，是从广义上理解的马克思主义。它包括：（）",
+    "options": [
+      "马克思恩格斯创立的基本理论基本观点和学说的体系",
+      "列宁主义",
+      "毛泽东思想",
+      "邓小平理论"
+    ],
+    "correctAnswers": [
+      "马克思恩格斯创立的基本理论基本观点和学说的体系",
+      "列宁主义",
+      "毛泽东思想",
+      "邓小平理论"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-multiple-2",
+    "chapter": 0,
+    "position": 102,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思主义最直接的理论来源是：（）",
+    "options": [
+      "德国古典哲学",
+      "英国古典政治经济学",
+      "法国启蒙思想",
+      "英法空想社会主义"
+    ],
+    "correctAnswers": [
+      "德国古典哲学",
+      "英国古典政治经济学",
+      "英法空想社会主义"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-multiple-3",
+    "chapter": 0,
+    "position": 103,
+    "selectionMode": "MULTIPLE",
+    "stem": "英国资产阶级古典政治经济学的主要代表人物有：（）",
+    "options": [
+      "亚当·斯密",
+      "大卫·李嘉图",
+      "马尔萨斯",
+      "西斯蒙第"
+    ],
+    "correctAnswers": [
+      "亚当·斯密",
+      "大卫·李嘉图"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-multiple-4",
+    "chapter": 0,
+    "position": 104,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思恩格斯最重要的理论贡献是：（）",
+    "options": [
+      "唯物辩证法",
+      "科学社会主义",
+      "唯物史观",
+      "剩余价值学说"
+    ],
+    "correctAnswers": [
+      "唯物史观",
+      "剩余价值学说"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-multiple-5",
+    "chapter": 0,
+    "position": 105,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思主义理论体系所涵盖的领域有：（）",
+    "options": [
+      "政治和经济",
+      "文化和军事",
+      "哲学和历史",
+      "人类社会发展与自然的关系"
+    ],
+    "correctAnswers": [
+      "政治和经济",
+      "文化和军事",
+      "哲学和历史",
+      "人类社会发展与自然的关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-multiple-6",
+    "chapter": 0,
+    "position": 106,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思主义理论体系的主要组成部分是：（）",
+    "options": [
+      "马克思主义哲学",
+      "马克思主义政治经济学",
+      "科学社会主义",
+      "马克思主义人类学"
+    ],
+    "correctAnswers": [
+      "马克思主义哲学",
+      "马克思主义政治经济学",
+      "科学社会主义"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-multiple-7",
+    "chapter": 0,
+    "position": 107,
+    "selectionMode": "MULTIPLE",
+    "stem": "标志现代无产阶级作为独立的政治力量登上历史舞台的事件有：（）",
+    "options": [
+      "法国里昂工人起义",
+      "英国宪章运动",
+      "巴黎公社",
+      "德国西里西亚纺织工人起义"
+    ],
+    "correctAnswers": [
+      "法国里昂工人起义",
+      "英国宪章运动",
+      "德国西里西亚纺织工人起义"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-0-multiple-8",
+    "chapter": 0,
+    "position": 108,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思主义的产生，是众多因素推动的结果。这些因素主要有：（）",
+    "options": [
+      "资本主义经济的发展",
+      "马克思恩格斯的革命实践",
+      "无产阶级作为独立的政治力量登上历史舞台",
+      "马克思恩格斯对人类文明成果的继承与创新"
+    ],
+    "correctAnswers": [
+      "资本主义经济的发展",
+      "马克思恩格斯的革命实践",
+      "无产阶级作为独立的政治力量登上历史舞台",
+      "马克思恩格斯对人类文明成果的继承与创新"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-1",
+    "chapter": 1,
+    "position": 1,
+    "selectionMode": "SINGLE",
+    "stem": "在哲学史上第一次科学地对哲学基本问题作出完整概括和论证的是：（）",
+    "options": [
+      "黑格尔",
+      "费尔巴哈",
+      "马克思",
+      "恩格斯"
+    ],
+    "correctAnswers": [
+      "恩格斯"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-2",
+    "chapter": 1,
+    "position": 2,
+    "selectionMode": "SINGLE",
+    "stem": "哲学基本问题是：（）",
+    "options": [
+      "人与周围世界的基本联系问题",
+      "思维和存在的问题",
+      "思维和存在的关系问题",
+      "人的本质问题"
+    ],
+    "correctAnswers": [
+      "思维和存在的关系问题"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-3",
+    "chapter": 1,
+    "position": 3,
+    "selectionMode": "SINGLE",
+    "stem": "划分唯物主义和唯心主义的标准是：（）",
+    "options": [
+      "是否承认世界的统一性",
+      "物质与意识何者为第一性的问题",
+      "物质与意识是否具有同一性的问题",
+      "世界是联系发展的还是孤立静止的"
+    ],
+    "correctAnswers": [
+      "物质与意识何者为第一性的问题"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-4",
+    "chapter": 1,
+    "position": 4,
+    "selectionMode": "SINGLE",
+    "stem": "一切唯心主义都主张：（）",
+    "options": [
+      "精神是世界的本原",
+      "世界是“绝对精神”的外化",
+      "思维依赖于存在",
+      "存在就是被感知"
+    ],
+    "correctAnswers": [
+      "精神是世界的本原"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-5",
+    "chapter": 1,
+    "position": 5,
+    "selectionMode": "SINGLE",
+    "stem": "对哲学基本问题第二个方面即思维能否认识或正确认识存在、或者世界是否可知的问题作不同回答，哲学上划分为：（）",
+    "options": [
+      "唯物主义和唯心主义",
+      "反映论和先验论",
+      "可知论和不可知论",
+      "唯物史观和唯心史观"
+    ],
+    "correctAnswers": [
+      "可知论和不可知论"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-6",
+    "chapter": 1,
+    "position": 6,
+    "selectionMode": "SINGLE",
+    "stem": "在哲学的发展过程中，存在着许多观点或学派的对立和斗争，其中最基本的斗争是：（）",
+    "options": [
+      "唯物主义与唯心主义的斗争",
+      "辩证法与形而上学的斗争",
+      "一元论与二元论的斗争",
+      "可知论与不可知论的斗争"
+    ],
+    "correctAnswers": [
+      "唯物主义与唯心主义的斗争"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-7",
+    "chapter": 1,
+    "position": 7,
+    "selectionMode": "SINGLE",
+    "stem": "列宁对辩证唯物主义物质范畴的定义是通过：（）",
+    "options": [
+      "物质与意识的关系界定的",
+      "个别与一般的关系界定的",
+      "哲学与具体科学的关系界定的",
+      "认识与实践的关系界定的"
+    ],
+    "correctAnswers": [
+      "物质与意识的关系界定的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-8",
+    "chapter": 1,
+    "position": 8,
+    "selectionMode": "SINGLE",
+    "stem": "物质的唯一特性是指：（）",
+    "options": [
+      "客观实在性",
+      "多样性",
+      "运动属性",
+      "时空属性"
+    ],
+    "correctAnswers": [
+      "客观实在性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-9",
+    "chapter": 1,
+    "position": 9,
+    "selectionMode": "SINGLE",
+    "stem": "“物体是不依赖我们思想的东西，与空间的某个部分相合或具有同样的广延。”这种物质观是：（）",
+    "options": [
+      "形而上学唯物主义物质观",
+      "辩证唯物主义物质观",
+      "唯心主义物质观",
+      "朴素唯物主义物质观"
+    ],
+    "correctAnswers": [
+      "形而上学唯物主义物质观"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-10",
+    "chapter": 1,
+    "position": 10,
+    "selectionMode": "SINGLE",
+    "stem": "人类意识是自然界长期发展的产物，它大致经历了以下三个决定性环节：（）",
+    "options": [
+      "感觉、知觉、表象",
+      "概念、判断、推理",
+      "感性认识、理性认识、实践",
+      "刺激感应性、感觉和心理、意识"
+    ],
+    "correctAnswers": [
+      "刺激感应性、感觉和心理、意识"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-11",
+    "chapter": 1,
+    "position": 11,
+    "selectionMode": "SINGLE",
+    "stem": "马克思指出：“观念的东西不外是移入人的头脑并在人的头脑中改造过的物质的东西而已。”这表明：（）",
+    "options": [
+      "意识是人脑中特有的物质",
+      "人脑是意识的源泉",
+      "意识的形式是主观的内容是客观的",
+      "观念的东西和物质的东西没有本质上的区别"
+    ],
+    "correctAnswers": [
+      "意识的形式是主观的内容是客观的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-12",
+    "chapter": 1,
+    "position": 12,
+    "selectionMode": "SINGLE",
+    "stem": "鲁迅说过：“天才们无论怎样说大话，还是不能凭空创造，描神画鬼，毫无对证，本可以专靠神思，所谓‘天马行空’地挥写了。然而他们写出来的却是三只眼、长颈子，也就是在正常的人体身上增加一只眼，拉长了颈子二三尺而已。”这段话说明，人们头脑中的鬼神观念：（）",
+    "options": [
+      "是头脑中主观自生的",
+      "来自人的思维活动",
+      "人脑对鬼神的反映",
+      "归根到底来自客观物质世界"
+    ],
+    "correctAnswers": [
+      "归根到底来自客观物质世界"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-13",
+    "chapter": 1,
+    "position": 13,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义认为，世界的真正统一性在于它的：（）",
+    "options": [
+      "实践性",
+      "运动性",
+      "物质性",
+      "客观性"
+    ],
+    "correctAnswers": [
+      "物质性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-14",
+    "chapter": 1,
+    "position": 14,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义哲学认为世界在本质上是：（）",
+    "options": [
+      "各种物质实体的总和",
+      "多样性的物质统一",
+      "物质和精神的统一",
+      "主体和客体的统一"
+    ],
+    "correctAnswers": [
+      "多样性的物质统一"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-15",
+    "chapter": 1,
+    "position": 15,
+    "selectionMode": "SINGLE",
+    "stem": "设想不运动的物质，将导致：（）",
+    "options": [
+      "形而上学",
+      "唯心主义",
+      "相对主义",
+      "庸俗唯物主义"
+    ],
+    "correctAnswers": [
+      "形而上学"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-16",
+    "chapter": 1,
+    "position": 16,
+    "selectionMode": "SINGLE",
+    "stem": "设想无物质的运动，将导致：（）",
+    "options": [
+      "形而上学",
+      "唯心主义",
+      "相对主义",
+      "庸俗唯物主义"
+    ],
+    "correctAnswers": [
+      "唯心主义"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-17",
+    "chapter": 1,
+    "position": 17,
+    "selectionMode": "SINGLE",
+    "stem": "“坐地日行八万里，巡天遥看一千河”，这一诗句包含的哲理是：（）",
+    "options": [
+      "物质运动的无限性和有限性是统一的",
+      "物质运动的客观性和时空的主观性是统一的",
+      "时空的无限性和有限性是统一的",
+      "运动和静止是统一的"
+    ],
+    "correctAnswers": [
+      "运动和静止是统一的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-18",
+    "chapter": 1,
+    "position": 18,
+    "selectionMode": "SINGLE",
+    "stem": "“旧唯物主义是半截子的唯物主义”，这是指：（）",
+    "options": [
+      "旧唯物主义是形而上学唯物主义",
+      "旧唯物主义是机械唯物主义",
+      "旧唯物主义在社会历史观上是唯心主义",
+      "旧唯物主义割裂了运动与静止的辩证关系"
+    ],
+    "correctAnswers": [
+      "旧唯物主义在社会历史观上是唯心主义"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-19",
+    "chapter": 1,
+    "position": 19,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义哲学创立之后，开始出现了：（）",
+    "options": [
+      "唯物论与唯心论的对立",
+      "可知论与不可知论的对立",
+      "辩证法与形而上学的对立",
+      "唯物史观与唯心史观的对立"
+    ],
+    "correctAnswers": [
+      "唯物史观与唯心史观的对立"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-20",
+    "chapter": 1,
+    "position": 20,
+    "selectionMode": "SINGLE",
+    "stem": "既是自然界与人类社会分化统一的历史前提，又是自然界与人类社会统一起来的现实基础，指的是：（）",
+    "options": [
+      "运动",
+      "实践",
+      "精神生产",
+      "物质生产"
+    ],
+    "correctAnswers": [
+      "实践"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-21",
+    "chapter": 1,
+    "position": 21,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义认为，实践是：（）",
+    "options": [
+      "人们适应外部环境的本能活动",
+      "人们能动地认识世界的精神活动",
+      "人们社会生活中的一切自觉活动",
+      "人类能动地改造世界的客观物质活动"
+    ],
+    "correctAnswers": [
+      "人类能动地改造世界的客观物质活动"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-22",
+    "chapter": 1,
+    "position": 22,
+    "selectionMode": "SINGLE",
+    "stem": "决定其他一切活动的最基本的实践活动是：（）",
+    "options": [
+      "生产实践",
+      "处理人与人之间社会关系的实践",
+      "科学实验",
+      "艺术创作活动"
+    ],
+    "correctAnswers": [
+      "生产实践"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-23",
+    "chapter": 1,
+    "position": 23,
+    "selectionMode": "SINGLE",
+    "stem": "“蜜蜂建筑蜂房的本领使人间的许多建筑师感到惭愧。但是最蹩脚的建筑师从一开始就比最灵巧的蜜蜂高明的地方，是他在用蜂腊建筑蜂房以前，已经在自已的头脑中把它建成了。”这句话突出地说明了实践具有：（）",
+    "options": [
+      "客观物质性",
+      "自觉能动性",
+      "社会历史性",
+      "直接现实性"
+    ],
+    "correctAnswers": [
+      "自觉能动性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-24",
+    "chapter": 1,
+    "position": 24,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义哲学与唯心主义哲学、旧唯物主义哲学的根本区别在于：（）",
+    "options": [
+      "坚持人的主体地位",
+      "坚持物质第一性、意识第二性",
+      "坚持用辩证发展的观点去认识世界",
+      "坚持从客观的物质实践活动去理解现实世界"
+    ],
+    "correctAnswers": [
+      "坚持从客观的物质实践活动去理解现实世界"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-25",
+    "chapter": 1,
+    "position": 25,
+    "selectionMode": "SINGLE",
+    "stem": "认为“任何一个事物都和物质世界的其它事物处于普遍联系之中”，这是：（）",
+    "options": [
+      "唯物辩证法的观点",
+      "唯心主义诡辩论的错误观点",
+      "形而上学的观点",
+      "机械唯物主义的观点"
+    ],
+    "correctAnswers": [
+      "唯物辩证法的观点"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-26",
+    "chapter": 1,
+    "position": 26,
+    "selectionMode": "SINGLE",
+    "stem": "唯物辩证法理论体系的实质和核心指的是：（）",
+    "options": [
+      "对立统一规律",
+      "质量互变规律",
+      "否定之否定规律",
+      "物质与意识关系的原理"
+    ],
+    "correctAnswers": [
+      "对立统一规律"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-27",
+    "chapter": 1,
+    "position": 27,
+    "selectionMode": "SINGLE",
+    "stem": "矛盾的两种基本属性是：（）",
+    "options": [
+      "矛盾的同一性和斗争性",
+      "矛盾的普遍性和特殊性",
+      "矛盾的主要方面和矛盾的次要方面",
+      "矛盾的对抗性和非对抗性"
+    ],
+    "correctAnswers": [
+      "矛盾的同一性和斗争性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-28",
+    "chapter": 1,
+    "position": 28,
+    "selectionMode": "SINGLE",
+    "stem": "唯物辩证法认为，发展的实质是：（）",
+    "options": [
+      "事物数量的增加",
+      "事物的一切变化",
+      "事物的绝对运动",
+      "新事物的产生和旧事物的灭亡"
+    ],
+    "correctAnswers": [
+      "新事物的产生和旧事物的灭亡"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-29",
+    "chapter": 1,
+    "position": 29,
+    "selectionMode": "SINGLE",
+    "stem": "区分新旧事物的标志在于看新事物：（）",
+    "options": [
+      "是不是得到大多数人的承认",
+      "是不是有新形式和新特点",
+      "是不是符合事物发展规律、具有强大的生命力",
+      "是不是在新的历史条件下出现的"
+    ],
+    "correctAnswers": [
+      "是不是符合事物发展规律、具有强大的生命力"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-30",
+    "chapter": 1,
+    "position": 30,
+    "selectionMode": "SINGLE",
+    "stem": "对“失败是成功之母”的理解，正确的是：（）",
+    "options": [
+      "失败之后一定会成功",
+      "成功之前必然会经历失败",
+      "要从失败走向成功需要一定的条件",
+      "失败与成功是一致的"
+    ],
+    "correctAnswers": [
+      "要从失败走向成功需要一定的条件"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-31",
+    "chapter": 1,
+    "position": 31,
+    "selectionMode": "SINGLE",
+    "stem": "人们常说要注意发挥“后发优势”，这里的“后发”与“优势”的关系是：（）",
+    "options": [
+      "后发是绝对的优势",
+      "后发都能成为优势",
+      "在一定条件下后发才能成为优势",
+      "后发只能是劣势"
+    ],
+    "correctAnswers": [
+      "在一定条件下后发才能成为优势"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-32",
+    "chapter": 1,
+    "position": 32,
+    "selectionMode": "SINGLE",
+    "stem": "唯物辩证法认为，矛盾双方在一定条件下的转化是：（）",
+    "options": [
+      "由低级向高级转化",
+      "向任何一个方向转化",
+      "向有利于自己的方向转化",
+      "向着自己的对立面转化"
+    ],
+    "correctAnswers": [
+      "向着自己的对立面转化"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-33",
+    "chapter": 1,
+    "position": 33,
+    "selectionMode": "SINGLE",
+    "stem": "下列有关矛盾的观点中，错误的观点是：（）",
+    "options": [
+      "外因通过内因起作用",
+      "生于忧患、死于安乐",
+      "矛盾斗争性的作用是造成矛盾双方力量对比发生变化的唯一原因",
+      "不同学派、不同学术观点之争是推动科学认识发展的重要动力"
+    ],
+    "correctAnswers": [
+      "矛盾斗争性的作用是造成矛盾双方力量对比发生变化的唯一原因"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-34",
+    "chapter": 1,
+    "position": 34,
+    "selectionMode": "SINGLE",
+    "stem": "事物发展的动力是：（）",
+    "options": [
+      "矛盾的同一性",
+      "矛盾的斗争性",
+      "矛盾的同一性和斗争性相结合",
+      "矛盾的普遍性和特殊性相结合"
+    ],
+    "correctAnswers": [
+      "矛盾的同一性和斗争性相结合"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-35",
+    "chapter": 1,
+    "position": 35,
+    "selectionMode": "SINGLE",
+    "stem": "我国现代化建设实行的“独立自主，自力更生”和“对外开放”方针的理论依据是：（）",
+    "options": [
+      "内因外因辩证关系原理",
+      "主次矛盾相互转化的原理",
+      "质量互变原理",
+      "辩证否定的原理"
+    ],
+    "correctAnswers": [
+      "内因外因辩证关系原理"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-36",
+    "chapter": 1,
+    "position": 36,
+    "selectionMode": "SINGLE",
+    "stem": "在马克思主义普遍原理指导下，从中国的基本国情出发，走建设有中国特色的社会主义道路，这体现了：（）",
+    "options": [
+      "矛盾的同一性和斗争性的统一",
+      "矛盾的普遍性和特殊性的统一",
+      "事物发展的量变和质变的统一",
+      "事物发展的前进性和曲折性的统一"
+    ],
+    "correctAnswers": [
+      "矛盾的普遍性和特殊性的统一"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-37",
+    "chapter": 1,
+    "position": 37,
+    "selectionMode": "SINGLE",
+    "stem": "黑格尔曾说：“一个志在有大成就的人，他必须如歌德所说，知道限制自己。反之，什么事都想做的人，其实什么事都不能做，而终归于失败。”这段话是要告诉我们：（）",
+    "options": [
+      "要学会分清事物矛盾的性质",
+      "要不畏困难勤奋努力",
+      "要学会解决不同矛盾用不同的方法",
+      "要抓主要矛盾不要平均使用力量"
+    ],
+    "correctAnswers": [
+      "要抓主要矛盾不要平均使用力量"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-38",
+    "chapter": 1,
+    "position": 38,
+    "selectionMode": "SINGLE",
+    "stem": "主要矛盾和非主要矛盾、矛盾的主要方面和非主要方面辩证关系的原理要求我们在处理矛盾时要：（）",
+    "options": [
+      "坚持均衡论和重点论的统一",
+      "坚持均衡论和一点论的统一",
+      "坚持重点论和两点论的统一",
+      "坚持发展观点看问题"
+    ],
+    "correctAnswers": [
+      "坚持重点论和两点论的统一"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-39",
+    "chapter": 1,
+    "position": 39,
+    "selectionMode": "SINGLE",
+    "stem": "条件对事物发展：（）",
+    "options": [
+      "起决定作用",
+      "不起任何作用",
+      "起促进或延缓作用",
+      "有时起作用有时不起作用"
+    ],
+    "correctAnswers": [
+      "起促进或延缓作用"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-40",
+    "chapter": 1,
+    "position": 40,
+    "selectionMode": "SINGLE",
+    "stem": "区分量变和质变的根本标志是看：（）",
+    "options": [
+      "事物的变化是否迅速",
+      "事物的变化是否有内在根据",
+      "事物的变化是否超出度的范围",
+      "事物是否发生了属性的变化"
+    ],
+    "correctAnswers": [
+      "事物的变化是否超出度的范围"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-41",
+    "chapter": 1,
+    "position": 41,
+    "selectionMode": "SINGLE",
+    "stem": "在实际工作中，要注意掌握分寸，防止“过”或“不及”，这在哲学上属于：（）",
+    "options": [
+      "抓住事物的主要矛盾",
+      "确定事物的质",
+      "认识事物的量",
+      "把握事物的度"
+    ],
+    "correctAnswers": [
+      "把握事物的度"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-42",
+    "chapter": 1,
+    "position": 42,
+    "selectionMode": "SINGLE",
+    "stem": "“不积跬步，无以至千里；不积小流，无以成江海”所包含的哲理是：（）",
+    "options": [
+      "量变是质变的必然前提和准备",
+      "事物都是联系的",
+      "事物是质和量的统一",
+      "客观规律性和主观能动性的关系"
+    ],
+    "correctAnswers": [
+      "量变是质变的必然前提和准备"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-43",
+    "chapter": 1,
+    "position": 43,
+    "selectionMode": "SINGLE",
+    "stem": "“善不积不足以成名，恶不积不足以灭身”，是要说明的是：（）",
+    "options": [
+      "内因和外因的关系",
+      "量变和质变的关系",
+      "同一性和斗争性的关系",
+      "肯定和否定的关系"
+    ],
+    "correctAnswers": [
+      "量变和质变的关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-44",
+    "chapter": 1,
+    "position": 44,
+    "selectionMode": "SINGLE",
+    "stem": "在总量没有增减的条件下，事物结构变化也会引起质变是：（）",
+    "options": [
+      "形而上学观点",
+      "诡辩论观点",
+      "唯心主义观点",
+      "唯物辩证法观点"
+    ],
+    "correctAnswers": [
+      "唯物辩证法观点"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-45",
+    "chapter": 1,
+    "position": 45,
+    "selectionMode": "SINGLE",
+    "stem": "资本主义社会从自由竞争到垄断阶段的变化是：（）",
+    "options": [
+      "根本性的质变",
+      "单纯的量变",
+      "总的量变过程中的部分质变",
+      "质变过程中的量的扩张"
+    ],
+    "correctAnswers": [
+      "总的量变过程中的部分质变"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-47",
+    "chapter": 1,
+    "position": 47,
+    "selectionMode": "SINGLE",
+    "stem": "辩证法的否定即“扬弃”，它的含义是指：（）",
+    "options": [
+      "事物中好的方面和坏的方面的结合",
+      "完全抛弃",
+      "纯粹的否定",
+      "既克服又保留"
+    ],
+    "correctAnswers": [
+      "既克服又保留"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-48",
+    "chapter": 1,
+    "position": 48,
+    "selectionMode": "SINGLE",
+    "stem": "决定事物性质的是：（）",
+    "options": [
+      "主要矛盾",
+      "主要矛盾的主要方面",
+      "非主要矛盾",
+      "主要矛盾的非主要方面"
+    ],
+    "correctAnswers": [
+      "主要矛盾的主要方面"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-49",
+    "chapter": 1,
+    "position": 49,
+    "selectionMode": "SINGLE",
+    "stem": "下列各项表述中，属于因果关系的有：（）",
+    "options": [
+      "千里之堤，毁于蚁穴",
+      "神龟虽寿，犹有竟时",
+      "得道多助，失道寡助",
+      "孟冬十月，北风徘徊"
+    ],
+    "correctAnswers": [
+      "得道多助，失道寡助"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-50",
+    "chapter": 1,
+    "position": 50,
+    "selectionMode": "SINGLE",
+    "stem": "黑格尔说：“割下来的手只是名义上的手”，是要说明（）",
+    "options": [
+      "可能离不开现实",
+      "部分离不开整体",
+      "结果离不开原因",
+      "现实离不开本质"
+    ],
+    "correctAnswers": [
+      "部分离不开整体"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-51",
+    "chapter": 1,
+    "position": 51,
+    "selectionMode": "SINGLE",
+    "stem": "荀子说：“天行有常，不为尧存，不为桀亡。”说明了：（）",
+    "options": [
+      "规律是客观的",
+      "规律是可知的",
+      "人的理性为自然立法",
+      "人在规律面前是无所作为的"
+    ],
+    "correctAnswers": [
+      "规律是客观的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-52",
+    "chapter": 1,
+    "position": 52,
+    "selectionMode": "SINGLE",
+    "stem": "社会规律与自然规律的区别在于：（）",
+    "options": [
+      "自然规律的客观的，社会规律是主观的",
+      "自然规律自发地盲目地起作用，社会规律是通过人们有意识地活动来实现的",
+      "自然规律没有阶级性，社会规律有阶级性",
+      "自然规律可以认识，社会规律是难以捉摸的"
+    ],
+    "correctAnswers": [
+      "自然规律自发地盲目地起作用，社会规律是通过人们有意识地活动来实现的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-53",
+    "chapter": 1,
+    "position": 53,
+    "selectionMode": "SINGLE",
+    "stem": "“劳动过程结束时得到的结果，在这个过程开始时就已经在劳动者的表象中存在着，即已经观念地存在着。”这句话更好地说明了：（）",
+    "options": [
+      "意识具有目的性和计划性",
+      "意识决定物质",
+      "意识活动具有创造性",
+      "意识具有指导实践改造客观世界的作用"
+    ],
+    "correctAnswers": [
+      "意识具有目的性和计划性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-54",
+    "chapter": 1,
+    "position": 54,
+    "selectionMode": "SINGLE",
+    "stem": "承认人的观念、情绪等对人体生理活动有重要影响，这是：（）",
+    "options": [
+      "辩证唯物主义的观点",
+      "唯意志论的观点",
+      "机械论的观点",
+      "唯心主义的观点"
+    ],
+    "correctAnswers": [
+      "辩证唯物主义的观点"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-55",
+    "chapter": 1,
+    "position": 55,
+    "selectionMode": "SINGLE",
+    "stem": "对于同一事物，不同的人有不同的反映，这说明：（）",
+    "options": [
+      "意识是主体的自由创造",
+      "意识不受客体影响",
+      "意识受主体状况的影响",
+      "意识的内容是主观的"
+    ],
+    "correctAnswers": [
+      "意识受主体状况的影响"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-56",
+    "chapter": 1,
+    "position": 56,
+    "selectionMode": "SINGLE",
+    "stem": "中国有句俗话说：“公说公有理，婆说婆有理”。这句话说明：（）",
+    "options": [
+      "意识具有主观性",
+      "意识是人随意创造的",
+      "意识不受认识对象的制约",
+      "意识的内容和形式都是主观的"
+    ],
+    "correctAnswers": [
+      "意识具有主观性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-57",
+    "chapter": 1,
+    "position": 57,
+    "selectionMode": "SINGLE",
+    "stem": "“人有多大胆，地有多大产”观点的错误在于：（）",
+    "options": [
+      "夸大了意识的能动性",
+      "夸大了运动的绝对性",
+      "夸大了真理的相对性",
+      "夸大了矛盾的特殊性"
+    ],
+    "correctAnswers": [
+      "夸大了意识的能动性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-58",
+    "chapter": 1,
+    "position": 58,
+    "selectionMode": "SINGLE",
+    "stem": "物质和意识关系是：（）",
+    "options": [
+      "物质决定意识，意识不反作用于物质",
+      "物质决定意识，物质对意识有能动作用",
+      "物质决定意识，意识也决定物质",
+      "物质决定意识，意识反作用于物质"
+    ],
+    "correctAnswers": [
+      "物质决定意识，意识反作用于物质"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-single-59",
+    "chapter": 1,
+    "position": 59,
+    "selectionMode": "SINGLE",
+    "stem": "正确发挥意识能动作用的最重要的前提是：（）",
+    "options": [
+      "充分调动个人的积极性",
+      "充分发挥集体智慧的作用",
+      "对保守思想的彻底克服",
+      "正确认识和尊重客观规律"
+    ],
+    "correctAnswers": [
+      "正确认识和尊重客观规律"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-1",
+    "chapter": 1,
+    "position": 101,
+    "selectionMode": "MULTIPLE",
+    "stem": "二元论的错误在于：（）",
+    "options": [
+      "把物质和精神绝对地对立起来",
+      "把物质与运动对立起来",
+      "把运动与静止对立起来",
+      "否认世界的统一性"
+    ],
+    "correctAnswers": [
+      "把物质和精神绝对地对立起来",
+      "否认世界的统一性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-2",
+    "chapter": 1,
+    "position": 102,
+    "selectionMode": "MULTIPLE",
+    "stem": "意识的本质是：（）",
+    "options": [
+      "意识是人脑的机能",
+      "意识是社会的产物",
+      "意识是物质世界长期发展的产物",
+      "意识是人脑对客观物质世界的反映"
+    ],
+    "correctAnswers": [
+      "意识是人脑的机能",
+      "意识是人脑对客观物质世界的反映"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-3",
+    "chapter": 1,
+    "position": 103,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思说：“社会生活在本质上是实践的。”社会生活的实践性主要表现在：（）",
+    "options": [
+      "实践是社会历史的主体",
+      "实践是社会关系形成的基础",
+      "实践形成了社会生活的基本领域",
+      "实践构成了社会发展的动力"
+    ],
+    "correctAnswers": [
+      "实践是社会关系形成的基础",
+      "实践形成了社会生活的基本领域",
+      "实践构成了社会发展的动力"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-4",
+    "chapter": 1,
+    "position": 104,
+    "selectionMode": "MULTIPLE",
+    "stem": "唯物辩证法的总特征是：（）",
+    "options": [
+      "普遍联系",
+      "实践",
+      "物质第一性",
+      "永恒发展"
+    ],
+    "correctAnswers": [
+      "普遍联系",
+      "永恒发展"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-5",
+    "chapter": 1,
+    "position": 105,
+    "selectionMode": "MULTIPLE",
+    "stem": "哲学基本问题的两个方面指的是：（）",
+    "options": [
+      "世界是否联系和发展的问题",
+      "思维与存在何者为第一性的问题",
+      "思维与存在是否具有同一性的问题",
+      "是否承认思维与存在的问题"
+    ],
+    "correctAnswers": [
+      "思维与存在何者为第一性的问题",
+      "思维与存在是否具有同一性的问题"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-6",
+    "chapter": 1,
+    "position": 106,
+    "selectionMode": "MULTIPLE",
+    "stem": "矛盾同一性在事物发展中的作用表现在：（）",
+    "options": [
+      "矛盾双方在相互依存中得到发展",
+      "调和矛盾双方的对立",
+      "规定着事物转化的可能和发展的趋势",
+      "使矛盾双方相互吸取有利于自身的因素而得到发展"
+    ],
+    "correctAnswers": [
+      "矛盾双方在相互依存中得到发展",
+      "规定着事物转化的可能和发展的趋势",
+      "使矛盾双方相互吸取有利于自身的因素而得到发展"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-7",
+    "chapter": 1,
+    "position": 107,
+    "selectionMode": "MULTIPLE",
+    "stem": "矛盾斗争性的作用表现在：（）",
+    "options": [
+      "促进矛盾双方力量的变化为矛盾转化创造条件",
+      "促成旧的矛盾统一体的破裂和新的矛盾统一体的产生",
+      "使对立的双方相互联结形成矛盾统一体",
+      "使矛盾双方相互吸取有利于自身的因素而得到发展"
+    ],
+    "correctAnswers": [
+      "促进矛盾双方力量的变化为矛盾转化创造条件",
+      "促成旧的矛盾统一体的破裂和新的矛盾统一体的产生"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-8",
+    "chapter": 1,
+    "position": 108,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列观点中，哪些是唯物主义都具有的观点：（）",
+    "options": [
+      "物质决定意识",
+      "世界是可知的",
+      "意识对物质具有反作用",
+      "意识是主体对客体的反映"
+    ],
+    "correctAnswers": [
+      "物质决定意识",
+      "世界是可知的",
+      "意识是主体对客体的反映"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-9",
+    "chapter": 1,
+    "position": 109,
+    "selectionMode": "MULTIPLE",
+    "stem": "社会历史发展的客观规律性在于：（）",
+    "options": [
+      "社会发展规律不以人们的意志为转移反而决定人们的意志和愿望",
+      "任何个人的意志在社会历史发展中的作用都等于零",
+      "社会发展规律存在于人们的自觉活动之外",
+      "个人的意志只能加速或延缓社会历史发展的进程而不能改变社会发展的总趋势"
+    ],
+    "correctAnswers": [
+      "社会发展规律不以人们的意志为转移反而决定人们的意志和愿望",
+      "个人的意志只能加速或延缓社会历史发展的进程而不能改变社会发展的总趋势"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-10",
+    "chapter": 1,
+    "position": 110,
+    "selectionMode": "MULTIPLE",
+    "stem": "尽管历史上罗马教庭把哥白尼的“日心说”当作“异端邪说”加以打击，毁掉哥白尼的书，烧死布鲁诺，监禁伽里略，但这既不能改变地球绕太阳运转的规律，也不能阻止人们接受“日心说”。这些事实说明了（）",
+    "options": [
+      "客观规律不以人的意志为转移",
+      "人们可以随心所欲地支配规律",
+      "真理中包含着不依赖于人的客观内容",
+      "真理终究会战胜谬误"
+    ],
+    "correctAnswers": [
+      "客观规律不以人的意志为转移",
+      "真理中包含着不依赖于人的客观内容",
+      "真理终究会战胜谬误"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-11",
+    "chapter": 1,
+    "position": 111,
+    "selectionMode": "MULTIPLE",
+    "stem": "矛盾力量发展的不平衡性表现在：（）",
+    "options": [
+      "在复杂的矛盾体系中有对抗性矛盾和非对抗性矛盾",
+      "在复杂的矛盾体系中有主要矛盾和非主要矛盾",
+      "在一个具体矛盾中有矛盾的主要方面和非主要方面",
+      "在复杂的矛盾体系中有基本矛盾和非基本矛盾"
+    ],
+    "correctAnswers": [
+      "在复杂的矛盾体系中有主要矛盾和非主要矛盾",
+      "在一个具体矛盾中有矛盾的主要方面和非主要方面"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-12",
+    "chapter": 1,
+    "position": 112,
+    "selectionMode": "MULTIPLE",
+    "stem": "社会规律是人们自己的“社会行动的规律”，这是因为：（）",
+    "options": [
+      "人是社会历史的主体",
+      "人们自己创造自己的历史",
+      "历史发展方向是由人的思想和行动决定的",
+      "社会规律存在和实现于实践活动之中"
+    ],
+    "correctAnswers": [
+      "人是社会历史的主体",
+      "人们自己创造自己的历史",
+      "社会规律存在和实现于实践活动之中"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-13",
+    "chapter": 1,
+    "position": 113,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思主义哲学的产生是人类认识史上的伟大变革，因为它：（）",
+    "options": [
+      "实现了唯物主义和辩证法的统一",
+      "实现了自然观和历史观的统一",
+      "使哲学发展到了顶峰",
+      "正确地解决了哲学与各门具体科学的关系"
+    ],
+    "correctAnswers": [
+      "实现了唯物主义和辩证法的统一",
+      "实现了自然观和历史观的统一",
+      "正确地解决了哲学与各门具体科学的关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-14",
+    "chapter": 1,
+    "position": 114,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列说法中，正确体现意识能动性的有：（）",
+    "options": [
+      "胸有成竹，料事如神",
+      "纸上谈兵，画饼充饥",
+      "天下无难事，只怕有心人",
+      "不怕做不到，就怕想不到"
+    ],
+    "correctAnswers": [
+      "胸有成竹，料事如神",
+      "天下无难事，只怕有心人"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-15",
+    "chapter": 1,
+    "position": 115,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列各项属于新事物优越于旧事物的原因的有：（）",
+    "options": [
+      "新事物是在新的历史条件下产生的",
+      "新事物具有旧事物所没有的新形式",
+      "新事物具有新的结构和功能适应已经变化的环境和条件",
+      "新事物保留了旧事物中积极的因素并增添了旧事物不能容纳的新内容"
+    ],
+    "correctAnswers": [
+      "新事物具有新的结构和功能适应已经变化的环境和条件",
+      "新事物保留了旧事物中积极的因素并增添了旧事物不能容纳的新内容"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-16",
+    "chapter": 1,
+    "position": 116,
+    "selectionMode": "MULTIPLE",
+    "stem": "辩证法和形而上学的对立表现在：（）",
+    "options": [
+      "是否承认矛盾以及矛盾是事物发展的动力",
+      "是否承认世界是可以认识的",
+      "是否承认世界上的事物是普遍联系的",
+      "是否承认世界上的事物是运动发展的"
+    ],
+    "correctAnswers": [
+      "是否承认矛盾以及矛盾是事物发展的动力",
+      "是否承认世界上的事物是普遍联系的",
+      "是否承认世界上的事物是运动发展的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-17",
+    "chapter": 1,
+    "position": 117,
+    "selectionMode": "MULTIPLE",
+    "stem": "“量体裁衣”、“对症下药”所包含的哲理是：（）",
+    "options": [
+      "任何事物都存在着矛盾",
+      "切忌“一刀切”",
+      "不同质的矛盾用不同的方法来处理",
+      "矛盾无处不在，无时不有"
+    ],
+    "correctAnswers": [
+      "切忌“一刀切”",
+      "不同质的矛盾用不同的方法来处理"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-18",
+    "chapter": 1,
+    "position": 118,
+    "selectionMode": "MULTIPLE",
+    "stem": "辩证否定观认为：（）",
+    "options": [
+      "辩证否定是事物的自我否定",
+      "辩证否定是事物发展的环节",
+      "辩证否定是事物联系的环节",
+      "辩证否定的实质是“扬弃”"
+    ],
+    "correctAnswers": [
+      "辩证否定是事物的自我否定",
+      "辩证否定是事物发展的环节",
+      "辩证否定是事物联系的环节",
+      "辩证否定的实质是“扬弃”"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-19",
+    "chapter": 1,
+    "position": 119,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列见解中，能引导人们正确地发挥主观能动作用的有：（）",
+    "options": [
+      "根据实际情况，积极创造有利条件",
+      "有条件要上，没有条件也要上",
+      "从现实条件出发，尊重客观规律",
+      "量体裁衣，对症下药"
+    ],
+    "correctAnswers": [
+      "根据实际情况，积极创造有利条件",
+      "从现实条件出发，尊重客观规律"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-20",
+    "chapter": 1,
+    "position": 120,
+    "selectionMode": "MULTIPLE",
+    "stem": "判断一个事物是否是新事物的错误观点是：（）",
+    "options": [
+      "根据它时间上出现的先后",
+      "根据它的力量是否强大",
+      "是否符合事物发展的必然趋势",
+      "是否具有强大的生命力和广阔的发展前途"
+    ],
+    "correctAnswers": [
+      "根据它时间上出现的先后",
+      "根据它的力量是否强大"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-21",
+    "chapter": 1,
+    "position": 121,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列各项正确反映量变与质变的辩证关系的有：（）",
+    "options": [
+      "量变是质变的前提和必要准备",
+      "质变是量变的必然结果",
+      "质变体现和巩固量变的成果并为新的量变开拓道路",
+      "量变和质变相互转化过程体现了事物发展的连续性和非连续性的统一"
+    ],
+    "correctAnswers": [
+      "量变是质变的前提和必要准备",
+      "质变是量变的必然结果",
+      "质变体现和巩固量变的成果并为新的量变开拓道路",
+      "量变和质变相互转化过程体现了事物发展的连续性和非连续性的统一"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-22",
+    "chapter": 1,
+    "position": 122,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列选项中，体现量变引起质变的哲学道理的有：（）",
+    "options": [
+      "九层之台，起于垒土",
+      "千里之行，始于足下",
+      "长堤溃蚁穴，君子慎其微",
+      "水滴石穿，绳锯木断"
+    ],
+    "correctAnswers": [
+      "九层之台，起于垒土",
+      "千里之行，始于足下",
+      "长堤溃蚁穴，君子慎其微",
+      "水滴石穿，绳锯木断"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-23",
+    "chapter": 1,
+    "position": 123,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列表述，能体现重视矛盾特殊性的有：（）",
+    "options": [
+      "量体裁衣，对症下药",
+      "欲擒故纵，声东击西",
+      "因时制宜，因地制宜",
+      "乐极生悲，物极必反"
+    ],
+    "correctAnswers": [
+      "量体裁衣，对症下药",
+      "因时制宜，因地制宜"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-1-multiple-24",
+    "chapter": 1,
+    "position": 124,
+    "selectionMode": "MULTIPLE",
+    "stem": "唯物辩证法的实质和核心是对立统一规律，这是因为：（）",
+    "options": [
+      "对立统一规律揭示了事物联系的内容和发展的动力",
+      "对立统一规律是贯穿辩证法其他规律和范畴的中心线索",
+      "建立在对立统一规律基础之上的矛盾分析法是认识事物的根本方法",
+      "是否承认对立统一规律是辩证法和形而上学对立和斗争的焦点"
+    ],
+    "correctAnswers": [
+      "对立统一规律揭示了事物联系的内容和发展的动力",
+      "对立统一规律是贯穿辩证法其他规律和范畴的中心线索",
+      "建立在对立统一规律基础之上的矛盾分析法是认识事物的根本方法",
+      "是否承认对立统一规律是辩证法和形而上学对立和斗争的焦点"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-1",
+    "chapter": 2,
+    "position": 1,
+    "selectionMode": "SINGLE",
+    "stem": "认识论是研究：（）",
+    "options": [
+      "世界是什么的学说",
+      "世界是怎样的学说",
+      "人的心理活动的理论",
+      "人的认识的哲学理论"
+    ],
+    "correctAnswers": [
+      "人的认识的哲学理论"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-2",
+    "chapter": 2,
+    "position": 2,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义认识论首要的和基本的观点是：（）",
+    "options": [
+      "唯物论的观点",
+      "实践的观点更多大工学习考试资料加QQ：DLUT0911",
+      "辩证法的观点",
+      "认识是一个过程的观点"
+    ],
+    "correctAnswers": [
+      "实践的观点更多大工学习考试资料加QQ：DLUT0911"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-3",
+    "chapter": 2,
+    "position": 3,
+    "selectionMode": "SINGLE",
+    "stem": "第一次把科学的实践观引入认识论的是：（）",
+    "options": [
+      "费尔巴哈哲学",
+      "黑格尔哲学",
+      "马克思主义哲学",
+      "康德哲学"
+    ],
+    "correctAnswers": [
+      "马克思主义哲学"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-4",
+    "chapter": 2,
+    "position": 4,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义认识论是：（）",
+    "options": [
+      "能动的反映论",
+      "直观的反映论",
+      "经验论",
+      "先验论"
+    ],
+    "correctAnswers": [
+      "能动的反映论"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-5",
+    "chapter": 2,
+    "position": 5,
+    "selectionMode": "SINGLE",
+    "stem": "下列选项中正确表达了认识客体涵义的是：（）",
+    "options": [
+      "客体是实践和认识活动所指向的对象",
+      "客体是主体创造出来的对象",
+      "客体是外部自然界",
+      "客体是客观存在的事物"
+    ],
+    "correctAnswers": [
+      "客体是实践和认识活动所指向的对象"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-6",
+    "chapter": 2,
+    "position": 6,
+    "selectionMode": "SINGLE",
+    "stem": "“社会上一旦有技术上的需要，则这种需要会比十所大学更能把科学推向前进。”这句话最好地说明：（）",
+    "options": [
+      "实践产生了认识的需要",
+      "实践为认识提供了可能",
+      "实践使认识得以产生和发展",
+      "实践是检验认识的真理性的唯一标准"
+    ],
+    "correctAnswers": [
+      "实践产生了认识的需要"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-7",
+    "chapter": 2,
+    "position": 7,
+    "selectionMode": "SINGLE",
+    "stem": "人类认识发展的根本动力在于：（）",
+    "options": [
+      "人类需要和欲望的不断增长",
+      "人类社会实践的不断发展",
+      "人类认识器官的逐渐发达",
+      "人类道德水平的不断提高"
+    ],
+    "correctAnswers": [
+      "人类社会实践的不断发展"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-8",
+    "chapter": 2,
+    "position": 8,
+    "selectionMode": "SINGLE",
+    "stem": "实践是认识的唯一来源表明：（）",
+    "options": [
+      "只有直接经验来自实践",
+      "只要参加实践活动就能获得正确认识",
+      "一切认识都要直接参加实践活动才能获得",
+      "一切认识归根到底都是从实践中获得的"
+    ],
+    "correctAnswers": [
+      "一切认识归根到底都是从实践中获得的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-9",
+    "chapter": 2,
+    "position": 9,
+    "selectionMode": "SINGLE",
+    "stem": "直接经验与间接经验的关系是：（）",
+    "options": [
+      "感性认识与理性认识的关系",
+      "直观与反思的关系",
+      "实践与反映的关系",
+      "认识的“源”与“流”的关系"
+    ],
+    "correctAnswers": [
+      "认识的“源”与“流”的关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-10",
+    "chapter": 2,
+    "position": 10,
+    "selectionMode": "SINGLE",
+    "stem": "“从物到感觉和思想”与“从思想和感觉到物”的对立，属于：（）",
+    "options": [
+      "辩证法和形而上学的对立",
+      "唯物论和唯心论两条认识路线的对立",
+      "主观唯心主义和客观唯心主义的对立",
+      "辩证唯物论与旧唯物论两条认识路线的对立"
+    ],
+    "correctAnswers": [
+      "唯物论和唯心论两条认识路线的对立"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-11",
+    "chapter": 2,
+    "position": 11,
+    "selectionMode": "SINGLE",
+    "stem": "唯物主义认识论和唯心主义认识论的根本区别在于：（）",
+    "options": [
+      "是否承认人有认识能力",
+      "是否承认认识是主体对客体的反映",
+      "是否承认世界是可以被认识的",
+      "是否承认认识世界是为了改造世界"
+    ],
+    "correctAnswers": [
+      "是否承认认识是主体对客体的反映"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-12",
+    "chapter": 2,
+    "position": 12,
+    "selectionMode": "SINGLE",
+    "stem": "下列命题中属于唯物主义反映论观点的是：（）",
+    "options": [
+      "自然科学是人的主观智慧所构造出来的知识体系",
+      "认识是不朽的灵魂对“理念世界的回忆”",
+      "一切知识都是来自对客观世界的感觉",
+      "圣人是生而知之的"
+    ],
+    "correctAnswers": [
+      "一切知识都是来自对客观世界的感觉"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-13",
+    "chapter": 2,
+    "position": 13,
+    "selectionMode": "SINGLE",
+    "stem": "认识是主体对客体的反映，这是：（）",
+    "options": [
+      "只有辩证唯物主义才承认的观点",
+      "唯心主义的错误观点",
+      "一切唯物主义都承认的观点",
+      "形而上学的观点"
+    ],
+    "correctAnswers": [
+      "一切唯物主义都承认的观点"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-14",
+    "chapter": 2,
+    "position": 14,
+    "selectionMode": "SINGLE",
+    "stem": "认识的本质是：（）",
+    "options": [
+      "主体对各种认识要素的建构",
+      "主体对客体的能动反映",
+      "主体对客体本质的内省",
+      "主体对客体信息的选择"
+    ],
+    "correctAnswers": [
+      "主体对客体的能动反映"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-15",
+    "chapter": 2,
+    "position": 15,
+    "selectionMode": "SINGLE",
+    "stem": "反映的能动性的基本标志是：（）",
+    "options": [
+      "目的性",
+      "计划性",
+      "创造性",
+      "摹写性"
+    ],
+    "correctAnswers": [
+      "创造性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-16",
+    "chapter": 2,
+    "position": 16,
+    "selectionMode": "SINGLE",
+    "stem": "感性认识和理性认识的根本区别在于：（）",
+    "options": [
+      "感性认识是包含错误的认识，理性认识是正确的认识",
+      "感性认识反映事物的现象，理性认识反映事物的本质",
+      "感性认识来源于社会实践，理性认识来源于抽象思维",
+      "感性认识产生于日常生活，理性认识产生于科学实验"
+    ],
+    "correctAnswers": [
+      "感性认识反映事物的现象，理性认识反映事物的本质"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-17",
+    "chapter": 2,
+    "position": 17,
+    "selectionMode": "SINGLE",
+    "stem": "坚持理性认识依赖于感性认识，就是坚持了认识论的：（）",
+    "options": [
+      "可知论",
+      "唯物论",
+      "辩证法",
+      "唯心论"
+    ],
+    "correctAnswers": [
+      "唯物论"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-18",
+    "chapter": 2,
+    "position": 18,
+    "selectionMode": "SINGLE",
+    "stem": "坚持感性认识有待于上升到理性认识，这体现了：（）",
+    "options": [
+      "认识论中的唯物论",
+      "认识论中的辩证法",
+      "认识论中的唯理论",
+      "认识论中的经验论"
+    ],
+    "correctAnswers": [
+      "认识论中的辩证法"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-19",
+    "chapter": 2,
+    "position": 19,
+    "selectionMode": "SINGLE",
+    "stem": "对同一句格言，年轻人所理解的意义，总没有饱经风霜的老年人所理解得广泛和深刻。这一哲学观点在认识论上说明了：（）",
+    "options": [
+      "理性认识包含感性认识",
+      "理性认识对实践有指导作用",
+      "老年人的认识在一切方面都超过青年人的认识",
+      "感性认识积累到一定程度就一定能上升为理性认识"
+    ],
+    "correctAnswers": [
+      "理性认识包含感性认识"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-20",
+    "chapter": 2,
+    "position": 20,
+    "selectionMode": "SINGLE",
+    "stem": "过分强调理性认识的可靠性和作用，否认感性认识的重要性的观点，在哲学上属于：（）",
+    "options": [
+      "可知论",
+      "不可知论",
+      "唯理论",
+      "经验论"
+    ],
+    "correctAnswers": [
+      "唯理论"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-21",
+    "chapter": 2,
+    "position": 21,
+    "selectionMode": "SINGLE",
+    "stem": "过分强调感性认识的可靠性和作用，否认理性认识的重要性的观点，在哲学上属于：（）",
+    "options": [
+      "唯理论",
+      "经验论",
+      "唯物主义",
+      "唯心主义"
+    ],
+    "correctAnswers": [
+      "经验论"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-22",
+    "chapter": 2,
+    "position": 22,
+    "selectionMode": "SINGLE",
+    "stem": "有些人在工作中单纯凭自己的经验办事，轻视理论的指导作用。他们在认识论上犯了：()",
+    "options": [
+      "类似唯心主义的先验论",
+      "类似唯理论的错误",
+      "类似客观主义的错误",
+      "类似经验论的错误"
+    ],
+    "correctAnswers": [
+      "类似经验论的错误"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-23",
+    "chapter": 2,
+    "position": 23,
+    "selectionMode": "SINGLE",
+    "stem": "霍尔巴赫认为人们对自然界的认识都起源于感觉，各种理智机能都是感觉机能派生出来的。他说：“只有物质才能对我们的感官起作用，没有感官就不可能有任何东西被我们所认识”。“经验要求人们活动，理性要求人们思考”。“认真思考过的经验则把我们引向理性，而理性是不能欺骗我们的。……理性使我们认识事物的真正本性，推知我们期待它们发生的结果。”撇开他的机械主义的缺陷，就感性认识与理性认识的关系而言，其观点是：（）",
+    "options": [
+      "唯物主义经验论",
+      "辩证唯物主义反映论",
+      "唯物主义唯理论",
+      "唯心主义经验论"
+    ],
+    "correctAnswers": [
+      "辩证唯物主义反映论"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-24",
+    "chapter": 2,
+    "position": 24,
+    "selectionMode": "SINGLE",
+    "stem": "人们常常不是先掌握了全部的事实材料再进行逻辑推理，得出正确结论，而是凭借少量的事实的启发，通过创造性联想，运用大胆的想象和“幻想”，实现对这些复杂事物的本质、结构或规律的认识。这种观点是：（）",
+    "options": [
+      "形而上学唯物主义的观点",
+      "辩证唯物主义的观点",
+      "唯心主义的观点",
+      "唯心主义唯理论的观点"
+    ],
+    "correctAnswers": [
+      "辩证唯物主义的观点"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-25",
+    "chapter": 2,
+    "position": 25,
+    "selectionMode": "SINGLE",
+    "stem": "“在实践基础上的理论创新是社会变革的先导”，这一命题：（）",
+    "options": [
+      "强调了认识对实践的决定作用",
+      "夸大了认识对实践的反作用",
+      "强调了认识对实践的能动作用",
+      "低估了实践对认识的决定作用"
+    ],
+    "correctAnswers": [
+      "强调了认识对实践的能动作用"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-26",
+    "chapter": 2,
+    "position": 26,
+    "selectionMode": "SINGLE",
+    "stem": "一个完整的认识过程是指：（）",
+    "options": [
+      "感觉——知觉——表象",
+      "概念——判断——推理",
+      "实践——认识——实践",
+      "感性认识——理性认识——感性认识"
+    ],
+    "correctAnswers": [
+      "实践——认识——实践"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-27",
+    "chapter": 2,
+    "position": 27,
+    "selectionMode": "SINGLE",
+    "stem": "“认识开始于感觉”，这是：（）",
+    "options": [
+      "唯物主义的观点",
+      "唯心主义的观点",
+      "唯物主义和唯心主义都承认的观点",
+      "辩证唯物主义的观点"
+    ],
+    "correctAnswers": [
+      "唯物主义和唯心主义都承认的观点"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-28",
+    "chapter": 2,
+    "position": 28,
+    "selectionMode": "SINGLE",
+    "stem": "判断对某一事物的认识是否完成的标志是：（）",
+    "options": [
+      "占有的感性材料是否十分丰富而又真实",
+      "感性认识是否已经上升到理性认识",
+      "对该事物的认识是否经过多次反复",
+      "对该事物的理论认识是否运用于实践，并取得预期效果"
+    ],
+    "correctAnswers": [
+      "对该事物的理论认识是否运用于实践，并取得预期效果"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-29",
+    "chapter": 2,
+    "position": 29,
+    "selectionMode": "SINGLE",
+    "stem": "概念、判断、推理是：（）",
+    "options": [
+      "理性认识的三种形式",
+      "感性认识的三种形式",
+      "社会心理的三种形式",
+      "意识形态的三种形式"
+    ],
+    "correctAnswers": [
+      "理性认识的三种形式"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-30",
+    "chapter": 2,
+    "position": 30,
+    "selectionMode": "SINGLE",
+    "stem": "真理是：（）",
+    "options": [
+      "被大多数人普遍认同的意见",
+      "客观事物及其规律",
+      "人们有用的观点或理论",
+      "人们对客观事物及其规律的正确认识"
+    ],
+    "correctAnswers": [
+      "人们对客观事物及其规律的正确认识"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-31",
+    "chapter": 2,
+    "position": 31,
+    "selectionMode": "SINGLE",
+    "stem": "关于真理，正确的说法是：（）",
+    "options": [
+      "真理即客观事物本身",
+      "有用就是真理",
+      "真理是人们对客观事物及其规律的正确认识",
+      "绝对真理和相对真理是两种不同的真理"
+    ],
+    "correctAnswers": [
+      "真理是人们对客观事物及其规律的正确认识"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-32",
+    "chapter": 2,
+    "position": 32,
+    "selectionMode": "SINGLE",
+    "stem": "真理的客观性决定了真理的：（）",
+    "options": [
+      "一元性",
+      "多元性",
+      "实用性",
+      "相对性"
+    ],
+    "correctAnswers": [
+      "一元性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-33",
+    "chapter": 2,
+    "position": 33,
+    "selectionMode": "SINGLE",
+    "stem": "真理的绝对性是指：（）",
+    "options": [
+      "真理不能继续发展",
+      "真理的无条件性、无限性",
+      "真理的运用不受条件限制",
+      "真理不需要检验"
+    ],
+    "correctAnswers": [
+      "真理的无条件性、无限性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-34",
+    "chapter": 2,
+    "position": 34,
+    "selectionMode": "SINGLE",
+    "stem": "辩证唯物主义认识论认为真理的本性是：（）",
+    "options": [
+      "主观的形式客观的内容",
+      "客观的形式主观的内容",
+      "主观同客观相符合",
+      "绝对性和相对性的统一"
+    ],
+    "correctAnswers": [
+      "主观同客观相符合"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-35",
+    "chapter": 2,
+    "position": 35,
+    "selectionMode": "SINGLE",
+    "stem": "“真理是思想形式，是人类经验的组织形式”，这是：（）",
+    "options": [
+      "主观唯心主义真理论",
+      "辩证唯物主义真理论",
+      "客观真理论",
+      "形而上学真理论"
+    ],
+    "correctAnswers": [
+      "主观唯心主义真理论"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-36",
+    "chapter": 2,
+    "position": 36,
+    "selectionMode": "SINGLE",
+    "stem": "任何科学理论都不能穷尽真理，而只能在实践中不断开辟认识真理的道路。这说明：（）",
+    "options": [
+      "真理具有客观性",
+      "真理具有绝对性",
+      "真理具有相对性",
+      "真理具有片面性"
+    ],
+    "correctAnswers": [
+      "真理具有相对性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-37",
+    "chapter": 2,
+    "position": 37,
+    "selectionMode": "SINGLE",
+    "stem": "真理的相对性应理解为：（）",
+    "options": [
+      "真理的内容没有确定性",
+      "真理和谬误之间没有固定的界限",
+      "没有确定的检验真理的标准",
+      "真理是主观对客观事物近似正确的反映"
+    ],
+    "correctAnswers": [
+      "真理是主观对客观事物近似正确的反映"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-38",
+    "chapter": 2,
+    "position": 38,
+    "selectionMode": "SINGLE",
+    "stem": "牛顿力学是科学史上的重要成果，直到今天仍然在指导人们的实践。但随着科学技术的发展，出现了许多牛顿力学不能解释的新的科学事实，于是诞生了如相对论和量子力学等这样的新的科学理论。这些科学发展事实说明了：（）",
+    "options": [
+      "科学真理具有相对性",
+      "科学真理是绝对的",
+      "人的认识能力是有限的",
+      "科学真理是人类永远无法认识的"
+    ],
+    "correctAnswers": [
+      "科学真理具有相对性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-39",
+    "chapter": 2,
+    "position": 39,
+    "selectionMode": "SINGLE",
+    "stem": "“当一个杰出的老科学家说什么是可能的时候，他差不多总是对的；但当他说什么是不可能的时候，他差不多总是错的。”这一名言的哲学意蕴是：（）",
+    "options": [
+      "在科学研究中，经验是不可靠的",
+      "事物的可能性是因人而异的",
+      "世界上一切事物只有可能性，没有不可能性",
+      "每代人所获得的真理性认识，既有绝对性，又有相对性"
+    ],
+    "correctAnswers": [
+      "每代人所获得的真理性认识，既有绝对性，又有相对性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-40",
+    "chapter": 2,
+    "position": 40,
+    "selectionMode": "SINGLE",
+    "stem": "真理与谬误之间的相互关系是：（）",
+    "options": [
+      "在任何情况下都是绝对对立的",
+      "没有相互转化的可能性",
+      "在一定条件下可以互相转化",
+      "两者之间没有原则区别"
+    ],
+    "correctAnswers": [
+      "在一定条件下可以互相转化"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-41",
+    "chapter": 2,
+    "position": 41,
+    "selectionMode": "SINGLE",
+    "stem": "检验真理的标准只能是：（）",
+    "options": [
+      "逻辑证明",
+      "客观事物",
+      "科学理论",
+      "社会实践"
+    ],
+    "correctAnswers": [
+      "社会实践"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-42",
+    "chapter": 2,
+    "position": 42,
+    "selectionMode": "SINGLE",
+    "stem": "实践之所以是检验真理的唯一标准是由：（）",
+    "options": [
+      "真理的相对性和绝对性决定的",
+      "真理的本性和实践的特点决定的",
+      "实践的具体性和历史性决定的",
+      "实践的有条件性和相对性决定的"
+    ],
+    "correctAnswers": [
+      "真理的本性和实践的特点决定的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-43",
+    "chapter": 2,
+    "position": 43,
+    "selectionMode": "SINGLE",
+    "stem": "逻辑证明是：（）",
+    "options": [
+      "实践标准的一个重要补充",
+      "实践标准以外的又一个检验标准",
+      "先于实践标准的检验真理的标准",
+      "优于实践标准的检验真理的标准"
+    ],
+    "correctAnswers": [
+      "实践标准的一个重要补充"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-44",
+    "chapter": 2,
+    "position": 44,
+    "selectionMode": "SINGLE",
+    "stem": "绝对真理和相对真理是：（）",
+    "options": [
+      "两种性质不同的真理",
+      "两种各自独立的真理",
+      "真理的两个不同阶段",
+      "客观真理的两种不同属性"
+    ],
+    "correctAnswers": [
+      "客观真理的两种不同属性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-45",
+    "chapter": 2,
+    "position": 45,
+    "selectionMode": "SINGLE",
+    "stem": "任何真理都有自己适用的条件和范围，这表明真理具有：（）",
+    "options": [
+      "相对性",
+      "阶级性",
+      "主观性",
+      "绝对性"
+    ],
+    "correctAnswers": [
+      "相对性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-46",
+    "chapter": 2,
+    "position": 46,
+    "selectionMode": "SINGLE",
+    "stem": "在下列成对的理论中，属于唯物主义与唯心主义对立的是：（）",
+    "options": [
+      "能动反映论与机械反映论的对立",
+      "反映论与先验论的对立",
+      "可知论与不可知论的对立",
+      "唯理论与经验论的对立"
+    ],
+    "correctAnswers": [
+      "反映论与先验论的对立"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-47",
+    "chapter": 2,
+    "position": 47,
+    "selectionMode": "SINGLE",
+    "stem": "“从群众中来，到群众中去”的工作方式和领导方法同辩证唯物主义认识论中的哪一个原理一致：（）",
+    "options": [
+      "从认识到实践，从实践到认识",
+      "从实践到认识，从认识到实践",
+      "从理性认识回到实践",
+      "从实践回到理性认识"
+    ],
+    "correctAnswers": [
+      "从实践到认识，从认识到实践"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-48",
+    "chapter": 2,
+    "position": 48,
+    "selectionMode": "SINGLE",
+    "stem": "在真理观上坚持辩证法，就必须承认：（）",
+    "options": [
+      "真理既是绝对的，又是相对的",
+      "真理既是感性的，又是理性的",
+      "真理的内容是客观的，形式是主观的",
+      "真理既是正确的，又包含错误因素"
+    ],
+    "correctAnswers": [
+      "真理既是绝对的，又是相对的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-49",
+    "chapter": 2,
+    "position": 49,
+    "selectionMode": "SINGLE",
+    "stem": "实践是检验认识真理性的唯一标准，这个标准：（）",
+    "options": [
+      "是绝对确定的",
+      "是不确定的",
+      "既是确定的又是不确定的",
+      "既是历史的又是逻辑的"
+    ],
+    "correctAnswers": [
+      "既是确定的又是不确定的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-50",
+    "chapter": 2,
+    "position": 50,
+    "selectionMode": "SINGLE",
+    "stem": "检验真理的实践标准之所以具有不确定性是因为：（）",
+    "options": [
+      "任何实践都是有人的主观因素参与其中的活动",
+      "作为检验真理标准的社会实践总要受历史条件的限制",
+      "任何实践都是客观物质活动",
+      "有些认识任何实践都无法检验的"
+    ],
+    "correctAnswers": [
+      "作为检验真理标准的社会实践总要受历史条件的限制"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-51",
+    "chapter": 2,
+    "position": 51,
+    "selectionMode": "SINGLE",
+    "stem": "马克思说：“人的思维是否具有客观的真理性，这不是一个理论问题，而是一个实践的问题。人应该在实践中证明自己思维的真理性，即自己思维的现实性和力量，自己思维的此岸性。”这句话表明：（）",
+    "options": [
+      "实践才是检验真理的唯一标准",
+      "实践是认识发展的动力",
+      "实践是认识的唯一来源",
+      "实践产生了认识的需要"
+    ],
+    "correctAnswers": [
+      "实践才是检验真理的唯一标准"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-52",
+    "chapter": 2,
+    "position": 52,
+    "selectionMode": "SINGLE",
+    "stem": "关于价值，正确的说法有：（）",
+    "options": [
+      "价值是主体的需要和利益",
+      "价值是客体的某种属性或性能",
+      "价值是客体满足主体需要的意义关系",
+      "价值是指是否值钱"
+    ],
+    "correctAnswers": [
+      "价值是客体满足主体需要的意义关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-53",
+    "chapter": 2,
+    "position": 53,
+    "selectionMode": "SINGLE",
+    "stem": "药物对于健康人并没有直接的价值，而对于病人则具有直接的价值，这突出地说明了价值具有的：（）",
+    "options": [
+      "客观性",
+      "主体性",
+      "社会历史性",
+      "多维性"
+    ],
+    "correctAnswers": [
+      "主体性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-single-54",
+    "chapter": 2,
+    "position": 54,
+    "selectionMode": "SINGLE",
+    "stem": "马克思说过：“搬运夫和哲学家之间的原始差别要比家犬和猎犬之间的差别小得多。他们之间的鸿沟是分工造成的。”这说明：（）",
+    "options": [
+      "人的认识能力和差别主要来源于后天的实践",
+      "人的差别主要取决于后天的主观努力程度",
+      "人的地位是由其出身决定的",
+      "人与人之间不存在先天差异"
+    ],
+    "correctAnswers": [
+      "人的认识能力和差别主要来源于后天的实践"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-1",
+    "chapter": 2,
+    "position": 101,
+    "selectionMode": "MULTIPLE",
+    "stem": "实践的中介系统包括：（）",
+    "options": [
+      "作为人的肢体延长、体能放大的工具系统",
+      "作为人的感官和大脑延伸、智力放大的工具系统",
+      "进入主体认识和实践范围的各种物质系统",
+      "各种形式的工具、手段以及运用、操作这些工具的程序和方法"
+    ],
+    "correctAnswers": [
+      "作为人的肢体延长、体能放大的工具系统",
+      "作为人的感官和大脑延伸、智力放大的工具系统",
+      "各种形式的工具、手段以及运用、操作这些工具的程序和方法"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-2",
+    "chapter": 2,
+    "position": 102,
+    "selectionMode": "MULTIPLE",
+    "stem": "认识的主体与客体之间的关系包括：（）",
+    "options": [
+      "实践关系",
+      "认识关系",
+      "价值关系",
+      "主从关系"
+    ],
+    "correctAnswers": [
+      "实践关系",
+      "认识关系",
+      "价值关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-3",
+    "chapter": 2,
+    "position": 103,
+    "selectionMode": "MULTIPLE",
+    "stem": "主体与客体相互作用的过程包括以下环节：（）",
+    "options": [
+      "确定实践目的和实践方案",
+      "通过一定的实践手段把实践方案变成实际的实践活动",
+      "通过反馈和调节，使实践目的、手段和结果按一定方向运行",
+      "通过改造主观世界而支配客观世界的运行"
+    ],
+    "correctAnswers": [
+      "确定实践目的和实践方案",
+      "通过一定的实践手段把实践方案变成实际的实践活动",
+      "通过反馈和调节，使实践目的、手段和结果按一定方向运行"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-4",
+    "chapter": 2,
+    "position": 104,
+    "selectionMode": "MULTIPLE",
+    "stem": "实践在认识中的决定作用表现在：（）",
+    "options": [
+      "实践产生了认识的需要",
+      "实践为认识提供了可能",
+      "实践使认识得以产生和发展",
+      "实践是检验认识的真理性的唯一标准"
+    ],
+    "correctAnswers": [
+      "实践产生了认识的需要",
+      "实践为认识提供了可能",
+      "实践使认识得以产生和发展",
+      "实践是检验认识的真理性的唯一标准"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-5",
+    "chapter": 2,
+    "position": 105,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列观点中包含实践对认识的决定作用原理的是：（）",
+    "options": [
+      "没有调查就没有发言权",
+      "百闻不如一见，百见不如一干",
+      "不登高山，不知天之高也；不临深溪，不知地之厚也",
+      "机遇偏爱有准备的头脑"
+    ],
+    "correctAnswers": [
+      "没有调查就没有发言权",
+      "百闻不如一见，百见不如一干",
+      "不登高山，不知天之高也；不临深溪，不知地之厚也"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-6",
+    "chapter": 2,
+    "position": 106,
+    "selectionMode": "MULTIPLE",
+    "stem": "实践是认识发展的动力，主要表现在：（）",
+    "options": [
+      "实践不断给人们提出新的认识课题",
+      "实践不断为人们提供新的经验材料",
+      "实践不断为人们提供新的认识工具",
+      "实践不断提高人们的认识能力QQ：DLUT0911"
+    ],
+    "correctAnswers": [
+      "实践不断给人们提出新的认识课题",
+      "实践不断为人们提供新的经验材料",
+      "实践不断为人们提供新的认识工具",
+      "实践不断提高人们的认识能力QQ：DLUT0911"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-7",
+    "chapter": 2,
+    "position": 107,
+    "selectionMode": "MULTIPLE",
+    "stem": "辩证唯物主义认识论与旧唯物主义认识论的区别表现在：（）",
+    "options": [
+      "是否承认认识是主观对客观世界的反映",
+      "是否承认认识是一个辩证发展过程",
+      "是否承认世界是可知的",
+      "是否承认实践对认识的决定作用"
+    ],
+    "correctAnswers": [
+      "是否承认认识是一个辩证发展过程",
+      "是否承认实践对认识的决定作用"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-8",
+    "chapter": 2,
+    "position": 108,
+    "selectionMode": "MULTIPLE",
+    "stem": "辩证唯物主义认识论认为，能动的反映具有如下特点：（）",
+    "options": [
+      "摹写性",
+      "创造性",
+      "直观性",
+      "被动性"
+    ],
+    "correctAnswers": [
+      "摹写性",
+      "创造性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-9",
+    "chapter": 2,
+    "position": 109,
+    "selectionMode": "MULTIPLE",
+    "stem": "反映的能动性具体表现在：（）",
+    "options": [
+      "不仅能够反映事物的现象，而且能够进一步揭示事物的本质和规律",
+      "不仅能够反映事物的现在，而且能够追溯过去和预测未来",
+      "不仅能够反映现实中的事物，而且能够塑造出现实中不存在的事物",
+      "不仅能够反映世界，而且能够创造世界"
+    ],
+    "correctAnswers": [
+      "不仅能够反映事物的现象，而且能够进一步揭示事物的本质和规律",
+      "不仅能够反映事物的现在，而且能够追溯过去和预测未来",
+      "不仅能够反映现实中的事物，而且能够塑造出现实中不存在的事物",
+      "不仅能够反映世界，而且能够创造世界"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-10",
+    "chapter": 2,
+    "position": 110,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列选项中属于感性认识和理性认识区别的有：（）",
+    "options": [
+      "感性认识反映事物的现象和外部联系，理性认识反映事物的本质和内部联系",
+      "感性认识反映事物的各个方面，理性认识反映事物的整体",
+      "感性认识包含着错误认识成份，理性认识是正确的认识",
+      "感性认识具有直接性和形象性，理性认识具有间接性和抽象性"
+    ],
+    "correctAnswers": [
+      "感性认识反映事物的现象和外部联系，理性认识反映事物的本质和内部联系",
+      "感性认识反映事物的各个方面，理性认识反映事物的整体",
+      "感性认识具有直接性和形象性，理性认识具有间接性和抽象性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-11",
+    "chapter": 2,
+    "position": 111,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列选项中，正确表述感性认识和理性认识关系的有：（）",
+    "options": [
+      "理性认识依赖于感性认识，必须以感性认识为基础",
+      "感性认识有待于发展和深化为理性认识",
+      "理性认识比感性认识真实可靠",
+      "感性认识和理性认识相互渗透"
+    ],
+    "correctAnswers": [
+      "理性认识依赖于感性认识，必须以感性认识为基础",
+      "感性认识有待于发展和深化为理性认识",
+      "感性认识和理性认识相互渗透"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-15",
+    "chapter": 2,
+    "position": 115,
+    "selectionMode": "MULTIPLE",
+    "stem": "科学家对1994年夏发生的彗星撞击木星的天文现象进行了准确的预报和大量的观察研究，这一事实表明：（）",
+    "options": [
+      "世界是可以认识的",
+      "人类已能预测一切自然现象",
+      "人类对宇宙的认识正在不断深化",
+      "人类对宇宙的认识是无止境的"
+    ],
+    "correctAnswers": [
+      "世界是可以认识的",
+      "人类对宇宙的认识正在不断深化",
+      "人类对宇宙的认识是无止境的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-16",
+    "chapter": 2,
+    "position": 116,
+    "selectionMode": "MULTIPLE",
+    "stem": "解放后，我们按照李四光的学说勘探石油，在所谓“贫油”的中国发现了丰富的石油储藏。而在人口问题上，马寅初的理论而长期未予重视，致使人口增长过快，给社会主义建设事业带来很大困难，这说明：（）",
+    "options": [
+      "实践是检验真理的唯一标准",
+      "意识对物质具有能动作用",
+      "科学理论是检验真理的标准",
+      "用科学理论指导实践，才能使人们的行动少走弯路"
+    ],
+    "correctAnswers": [
+      "实践是检验真理的唯一标准",
+      "意识对物质具有能动作用",
+      "用科学理论指导实践，才能使人们的行动少走弯路"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-17",
+    "chapter": 2,
+    "position": 117,
+    "selectionMode": "MULTIPLE",
+    "stem": "十六世纪，伽利略通过试验，证明亚里士多德关于两个不同重量的物体同时下落时，重物先落地，物体下落的速度与物体重量成正比的学说是错误的，说明：（）",
+    "options": [
+      "实践是认识的来源",
+      "实践是认识发展的动力",
+      "实践是检验真理的唯一标准",
+      "相对真理中包含着错误"
+    ],
+    "correctAnswers": [
+      "实践是认识的来源",
+      "实践是认识发展的动力",
+      "实践是检验真理的唯一标准"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-18",
+    "chapter": 2,
+    "position": 118,
+    "selectionMode": "MULTIPLE",
+    "stem": "“批判的武器当然不能代替武器的批判，物质的力量只能用物质的力量来摧毁，理论一经群众掌握，也会变成物质力量。”这一论断的哲学思想是：（）",
+    "options": [
+      "理论的作用可以通过实践表现出来",
+      "理论不能代替实践",
+      "理论本身就是物质的力量",
+      "理论对实践具有指导作用"
+    ],
+    "correctAnswers": [
+      "理论的作用可以通过实践表现出来",
+      "理论不能代替实践",
+      "理论对实践具有指导作用"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-19",
+    "chapter": 2,
+    "position": 119,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列属于中国传统哲学中唯心主义知行观的有：（）",
+    "options": [
+      "生而知之（孔子）",
+      "不虑而知（孟子）",
+      "不行而知（老子)",
+      "不登高山，不知天之高也，不临深溪，不知地之厚也（苟子）"
+    ],
+    "correctAnswers": [
+      "生而知之（孔子）",
+      "不虑而知（孟子）",
+      "不行而知（老子)"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-20",
+    "chapter": 2,
+    "position": 120,
+    "selectionMode": "MULTIPLE",
+    "stem": "在实际工作中应坚持“不唯书，不唯上，只唯实”，这一思想方法表明：（）",
+    "options": [
+      "一切要从实际出发",
+      "一切结论应产生于调查研究之后",
+      "上级指示和决议可以执行，也可以不执行",
+      "书本知识对实际工作是不重要的"
+    ],
+    "correctAnswers": [
+      "一切要从实际出发",
+      "一切结论应产生于调查研究之后"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-21",
+    "chapter": 2,
+    "position": 121,
+    "selectionMode": "MULTIPLE",
+    "stem": "真理具有客观性，真理的客观性是指：（）",
+    "options": [
+      "真理是不依赖于意识的客观存在",
+      "真理的内容是客观的",
+      "真理是不依赖于意识的客观规律",
+      "真理的检验标准是客观的社会实践"
+    ],
+    "correctAnswers": [
+      "真理的内容是客观的",
+      "真理的检验标准是客观的社会实践"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-22",
+    "chapter": 2,
+    "position": 122,
+    "selectionMode": "MULTIPLE",
+    "stem": "真理具有相对性，真理的相对性是指：（）",
+    "options": [
+      "真理中都包含着错误成分，需要修正",
+      "真理是对事物某些方面的正确反映，需要扩展",
+      "真理是抽象的，需要与实践相结合",
+      "真理是对事物一定程度近似正确的反映，需要深化"
+    ],
+    "correctAnswers": [
+      "真理是对事物某些方面的正确反映，需要扩展",
+      "真理是对事物一定程度近似正确的反映，需要深化"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-23",
+    "chapter": 2,
+    "position": 123,
+    "selectionMode": "MULTIPLE",
+    "stem": "同一棵大树，在木匠的眼中是木材，画家看到的是色彩和色调，植物学家看到的是它的形态特征，这是由于：（）",
+    "options": [
+      "人的感觉受理性指导",
+      "人的认识具有能动性",
+      "理性认识是感性认识的基础",
+      "已有的认识影响感觉活动"
+    ],
+    "correctAnswers": [
+      "人的感觉受理性指导",
+      "人的认识具有能动性",
+      "已有的认识影响感觉活动"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-2-multiple-24",
+    "chapter": 2,
+    "position": 124,
+    "selectionMode": "MULTIPLE",
+    "stem": "价值具有客观性，表现在：（）",
+    "options": [
+      "人的需要是客观的",
+      "用来满足人的需要的对象具有客观性",
+      "价值是客体本身所具有的",
+      "满足人的需要的过程和结果是客观的"
+    ],
+    "correctAnswers": [
+      "人的需要是客观的",
+      "用来满足人的需要的对象具有客观性",
+      "满足人的需要的过程和结果是客观的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-1",
+    "chapter": 3,
+    "position": 1,
+    "selectionMode": "SINGLE",
+    "stem": "社会历史观的基本问题：（）",
+    "options": [
+      "生产力和生产关系的问题",
+      "社会规律和主观意识的关系问题",
+      "社会存在和社会意识的关系问题",
+      "自然和社会的关系问题"
+    ],
+    "correctAnswers": [
+      "社会存在和社会意识的关系问题"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-2",
+    "chapter": 3,
+    "position": 2,
+    "selectionMode": "SINGLE",
+    "stem": "在人类社会发展中起决定作用的因素是：（）",
+    "options": [
+      "生产方式",
+      "地理条件",
+      "先进的社会意识",
+      "人口因素"
+    ],
+    "correctAnswers": [
+      "生产方式"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-3",
+    "chapter": 3,
+    "position": 3,
+    "selectionMode": "SINGLE",
+    "stem": "生产方式指人类借以向自然界谋取物质生活资料的方式，包括：（）",
+    "options": [
+      "劳动者和劳动工具两个方面",
+      "劳动资料和劳动对象两个方面",
+      "生产关系和生产资料两个方面",
+      "生产力和生产关系两个方面"
+    ],
+    "correctAnswers": [
+      "生产力和生产关系两个方面"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-4",
+    "chapter": 3,
+    "position": 4,
+    "selectionMode": "SINGLE",
+    "stem": "地理环境对社会发展的作用主要通过：（）",
+    "options": [
+      "对人的心理素质的影响得以实现",
+      "对人的生理结构的影响得以实现",
+      "对民族气质的影响得以实现",
+      "对生产过程的影响得以实现"
+    ],
+    "correctAnswers": [
+      "对生产过程的影响得以实现"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-5",
+    "chapter": 3,
+    "position": 5,
+    "selectionMode": "SINGLE",
+    "stem": "人口因素在社会发展中的作用是：（）",
+    "options": [
+      "决定社会制度的性质",
+      "决定社会制度的更替",
+      "制约和影响社会发展",
+      "决定国家的贫富强弱"
+    ],
+    "correctAnswers": [
+      "制约和影响社会发展"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-6",
+    "chapter": 3,
+    "position": 6,
+    "selectionMode": "SINGLE",
+    "stem": "人类社会存在和发展的物质基础是：（）",
+    "options": [
+      "社会生产",
+      "自然环境的物质基础",
+      "从事物质生产活动的人",
+      "物质资料的生产方式"
+    ],
+    "correctAnswers": [
+      "物质资料的生产方式"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-7",
+    "chapter": 3,
+    "position": 7,
+    "selectionMode": "SINGLE",
+    "stem": "一切社会意识所共有的本质特征在于：（）",
+    "options": [
+      "它们具有阶级性",
+      "它们是对社会存在的反映",
+      "它们是上层建筑的组成部分",
+      "一视同仁地为一切经济基础服务"
+    ],
+    "correctAnswers": [
+      "它们是对社会存在的反映"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-8",
+    "chapter": 3,
+    "position": 8,
+    "selectionMode": "SINGLE",
+    "stem": "社会意识相对独立性的最突出表现在：（）",
+    "options": [
+      "与社会存在发展的不平衡性",
+      "具有历史的继承性",
+      "对社会存在具有能动的反作用",
+      "社会意识各形式之间相互影响"
+    ],
+    "correctAnswers": [
+      "对社会存在具有能动的反作用"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-9",
+    "chapter": 3,
+    "position": 9,
+    "selectionMode": "SINGLE",
+    "stem": "大众心理影响经济走势，能正确解释这一现象的观点是：（）",
+    "options": [
+      "社会意识对社会存在具有决定作用",
+      "社会心理可以左右社会发展发向",
+      "只有正确的社会意识才能影响社会发展",
+      "社会意识反作用于社会存在"
+    ],
+    "correctAnswers": [
+      "社会意识反作用于社会存在"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-10",
+    "chapter": 3,
+    "position": 10,
+    "selectionMode": "SINGLE",
+    "stem": "列宁说：“意识到自己的奴隶地位而与之作斗争，是革命家。没有意识到自己的奴隶地位而过着默默无言、浑浑噩噩、忍气吞声的奴隶生活的奴隶，是十足的奴隶。对奴隶生活的各种好处津津乐道并对和善的好主人感激不尽以至垂涎欲滴的奴隶是奴才，无耻之徒。”这三种奴隶的思想意识之所有有如此巨大的差异，是由于：（）",
+    "options": [
+      "社会意识并不都是社会存在的反映",
+      "社会意识与社会存在的发展具有不平衡性",
+      "社会意识各种形式之间相互影响及各自具有历史继承性",
+      "社会意识对社会存在具有能动的反作用"
+    ],
+    "correctAnswers": [
+      "社会意识与社会存在的发展具有不平衡性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-11",
+    "chapter": 3,
+    "position": 11,
+    "selectionMode": "SINGLE",
+    "stem": "先进的社会意识推动社会进步的根本原因是：（）",
+    "options": [
+      "先进的社会意识不受社会物质生活条件限制",
+      "先进的社会意识在阶级社会里是超阶级的",
+      "先进的社会意识有相对独立性",
+      "先进的社会意识正确反映了社会发展的客观要求"
+    ],
+    "correctAnswers": [
+      "先进的社会意识正确反映了社会发展的客观要求"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-12",
+    "chapter": 3,
+    "position": 12,
+    "selectionMode": "SINGLE",
+    "stem": "生产力范畴反映的是：（）",
+    "options": [
+      "人与社会之间的关系",
+      "人与自然之间的关系",
+      "人与人之间的社会关系",
+      "人与劳动产品之间的关系"
+    ],
+    "correctAnswers": [
+      "人与自然之间的关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-13",
+    "chapter": 3,
+    "position": 13,
+    "selectionMode": "SINGLE",
+    "stem": "衡量生产力水平的客观尺度是：（）",
+    "options": [
+      "劳动工具的状况",
+      "劳动者的素质",
+      "劳动对象的广度和深度",
+      "劳动产品的数量和质量"
+    ],
+    "correctAnswers": [
+      "劳动工具的状况"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-14",
+    "chapter": 3,
+    "position": 14,
+    "selectionMode": "SINGLE",
+    "stem": "劳动资料作为物的要素，是“死的劳动”。“自然界没有制造出任何机器，没有制造出机车、铁路、电报、走锭精纺机等等。它们是人类劳动的产物，是变成了人类意志驾驭自然的器官或人类在自然界活动的器官的自然物质。它们是人类的手创造出来的人类头脑的器官；是物化的知识力量。”这些话是要说明：（）",
+    "options": [
+      "科学技术是生产力的第一要素",
+      "劳动资料是不重要的",
+      "劳动者是生产力的第一要素",
+      "人工自然（如机车、铁路等）是人的意志的产物"
+    ],
+    "correctAnswers": [
+      "劳动者是生产力的第一要素"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-15",
+    "chapter": 3,
+    "position": 15,
+    "selectionMode": "SINGLE",
+    "stem": "先进生产力的集中体现和主要标志是：（）",
+    "options": [
+      "劳动者",
+      "劳动对象",
+      "科学技术",
+      "管理方式"
+    ],
+    "correctAnswers": [
+      "科学技术"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-16",
+    "chapter": 3,
+    "position": 16,
+    "selectionMode": "SINGLE",
+    "stem": "人类全部社会关系中最基础的关系是：（）",
+    "options": [
+      "生产关系",
+      "血缘关系",
+      "政治关系",
+      "思想关系"
+    ],
+    "correctAnswers": [
+      "生产关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-17",
+    "chapter": 3,
+    "position": 17,
+    "selectionMode": "SINGLE",
+    "stem": "生产关系是人们在生产过程中结成的：（）",
+    "options": [
+      "人与自然的关系",
+      "人与人的物质利益关系",
+      "管理与被管理的关系",
+      "分工协作关系"
+    ],
+    "correctAnswers": [
+      "人与人的物质利益关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-18",
+    "chapter": 3,
+    "position": 18,
+    "selectionMode": "SINGLE",
+    "stem": "在生产关系中起决定作用的是：（）",
+    "options": [
+      "生产资料所有制",
+      "产品的分配和交换",
+      "在生产中人与人的关系",
+      "管理者和生产者的不同地位"
+    ],
+    "correctAnswers": [
+      "生产资料所有制"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-19",
+    "chapter": 3,
+    "position": 19,
+    "selectionMode": "SINGLE",
+    "stem": "划分生产关系类型的基本标志是：（）",
+    "options": [
+      "产品的分配形式",
+      "生产资料的所有制形式",
+      "人们在生产中的地位",
+      "生产关系与生产力的矛盾性质"
+    ],
+    "correctAnswers": [
+      "生产资料的所有制形式"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-20",
+    "chapter": 3,
+    "position": 20,
+    "selectionMode": "SINGLE",
+    "stem": "生产力发展的社会条件中，最基本最重要的是：（）",
+    "options": [
+      "政治法律制度",
+      "生产关系",
+      "历史文化传统",
+      "伦理道德规范"
+    ],
+    "correctAnswers": [
+      "生产关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-21",
+    "chapter": 3,
+    "position": 21,
+    "selectionMode": "SINGLE",
+    "stem": "人类社会发展的一般规律是：（）",
+    "options": [
+      "生产方式内部的矛盾规律",
+      "社会存在和社会意识的矛盾规律",
+      "物质生产和精神生产的矛盾规律",
+      "生产力和生产关系、经济基础和上层建筑之间的矛盾运动规律"
+    ],
+    "correctAnswers": [
+      "生产力和生产关系、经济基础和上层建筑之间的矛盾运动规律"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-22",
+    "chapter": 3,
+    "position": 22,
+    "selectionMode": "SINGLE",
+    "stem": "我国社会主义初级阶段实行以公有制为主体、多种所有制经济共同发展的基本经济制度，促进了生产力的发展，说明实行这种制度遵循了：（）",
+    "options": [
+      "社会存在决定社会意识的原理",
+      "经济基础决定上层建筑的原理",
+      "生产关系一定要适合生产力状况的规律",
+      "上层建筑一定要适合经济制度状况的规律"
+    ],
+    "correctAnswers": [
+      "生产关系一定要适合生产力状况的规律"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-23",
+    "chapter": 3,
+    "position": 23,
+    "selectionMode": "SINGLE",
+    "stem": "一定社会形态的经济基础是：（）",
+    "options": [
+      "生产力",
+      "该社会的各种生产关系",
+      "政治制度和法律制度",
+      "由社会一定发展阶段的生产力所决定的生产关系的总和"
+    ],
+    "correctAnswers": [
+      "由社会一定发展阶段的生产力所决定的生产关系的总和"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-24",
+    "chapter": 3,
+    "position": 24,
+    "selectionMode": "SINGLE",
+    "stem": "上层建筑是指：（）",
+    "options": [
+      "社会的经济制度",
+      "科学技术",
+      "社会生产关系",
+      "建立在一定社会经济基础之上的意识形态及相应的制度、组织和和设施"
+    ],
+    "correctAnswers": [
+      "建立在一定社会经济基础之上的意识形态及相应的制度、组织和和设施"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-25",
+    "chapter": 3,
+    "position": 25,
+    "selectionMode": "SINGLE",
+    "stem": "上层建筑的核心是：（）",
+    "options": [
+      "社会意识形态",
+      "政治法律思想",
+      "国家政权",
+      "政体"
+    ],
+    "correctAnswers": [
+      "国家政权"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-26",
+    "chapter": 3,
+    "position": 26,
+    "selectionMode": "SINGLE",
+    "stem": "下列各组社会意识形式中，完全不属于意识形态的有：（）",
+    "options": [
+      "道德、逻辑学、政治思想",
+      "法律思想、文学、逻辑学",
+      "哲学、艺术、宗教",
+      "自然科学、逻辑学、语言学"
+    ],
+    "correctAnswers": [
+      "自然科学、逻辑学、语言学"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-27",
+    "chapter": 3,
+    "position": 27,
+    "selectionMode": "SINGLE",
+    "stem": "上层建筑对社会发展是否起促进作用，取决于：（）",
+    "options": [
+      "国家政权的阶级属性",
+      "社会意识形态的性质",
+      "它是否能有效地为自己的经济基础服务",
+      "它所维护的经济基础是否适合生产力发展的客观要求"
+    ],
+    "correctAnswers": [
+      "它所维护的经济基础是否适合生产力发展的客观要求"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-28",
+    "chapter": 3,
+    "position": 28,
+    "selectionMode": "SINGLE",
+    "stem": "资本主义政体的现状说明：（）",
+    "options": [
+      "政体和国体是没有联系的",
+      "有何种国体就有何种政体",
+      "有何种政体就有何种国体",
+      "政体和国体既有联系又有区别"
+    ],
+    "correctAnswers": [
+      "政体和国体既有联系又有区别"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-29",
+    "chapter": 3,
+    "position": 29,
+    "selectionMode": "SINGLE",
+    "stem": "社会形态是：（）",
+    "options": [
+      "生产力和生产关系的统一",
+      "社会存在和社会意识的统一",
+      "物质世界和精神世界的统一",
+      "同生产力发展一定阶段相适应的经济基础和上层建筑的统一体"
+    ],
+    "correctAnswers": [
+      "同生产力发展一定阶段相适应的经济基础和上层建筑的统一体"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-30",
+    "chapter": 3,
+    "position": 30,
+    "selectionMode": "SINGLE",
+    "stem": "在历史发展进程中，欧洲许多国家按顺序经历了原始社会、奴隶社会、封建社会和资本主义社会的发展历程。中国大部分地区由封建社会未经资本主义社会直接过渡到社会主义社会，而西藏、云南等部分小数民族地区却直接由奴隶社会直接进入社会主义社会。这些情况说明了：（）",
+    "options": [
+      "社会历史发展道路的统一性",
+      "社会历史发展道路的多样性",
+      "社会历史发展道路的曲折性",
+      "社会历史发展道路的决定性"
+    ],
+    "correctAnswers": [
+      "社会历史发展道路的多样性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-31",
+    "chapter": 3,
+    "position": 31,
+    "selectionMode": "SINGLE",
+    "stem": "阶级在实质上是一个：（）",
+    "options": [
+      "思想范畴",
+      "经济范畴",
+      "政治范畴",
+      "文化范畴"
+    ],
+    "correctAnswers": [
+      "经济范畴"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-32",
+    "chapter": 3,
+    "position": 32,
+    "selectionMode": "SINGLE",
+    "stem": "划分阶级的主要标志是各种社会集团：（）",
+    "options": [
+      "在国家政权中的不同地位",
+      "在劳动组织中的不同作用",
+      "取得劳动产品的不同方式",
+      "对生产资料的不同关系"
+    ],
+    "correctAnswers": [
+      "对生产资料的不同关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-33",
+    "chapter": 3,
+    "position": 33,
+    "selectionMode": "SINGLE",
+    "stem": "推动阶级社会发展的直接动力是：（）",
+    "options": [
+      "社会基本矛盾",
+      "阶级斗争",
+      "社会改革",
+      "科学技术"
+    ],
+    "correctAnswers": [
+      "阶级斗争"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-34",
+    "chapter": 3,
+    "position": 34,
+    "selectionMode": "SINGLE",
+    "stem": "阶级斗争对阶级社会发展的推动作用突出表现在：（）",
+    "options": [
+      "生产力的发展",
+      "生产关系的变革",
+      "社会形态的更替",
+      "科技的进步"
+    ],
+    "correctAnswers": [
+      "社会形态的更替"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-35",
+    "chapter": 3,
+    "position": 35,
+    "selectionMode": "SINGLE",
+    "stem": "社会革命根源于：（）",
+    "options": [
+      "人口太多",
+      "少数英雄人物组织暴动",
+      "先进思想和革命理论的传播",
+      "社会基本矛盾的尖锐化"
+    ],
+    "correctAnswers": [
+      "社会基本矛盾的尖锐化"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-36",
+    "chapter": 3,
+    "position": 36,
+    "selectionMode": "SINGLE",
+    "stem": "社会主义改革的根本目的在于：（）",
+    "options": [
+      "改变社会主义制度",
+      "完善社会主义制度",
+      "解放和发展生产力",
+      "实现社会公平"
+    ],
+    "correctAnswers": [
+      "解放和发展生产力"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-37",
+    "chapter": 3,
+    "position": 37,
+    "selectionMode": "SINGLE",
+    "stem": "“蒸汽、电力和自动纺织机甚至是比巴尔贝斯、拉斯拜尔和布朗基诸位公民更危险万分的革命家。”这一论断的含义是：（）",
+    "options": [
+      "科学技术是历史上起推动作用的革命力量",
+      "科学技术是历史变革中的唯一决定性力量",
+      "滥用科技革命的成果会对人类造成“危险”",
+      "科学技术是一切社会变革中的自主性力量"
+    ],
+    "correctAnswers": [
+      "科学技术是历史上起推动作用的革命力量"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-38",
+    "chapter": 3,
+    "position": 38,
+    "selectionMode": "SINGLE",
+    "stem": "人民群众既是历史的“剧中人”，又是历史的“剧作者”，这是：（）",
+    "options": [
+      "唯心主义的观点",
+      "折中主义的观点",
+      "历史唯物主义的观点",
+      "历史循环论的观点"
+    ],
+    "correctAnswers": [
+      "历史唯物主义的观点"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-39",
+    "chapter": 3,
+    "position": 39,
+    "selectionMode": "SINGLE",
+    "stem": "英雄史观的理论出发点是：（）",
+    "options": [
+      "社会意识对社会存在具有能动作用",
+      "人是社会历史的主体",
+      "社会意识决定社会存在",
+      "社会运动受偶然性支配"
+    ],
+    "correctAnswers": [
+      "社会意识决定社会存在"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-40",
+    "chapter": 3,
+    "position": 40,
+    "selectionMode": "SINGLE",
+    "stem": "梁启超说：“大人物心理之动进稍易其轨而全部历史可以改观”。胡适说：英雄人物“一言可以兴邦，一言可以丧邦”。这些观点是：（）",
+    "options": [
+      "群众史观",
+      "英雄史观",
+      "杰出人物有重大历史作用的观点",
+      "机械论观点"
+    ],
+    "correctAnswers": [
+      "英雄史观"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-41",
+    "chapter": 3,
+    "position": 41,
+    "selectionMode": "SINGLE",
+    "stem": "人类区别于动物的根本标志是：（）",
+    "options": [
+      "制造和使用工具",
+      "具有宗教信仰",
+      "具有语言文字",
+      "具有思想意识"
+    ],
+    "correctAnswers": [
+      "制造和使用工具"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-42",
+    "chapter": 3,
+    "position": 42,
+    "selectionMode": "SINGLE",
+    "stem": "“历史不过是追求着自己目的的人的活动而已”，这句话表明：（）",
+    "options": [
+      "人是研究社会历史的出发点",
+      "人们自己创造自己的历史",
+      "历史发展的方向是人自己决定的",
+      "人的自我保存和发展是历史的原动力"
+    ],
+    "correctAnswers": [
+      "人们自己创造自己的历史"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-43",
+    "chapter": 3,
+    "position": 43,
+    "selectionMode": "SINGLE",
+    "stem": "人民群众是历史的创造者，其根本原因在于人民群众：（）",
+    "options": [
+      "占人口大多数",
+      "是社会生产力的体现者",
+      "具有先进思想",
+      "掌握历史发展规律"
+    ],
+    "correctAnswers": [
+      "是社会生产力的体现者"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-44",
+    "chapter": 3,
+    "position": 44,
+    "selectionMode": "SINGLE",
+    "stem": "制约人民群众创造历史的决定性条件是：（）",
+    "options": [
+      "经济条件",
+      "法律制度",
+      "传统观念",
+      "文化水平"
+    ],
+    "correctAnswers": [
+      "经济条件"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-45",
+    "chapter": 3,
+    "position": 45,
+    "selectionMode": "SINGLE",
+    "stem": "唯物史观和唯心史观在历史创造者问题上的根本分歧在于是否承认：（）",
+    "options": [
+      "普通个人在历史发展中的作用",
+      "人民群众是推动历史发展的决定力量",
+      "思想动机在历史发展中的作用",
+      "杰出人物在历史发展中的作用"
+    ],
+    "correctAnswers": [
+      "人民群众是推动历史发展的决定力量"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-46",
+    "chapter": 3,
+    "position": 46,
+    "selectionMode": "SINGLE",
+    "stem": "社会精神财富的源泉是：（）",
+    "options": [
+      "客观的物质世界",
+      "脑力劳动者的集体智慧",
+      "思想家们的创造性思维",
+      "人民群众的社会实践"
+    ],
+    "correctAnswers": [
+      "人民群众的社会实践"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-47",
+    "chapter": 3,
+    "position": 47,
+    "selectionMode": "SINGLE",
+    "stem": "历史发展是“合力”作用的结果，这就是说：（）",
+    "options": [
+      "历史发展无规律可循",
+      "历史发展是无法认识的",
+      "历史发展的因素是复杂的",
+      "社会中的每个人的意志和作用都是“合力”的一部分"
+    ],
+    "correctAnswers": [
+      "社会中的每个人的意志和作用都是“合力”的一部分"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-48",
+    "chapter": 3,
+    "position": 48,
+    "selectionMode": "SINGLE",
+    "stem": "人的本质决定于它的：（）",
+    "options": [
+      "生物性",
+      "社会性",
+      "阶级性",
+      "历史性"
+    ],
+    "correctAnswers": [
+      "社会性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-49",
+    "chapter": 3,
+    "position": 49,
+    "selectionMode": "SINGLE",
+    "stem": "马克思在《关于费尔巴哈的提纲》中指出，人的本质在其现实性上是：（）",
+    "options": [
+      "自然属性和社会属性的内在统一",
+      "所有人共同属性的概括",
+      "一切社会关系的总和",
+      "理性的外化"
+    ],
+    "correctAnswers": [
+      "一切社会关系的总和"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-50",
+    "chapter": 3,
+    "position": 50,
+    "selectionMode": "SINGLE",
+    "stem": "历史人物在历史上的作用表现为：（）",
+    "options": [
+      "加速或延缓历史发展进程",
+      "改变历史发展的规律",
+      "决定历史时代的根本特点",
+      "决定历史发展的方向"
+    ],
+    "correctAnswers": [
+      "加速或延缓历史发展进程"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-51",
+    "chapter": 3,
+    "position": 51,
+    "selectionMode": "SINGLE",
+    "stem": "在个人及其意志对社会发展的作用问题上，历史唯物主义认为：（）",
+    "options": [
+      "任何人对社会发展的总结果都起着作用，因而都包含在这个总结果中",
+      "任何人的意志都必然是合乎社会发展规律的意志",
+      "任何人都不能对社会发展的进程产生影响",
+      "任何人的意志都只能受社会发展规律的支配而不能有自由"
+    ],
+    "correctAnswers": [
+      "任何人对社会发展的总结果都起着作用，因而都包含在这个总结果中"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-52",
+    "chapter": 3,
+    "position": 52,
+    "selectionMode": "SINGLE",
+    "stem": "马克思曾写到：“某一个地方创造出来的生产力，特别是发明，在往后的发展中是否会失传，取决于交往扩展的情况。当交往只限于毗邻地区的时候，每一种发明在每一个地区都必须重新开始。”这句话是要着重说明：（）",
+    "options": [
+      "社会交往促进社会关系的变革",
+      "社会交往促进人自身的发展",
+      "社会交往是科技文化传承和发展的重要途径",
+      "社会交往的基础是社会生产活动"
+    ],
+    "correctAnswers": [
+      "社会交往是科技文化传承和发展的重要途径"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-single-53",
+    "chapter": 3,
+    "position": 53,
+    "selectionMode": "SINGLE",
+    "stem": "20世纪50年代，北大荒人烟稀少、一片荒凉。由于人口剧增，生产力水平低下，吃饭问题成为中国面临的首要问题，于是人们不得不靠扩大耕地面积增加粮食产量，经过半个世纪的开垦，北大荒成了全国闻名的“北大仓”。然而由于过度开垦已经造成了许多生态问题。现在，黑龙江垦区全面停止开荒，退耕还“荒”。这说明：（）",
+    "options": [
+      "人与自然的和谐最终以恢复原始生态为归宿",
+      "人们改造自然的一切行为都会遭到“自然界的报复”",
+      "人在自然界面前总是处于被支配的地位",
+      "人们应合理地调节人与自然之间的物质变换"
+    ],
+    "correctAnswers": [
+      "人们应合理地调节人与自然之间的物质变换"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-1",
+    "chapter": 3,
+    "position": 101,
+    "selectionMode": "MULTIPLE",
+    "stem": "唯心史观的局限性表现在：（）",
+    "options": [
+      "至多是考察了人们历史活动的思想动机，没有看到精神因素背后起决定作用的物质因素及其规律的作用",
+      "至多是考察了杰出人物、领袖人物或其他重要历史人物在历史变迁中的作用，而没能客观地说明人民群众创造历史的活动及其意义",
+      "看到了科学技术对人类社会发展的积极作用，没有看其消极的影响",
+      "看到了创造物质财富的重要意义，而没有看到创造精神财富的积极意义"
+    ],
+    "correctAnswers": [
+      "至多是考察了人们历史活动的思想动机，没有看到精神因素背后起决定作用的物质因素及其规律的作用",
+      "至多是考察了杰出人物、领袖人物或其他重要历史人物在历史变迁中的作用，而没能客观地说明人民群众创造历史的活动及其意义"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-2",
+    "chapter": 3,
+    "position": 102,
+    "selectionMode": "MULTIPLE",
+    "stem": "社会存在包括：（）",
+    "options": [
+      "生产关系",
+      "地理环境",
+      "物质生活资料的生产及生产方式",
+      "人口因素"
+    ],
+    "correctAnswers": [
+      "地理环境",
+      "物质生活资料的生产及生产方式",
+      "人口因素"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-3",
+    "chapter": 3,
+    "position": 103,
+    "selectionMode": "MULTIPLE",
+    "stem": "生产方式是社会历史发展的决定力量，这是因为：（）",
+    "options": [
+      "物质生产活动及生产方式是人类社会赖以存在和发展的前提，是人类其他一切活动的首要前提",
+      "物质生产活动及生产方式决定的社会的结构、性质和面貌，制约着人们的全部社会生活",
+      "物质生产活动及生产方式的变化发展决定整个社会历史的变化发展，决定社会形态从低级向高级的更替和发展",
+      "社会存在的发展不会受到社会意识的作用"
+    ],
+    "correctAnswers": [
+      "物质生产活动及生产方式是人类社会赖以存在和发展的前提，是人类其他一切活动的首要前提",
+      "物质生产活动及生产方式决定的社会的结构、性质和面貌，制约着人们的全部社会生活",
+      "物质生产活动及生产方式的变化发展决定整个社会历史的变化发展，决定社会形态从低级向高级的更替和发展"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-4",
+    "chapter": 3,
+    "position": 104,
+    "selectionMode": "MULTIPLE",
+    "stem": "地理环境和人口因素在社会历史发展中的作用：（）",
+    "options": [
+      "是社会历史发展的决定力量",
+      "对社会发展起加速或延缓的作用",
+      "都不能脱离社会生产而发生作用",
+      "都不能决定社会的性质和社会形态的更替"
+    ],
+    "correctAnswers": [
+      "对社会发展起加速或延缓的作用",
+      "都不能脱离社会生产而发生作用",
+      "都不能决定社会的性质和社会形态的更替"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-5",
+    "chapter": 3,
+    "position": 105,
+    "selectionMode": "MULTIPLE",
+    "stem": "正确地理解地理环境同人类社会关系原理的意义，要求我们：（）",
+    "options": [
+      "合理地开发自然资源，减少资源浪费",
+      "不要破坏生态平衡，要保护人和自然的协调关系",
+      "尽快地开发自然资源，以促进生产发展",
+      "要保护自然生态环境，减少环境污染"
+    ],
+    "correctAnswers": [
+      "合理地开发自然资源，减少资源浪费",
+      "不要破坏生态平衡，要保护人和自然的协调关系",
+      "要保护自然生态环境，减少环境污染"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-6",
+    "chapter": 3,
+    "position": 106,
+    "selectionMode": "MULTIPLE",
+    "stem": "社会意识的相对独立性表现为：（）",
+    "options": [
+      "与社会存在发展的不同步性",
+      "对社会存在具有能动的反作用",
+      "社会意识各形式具有历史的继承性",
+      "社会意识各形式之间相互作用和影响"
+    ],
+    "correctAnswers": [
+      "与社会存在发展的不同步性",
+      "对社会存在具有能动的反作用",
+      "社会意识各形式具有历史的继承性",
+      "社会意识各形式之间相互作用和影响"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-7",
+    "chapter": 3,
+    "position": 107,
+    "selectionMode": "MULTIPLE",
+    "stem": "18世纪，经济上落后的法国在哲学上和政治思想领域方面取得的成就，超过了当时经济上先进的英国，这表明：（）",
+    "options": [
+      "社会意识的发展不依赖社会经济",
+      "社会存在并不决定社会意识",
+      "社会意识具有相对独立性",
+      "社会意识和经济的发展并不是完全对应的"
+    ],
+    "correctAnswers": [
+      "社会意识具有相对独立性",
+      "社会意识和经济的发展并不是完全对应的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-8",
+    "chapter": 3,
+    "position": 108,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思说：“无论哪一种社会形态，在它所能容纳的全部生产力发挥出来以前，是决不会灭亡的；而新的更高的生产关系，在它存在的物质条件在旧社会的胞胎里成熟以前，是决不会出现的。”这段话说明：（）",
+    "options": [
+      "生产力的发展是促使社会形态更替的最终原因",
+      "一种新的生产关系的产生需要客观的物质条件的成熟",
+      "无论哪一种社会形态，当它还能够促进生产力发展时，是不会灭亡的",
+      "社会形态总是具体的、历史的"
+    ],
+    "correctAnswers": [
+      "生产力的发展是促使社会形态更替的最终原因",
+      "一种新的生产关系的产生需要客观的物质条件的成熟",
+      "无论哪一种社会形态，当它还能够促进生产力发展时，是不会灭亡的",
+      "社会形态总是具体的、历史的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-9",
+    "chapter": 3,
+    "position": 109,
+    "selectionMode": "MULTIPLE",
+    "stem": "在下列社会现象中，属于上层建筑的有：（）",
+    "options": [
+      "生产资料所有制形式",
+      "政治法律制度",
+      "国家政权",
+      "社会意识形态"
+    ],
+    "correctAnswers": [
+      "政治法律制度",
+      "国家政权",
+      "社会意识形态"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-10",
+    "chapter": 3,
+    "position": 110,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列事物或现象中属于意识形态的有：（）",
+    "options": [
+      "费尔巴哈的哲学著作《基督教的本质》",
+      "达尔文的生物进化论",
+      "邓小平法律思想",
+      "达芬奇艺术思想"
+    ],
+    "correctAnswers": [
+      "费尔巴哈的哲学著作《基督教的本质》",
+      "邓小平法律思想",
+      "达芬奇艺术思想"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-11",
+    "chapter": 3,
+    "position": 111,
+    "selectionMode": "MULTIPLE",
+    "stem": "关于国家，正确的说法有：（）",
+    "options": [
+      "国家是阶级矛盾不可调和的产物",
+      "国家的实质是一个阶级统治另一个阶级的工具",
+      "国家是一种具有政治统治和社会管理职能的有组织的力量",
+      "国家会随着与社会的完全统一而消亡"
+    ],
+    "correctAnswers": [
+      "国家是阶级矛盾不可调和的产物",
+      "国家的实质是一个阶级统治另一个阶级的工具",
+      "国家是一种具有政治统治和社会管理职能的有组织的力量",
+      "国家会随着与社会的完全统一而消亡"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-12",
+    "chapter": 3,
+    "position": 112,
+    "selectionMode": "MULTIPLE",
+    "stem": "关于政治统治与社会职能的关系，正确的说法是：（）",
+    "options": [
+      "政治统治与社会管理职能是完全独立的",
+      "政治统治是以执行社会职能为基础",
+      "当国家管理社会生活时并没有失去其阶级统治的性质",
+      "国家成为政治统治工具时实际已经在起着管理社会生活的作用"
+    ],
+    "correctAnswers": [
+      "政治统治是以执行社会职能为基础",
+      "当国家管理社会生活时并没有失去其阶级统治的性质",
+      "国家成为政治统治工具时实际已经在起着管理社会生活的作用"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-13",
+    "chapter": 3,
+    "position": 113,
+    "selectionMode": "MULTIPLE",
+    "stem": "上层建筑对经济基础的能动作用表现在：（）",
+    "options": [
+      "它为自己的经济基础服务",
+      "它要排除自己经济基础的对立物",
+      "它要促进自己经济基础的形成、巩固和发展",
+      "它决定自己所服务的经济基础的性质"
+    ],
+    "correctAnswers": [
+      "它为自己的经济基础服务",
+      "它要排除自己经济基础的对立物",
+      "它要促进自己经济基础的形成、巩固和发展"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-14",
+    "chapter": 3,
+    "position": 114,
+    "selectionMode": "MULTIPLE",
+    "stem": "从社会发展的主体选择性的角度看，中国人民走上社会主义道路，其原因在于：（）",
+    "options": [
+      "社会主义符合中国人民根本利益的要求",
+      "在历史进程中没有多种道路可供人们选择",
+      "中国人民在国际交往中受到俄国十月社会主义革命的历史启示",
+      "中国共产党对历史必然性及本国国情的正确把握"
+    ],
+    "correctAnswers": [
+      "社会主义符合中国人民根本利益的要求",
+      "中国人民在国际交往中受到俄国十月社会主义革命的历史启示",
+      "中国共产党对历史必然性及本国国情的正确把握"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-15",
+    "chapter": 3,
+    "position": 115,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思指出：“一个社会即使探索到了本身运动的自然规律，……它还是既不能跳过也不能用法令取消自然的发展阶段。但是它能缩短和减轻分娩的痛苦。”这表明：（）",
+    "options": [
+      "人类社会的发展是合规律性与合目的性的统一",
+      "社会发展过程与自然界演变过程一样都是自发的",
+      "人的自觉选择在社会发展中具有重要作用",
+      "人类总体历史进程是不可超越的"
+    ],
+    "correctAnswers": [
+      "人类社会的发展是合规律性与合目的性的统一",
+      "人的自觉选择在社会发展中具有重要作用",
+      "人类总体历史进程是不可超越的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-16",
+    "chapter": 3,
+    "position": 116,
+    "selectionMode": "MULTIPLE",
+    "stem": "构成社会发展动力系统因素的有：（）",
+    "options": [
+      "阶级斗争",
+      "科学技术",
+      "社会革命和社会改革",
+      "社会基本矛盾"
+    ],
+    "correctAnswers": [
+      "阶级斗争",
+      "科学技术",
+      "社会革命和社会改革",
+      "社会基本矛盾"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-17",
+    "chapter": 3,
+    "position": 117,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思主义认为，阶级斗争是：（）",
+    "options": [
+      "阶级对立社会发展的根本动力",
+      "阶级对立社会发展的直接动力",
+      "阶级社会新旧社会制度更替的杠杆",
+      "被统治阶级迫使统治阶级作出某些让步的手段"
+    ],
+    "correctAnswers": [
+      "阶级对立社会发展的直接动力",
+      "阶级社会新旧社会制度更替的杠杆",
+      "被统治阶级迫使统治阶级作出某些让步的手段"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-18",
+    "chapter": 3,
+    "position": 118,
+    "selectionMode": "MULTIPLE",
+    "stem": "恩格斯提出的无产阶级斗争的基本形式有：（）",
+    "options": [
+      "理论斗争",
+      "自觉斗争",
+      "经济斗争",
+      "政治斗争"
+    ],
+    "correctAnswers": [
+      "理论斗争",
+      "经济斗争",
+      "政治斗争"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-19",
+    "chapter": 3,
+    "position": 119,
+    "selectionMode": "MULTIPLE",
+    "stem": "关于社会改革，正确的说法有：（）",
+    "options": [
+      "改革是同一社会形态发展过程中的量变过程",
+      "改革是统治阶级为了巩固和完善自己建立的社会制度而采取的革新举措",
+      "改革只在社会主义社会里存在",
+      "改革是解决社会基本矛盾的重要手段"
+    ],
+    "correctAnswers": [
+      "改革是同一社会形态发展过程中的量变过程",
+      "改革是统治阶级为了巩固和完善自己建立的社会制度而采取的革新举措",
+      "改革是解决社会基本矛盾的重要手段"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-20",
+    "chapter": 3,
+    "position": 120,
+    "selectionMode": "MULTIPLE",
+    "stem": "关于社会革命与社会改革的区别，下列说法正确的是：（）",
+    "options": [
+      "前者是社会发展中质的飞跃，后者是社会发展中的量变或部分质变",
+      "前者的根源是阶段斗争，后者的根源是社会基本矛盾",
+      "前者是革命阶级发动的，后者是统治阶级组织和领导的",
+      "前者破坏生产力的发展，后者促进生产力的发展"
+    ],
+    "correctAnswers": [
+      "前者是社会发展中质的飞跃，后者是社会发展中的量变或部分质变",
+      "前者是革命阶级发动的，后者是统治阶级组织和领导的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-21",
+    "chapter": 3,
+    "position": 121,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列有关历史创造者的观点中，属于唯物史观的有：（）",
+    "options": [
+      "尊重社会发展规律与尊重人民群众历史主体地位是一致的",
+      "历史活动是群众的事业",
+      "人们自己创造自己的历史",
+      "人们总是在既定条件下创造历史"
+    ],
+    "correctAnswers": [
+      "尊重社会发展规律与尊重人民群众历史主体地位是一致的",
+      "历史活动是群众的事业",
+      "人们自己创造自己的历史",
+      "人们总是在既定条件下创造历史"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-22",
+    "chapter": 3,
+    "position": 122,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思说，人的本质“在其现实性上，它是一切社会关系的总和”。其内涵有：（）",
+    "options": [
+      "人的本质是具体的、历史的",
+      "人的本质在于人的社会性",
+      "人的本质是自由",
+      "人的本质形成于人的各种社会关系中"
+    ],
+    "correctAnswers": [
+      "人的本质是具体的、历史的",
+      "人的本质在于人的社会性",
+      "人的本质形成于人的各种社会关系中"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-3-multiple-23",
+    "chapter": 3,
+    "position": 123,
+    "selectionMode": "MULTIPLE",
+    "stem": "人民群众是历史的创造者，具体表现在：（）",
+    "options": [
+      "人民群众是物质财富的创造者",
+      "人民群众是精神财富的创造者",
+      "人民群众的各种活动都能推动社会进步",
+      "人民群众是实现社会变革的决定力量"
+    ],
+    "correctAnswers": [
+      "人民群众是物质财富的创造者",
+      "人民群众是精神财富的创造者",
+      "人民群众是实现社会变革的决定力量"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-1",
+    "chapter": 4,
+    "position": 1,
+    "selectionMode": "SINGLE",
+    "stem": "人类社会发展至今有两种基本经济形态：（）",
+    "options": [
+      "自然经济和商品经济",
+      "市场经济和商品经济",
+      "计划经济和市场经济",
+      "自然经济和产品经济"
+    ],
+    "correctAnswers": [
+      "自然经济和商品经济"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-2",
+    "chapter": 4,
+    "position": 2,
+    "selectionMode": "SINGLE",
+    "stem": "商品是：（）",
+    "options": [
+      "一切物品",
+      "一切有用的物品",
+      "用于满足人们需要的劳动产品",
+      "用来交换的有用的劳动产品"
+    ],
+    "correctAnswers": [
+      "用来交换的有用的劳动产品"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-3",
+    "chapter": 4,
+    "position": 3,
+    "selectionMode": "SINGLE",
+    "stem": "商品的二因素是：（）",
+    "options": [
+      "使用价值和交换价值",
+      "使用价值和价值",
+      "价值和交换价值",
+      "价值和价格"
+    ],
+    "correctAnswers": [
+      "使用价值和价值"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-4",
+    "chapter": 4,
+    "position": 4,
+    "selectionMode": "SINGLE",
+    "stem": "一定社会财富的物质内容由：（）",
+    "options": [
+      "使用价值构成",
+      "交换价值构成",
+      "价值构成",
+      "货币构成"
+    ],
+    "correctAnswers": [
+      "使用价值构成"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-5",
+    "chapter": 4,
+    "position": 5,
+    "selectionMode": "SINGLE",
+    "stem": "不同的商品之所以能按一定的量的比例相交换，其原因在于它们：（）",
+    "options": [
+      "有不同的使用价值",
+      "可以满足人们不同的需要",
+      "都是具体劳动的产物",
+      "都凝结了一般人类劳动"
+    ],
+    "correctAnswers": [
+      "都凝结了一般人类劳动"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-6",
+    "chapter": 4,
+    "position": 6,
+    "selectionMode": "SINGLE",
+    "stem": "商品价值在本质上体现了：（）",
+    "options": [
+      "一般人类劳动",
+      "抽象劳动",
+      "具体劳动",
+      "生产者之间的一定的社会关系"
+    ],
+    "correctAnswers": [
+      "生产者之间的一定的社会关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-7",
+    "chapter": 4,
+    "position": 7,
+    "selectionMode": "SINGLE",
+    "stem": "形成商品使用价值的是生产商品的：（）",
+    "options": [
+      "劳动",
+      "时间",
+      "具体劳动",
+      "抽象劳动"
+    ],
+    "correctAnswers": [
+      "具体劳动"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-8",
+    "chapter": 4,
+    "position": 8,
+    "selectionMode": "SINGLE",
+    "stem": "形成商品价值实体的是生产商品的：（）",
+    "options": [
+      "劳动",
+      "时间",
+      "具体劳动",
+      "抽象劳动"
+    ],
+    "correctAnswers": [
+      "抽象劳动"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-9",
+    "chapter": 4,
+    "position": 9,
+    "selectionMode": "SINGLE",
+    "stem": "形成商品价值的抽象劳动是：（）",
+    "options": [
+      "脑力劳动",
+      "各种形式不同的劳动",
+      "体力劳动",
+      "无差别的一般人类劳动"
+    ],
+    "correctAnswers": [
+      "无差别的一般人类劳动"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-10",
+    "chapter": 4,
+    "position": 10,
+    "selectionMode": "SINGLE",
+    "stem": "商品使用价值和价值的关系是：（）",
+    "options": [
+      "没有使用价值的东西就不会有价值",
+      "没有价值的东西就不会有使用价值",
+      "没有使用价值的东西也有价值",
+      "有使用价值的东西就一定有价值"
+    ],
+    "correctAnswers": [
+      "没有使用价值的东西就不会有价值"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-11",
+    "chapter": 4,
+    "position": 11,
+    "selectionMode": "SINGLE",
+    "stem": "马克思指出：“如果物没有用，那么其中包含的劳动也就没有用，不能算作劳动，因此不形成价值。”这段话说明：（）",
+    "options": [
+      "价值的存在以物的有用性为前提",
+      "价值的存在与物的有用性互为前提",
+      "只要物是有用的，它就有价值",
+      "物越是有用就越有价值"
+    ],
+    "correctAnswers": [
+      "价值的存在以物的有用性为前提"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-12",
+    "chapter": 4,
+    "position": 12,
+    "selectionMode": "SINGLE",
+    "stem": "马克思说：“一切商品对它们的所有者是非使用价值，对它们的非所有者是使用价值。”这句话表明：（）",
+    "options": [
+      "有使用价值的不一定有价值",
+      "商品不可能有使用价值又有价值",
+      "商品所有者同时获得使用价值和价值",
+      "商品是使用价值和价值的对立统一"
+    ],
+    "correctAnswers": [
+      "商品是使用价值和价值的对立统一"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-13",
+    "chapter": 4,
+    "position": 13,
+    "selectionMode": "SINGLE",
+    "stem": "商品的二因素是由：（）",
+    "options": [
+      "劳动生产率决定的",
+      "劳动时间的二重性决定的",
+      "生产商品的劳动二重性决定的",
+      "劳动的复杂程度决定的"
+    ],
+    "correctAnswers": [
+      "生产商品的劳动二重性决定的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-15",
+    "chapter": 4,
+    "position": 15,
+    "selectionMode": "SINGLE",
+    "stem": "具体劳动和抽象劳动是：（）",
+    "options": [
+      "两种劳动",
+      "两次劳动",
+      "两个过程的劳动",
+      "同一劳动过程的两个方面"
+    ],
+    "correctAnswers": [
+      "同一劳动过程的两个方面"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-16",
+    "chapter": 4,
+    "position": 16,
+    "selectionMode": "SINGLE",
+    "stem": "生产商品的劳动分具体劳动和抽象劳动，其中具体劳动的作用是：（）",
+    "options": [
+      "创造新价值",
+      "创造剩余价值",
+      "创造必然价值",
+      "创造使用价值"
+    ],
+    "correctAnswers": [
+      "创造使用价值"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-17",
+    "chapter": 4,
+    "position": 17,
+    "selectionMode": "SINGLE",
+    "stem": "商品价值量取决于：（）",
+    "options": [
+      "货币量",
+      "使用价值的量",
+      "商品的有用程度",
+      "生产商品的劳动量"
+    ],
+    "correctAnswers": [
+      "生产商品的劳动量"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-18",
+    "chapter": 4,
+    "position": 18,
+    "selectionMode": "SINGLE",
+    "stem": "商品价值量是由：（）",
+    "options": [
+      "商品的供求状况决定的",
+      "生产商品的劳动时间决定的",
+      "生产商品的个别劳动时间决定的",
+      "生产商品的社会必要劳动时间决定的"
+    ],
+    "correctAnswers": [
+      "生产商品的社会必要劳动时间决定的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-19",
+    "chapter": 4,
+    "position": 19,
+    "selectionMode": "SINGLE",
+    "stem": "衡量商品价值量的劳动时间是：（）",
+    "options": [
+      "必要劳动时间",
+      "剩余劳动时间",
+      "个别劳动时间",
+      "社会必要劳动时间"
+    ],
+    "correctAnswers": [
+      "社会必要劳动时间"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-20",
+    "chapter": 4,
+    "position": 20,
+    "selectionMode": "SINGLE",
+    "stem": "社会必要劳动时间是在现有的社会正常生产条件下，在社会平均劳动熟练程度和劳动强度下制造某种使用价值所需要的劳动时间，它是以：（）",
+    "options": [
+      "具体劳动为尺度的",
+      "简单劳动为尺度的",
+      "复杂劳动为尺度的",
+      "个别劳动为尺度的"
+    ],
+    "correctAnswers": [
+      "简单劳动为尺度的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-21",
+    "chapter": 4,
+    "position": 21,
+    "selectionMode": "SINGLE",
+    "stem": "商品的价值量由生产商品的社会必要劳动时间决定，它是在：（）",
+    "options": [
+      "同类商品的生产者之间的竞争中实现的",
+      "不同商品的生产者之间的竞争中实现的",
+      "商品的生产者和消费者之间的竞争中实现的",
+      "商品的生产者和销售者之间的竞争中实现的"
+    ],
+    "correctAnswers": [
+      "同类商品的生产者之间的竞争中实现的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-22",
+    "chapter": 4,
+    "position": 22,
+    "selectionMode": "SINGLE",
+    "stem": "商品生产者要获得更多收益必须使生产商品的：（）",
+    "options": [
+      "个别劳动时间等于倍加的社会必要劳动时间",
+      "个别劳动时间等于社会必要劳动时间",
+      "个别劳动时间大于社会必要劳动时间",
+      "个别劳动时间小于社会必要劳动时间"
+    ],
+    "correctAnswers": [
+      "个别劳动时间小于社会必要劳动时间"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-23",
+    "chapter": 4,
+    "position": 23,
+    "selectionMode": "SINGLE",
+    "stem": "商品经济是以交换为目的而进行生产的经济形式，它的基本规律是：（）",
+    "options": [
+      "价值规律",
+      "剩余价值规律",
+      "竞争规律",
+      "生产力决定生产关系的规律"
+    ],
+    "correctAnswers": [
+      "价值规律"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-24",
+    "chapter": 4,
+    "position": 24,
+    "selectionMode": "SINGLE",
+    "stem": "简单商品经济的基本矛盾是：（）",
+    "options": [
+      "使用价值和价值的矛盾",
+      "具体劳动和抽象劳动的矛盾",
+      "私人劳动和社会劳动的矛盾",
+      "个别劳动时间和社会必要劳动时间的矛盾"
+    ],
+    "correctAnswers": [
+      "私人劳动和社会劳动的矛盾"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-25",
+    "chapter": 4,
+    "position": 25,
+    "selectionMode": "SINGLE",
+    "stem": "货币转化为资本的决定性条件是：（）",
+    "options": [
+      "货币是一般等价物",
+      "生产资料可以买卖",
+      "劳动力成为商品",
+      "资本主义市场的形成"
+    ],
+    "correctAnswers": [
+      "劳动力成为商品"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-26",
+    "chapter": 4,
+    "position": 26,
+    "selectionMode": "SINGLE",
+    "stem": "劳动力成为商品是：（）",
+    "options": [
+      "一切社会共同存在的现象",
+      "私有制社会共同存在的现象",
+      "商品经济社会共同存在的现象",
+      "资本主义社会特有的现象"
+    ],
+    "correctAnswers": [
+      "资本主义社会特有的现象"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-27",
+    "chapter": 4,
+    "position": 27,
+    "selectionMode": "SINGLE",
+    "stem": "劳动力商品使用价值的特殊性表现在，它在使用过程中：（）",
+    "options": [
+      "随着使用价值的消失，价值也消失",
+      "能转移自身价值",
+      "能保持自身价值",
+      "能创造出比自身价值更大的价值"
+    ],
+    "correctAnswers": [
+      "能创造出比自身价值更大的价值"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-29",
+    "chapter": 4,
+    "position": 29,
+    "selectionMode": "SINGLE",
+    "stem": "能准确反映资本家对工人剥削程度的因素是：（）",
+    "options": [
+      "工人工资的高低",
+      "工人劳动时间的长短",
+      "工人劳动强度的大小",
+      "剩余价值率的高低"
+    ],
+    "correctAnswers": [
+      "剩余价值率的高低"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-30",
+    "chapter": 4,
+    "position": 30,
+    "selectionMode": "SINGLE",
+    "stem": "剩余价值率反映的是：（）",
+    "options": [
+      "不变资本的价值增殖程度",
+      "资本家对工人的剥削程度",
+      "固定资本的价值增殖程度",
+      "预付资本的价值增殖程度"
+    ],
+    "correctAnswers": [
+      "资本家对工人的剥削程度"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-32",
+    "chapter": 4,
+    "position": 32,
+    "selectionMode": "SINGLE",
+    "stem": "资本主义生产方式的绝对规律是：（）",
+    "options": [
+      "剩余价值规律",
+      "价值规律",
+      "平均利润规律",
+      "竞争规律"
+    ],
+    "correctAnswers": [
+      "剩余价值规律"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-33",
+    "chapter": 4,
+    "position": 33,
+    "selectionMode": "SINGLE",
+    "stem": "“纺纱机是纺棉花的机器。只有在一定的关系下，它才成为资本。”可见，资本从本质上讲是：（）",
+    "options": [
+      "厂房",
+      "机器",
+      "原材料",
+      "体现在物上的资本主义生产关系"
+    ],
+    "correctAnswers": [
+      "体现在物上的资本主义生产关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-34",
+    "chapter": 4,
+    "position": 34,
+    "selectionMode": "SINGLE",
+    "stem": "马克思区分不变资本和可变资本的依据是：（）",
+    "options": [
+      "资本在价值形成过程中的不同作用",
+      "资本在剩余价值生产中的不同作用",
+      "资本价值转移的不同方式",
+      "资本价值周转的不同方式"
+    ],
+    "correctAnswers": [
+      "资本在剩余价值生产中的不同作用"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-35",
+    "chapter": 4,
+    "position": 35,
+    "selectionMode": "SINGLE",
+    "stem": "马克思把在剩余价值生产中以生产资料形式存在的资本称为：（）",
+    "options": [
+      "预付资本",
+      "不变资本",
+      "可变资本",
+      "固定资本"
+    ],
+    "correctAnswers": [
+      "不变资本"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-36",
+    "chapter": 4,
+    "position": 36,
+    "selectionMode": "SINGLE",
+    "stem": "用来购买劳动力的资本称为：（）",
+    "options": [
+      "不变资本",
+      "可变资本",
+      "固定资本",
+      "货币资本"
+    ],
+    "correctAnswers": [
+      "可变资本"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-37",
+    "chapter": 4,
+    "position": 37,
+    "selectionMode": "SINGLE",
+    "stem": "生产成本掩盖了资本主义的剥削，是因为抹杀了：（）",
+    "options": [
+      "不变资本和可变资本的区别",
+      "固定资本和流动资本的区别",
+      "劳动资料和劳动对象的区别",
+      "劳动和劳动力的区别"
+    ],
+    "correctAnswers": [
+      "不变资本和可变资本的区别"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-38",
+    "chapter": 4,
+    "position": 38,
+    "selectionMode": "SINGLE",
+    "stem": "以劳动力形式存在的那部分资本被称为可变资本是因为：（）",
+    "options": [
+      "它的价值会转移到产品中去",
+      "它的价值不仅会发生转移，而且会自行增殖",
+      "劳动力仅能创造出相当于自身价值的价值",
+      "劳动力不仅能创造出自身价值，还创造出剩余价值"
+    ],
+    "correctAnswers": [
+      "劳动力不仅能创造出自身价值，还创造出剩余价值"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-39",
+    "chapter": 4,
+    "position": 39,
+    "selectionMode": "SINGLE",
+    "stem": "生产剩余价值的两种基本方法是：（）",
+    "options": [
+      "绝对剩余价值生产和相对剩余价值生产",
+      "绝对剩余价值生产和超额剩余价值生产",
+      "一般剩余价值生产和特殊剩余价值生产",
+      "相对剩余价值生产和超额剩余价值生产"
+    ],
+    "correctAnswers": [
+      "绝对剩余价值生产和相对剩余价值生产"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-40",
+    "chapter": 4,
+    "position": 40,
+    "selectionMode": "SINGLE",
+    "stem": "促使资本家竞相改进技术的直接动因是：（）",
+    "options": [
+      "降低劳动力的价值",
+      "追逐超额剩余价值",
+      "获取绝对剩余价值",
+      "获取相对剩余价值"
+    ],
+    "correctAnswers": [
+      "追逐超额剩余价值"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-41",
+    "chapter": 4,
+    "position": 41,
+    "selectionMode": "SINGLE",
+    "stem": "超额剩余价值是企业：（）",
+    "options": [
+      "商品的个别价值低于社会价值的差额",
+      "商品的价值与生产成本的差额",
+      "工人必要劳动创造的全部价值",
+      "工人剩余劳动创造的全部价值"
+    ],
+    "correctAnswers": [
+      "商品的个别价值低于社会价值的差额"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-42",
+    "chapter": 4,
+    "position": 42,
+    "selectionMode": "SINGLE",
+    "stem": "超额剩余价值的源泉是：（）",
+    "options": [
+      "本企业工人的剩余劳动",
+      "本企业工人的必要劳动",
+      "别的企业工人的剩余劳动",
+      "先进的机器设备"
+    ],
+    "correctAnswers": [
+      "本企业工人的剩余劳动"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-43",
+    "chapter": 4,
+    "position": 43,
+    "selectionMode": "SINGLE",
+    "stem": "相对剩余价值的获得是：（）",
+    "options": [
+      "个别企业提高劳动生产率的结果",
+      "一个生产部门提高劳动生产率的结果",
+      "企业劳动生产率高于部门平均劳动生产率的结果",
+      "整个社会劳动生产率提高的结果"
+    ],
+    "correctAnswers": [
+      "整个社会劳动生产率提高的结果"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-44",
+    "chapter": 4,
+    "position": 44,
+    "selectionMode": "SINGLE",
+    "stem": "资本家普遍获得相对剩余价值是：（）",
+    "options": [
+      "单个资本家采用先进技术降低商品个别价值的结果",
+      "单个资本家压低劳动力价值缩短工人必要劳动时间的结果",
+      "资本家延长工人劳动时间增加工人剩余劳动时间的结果",
+      "各个资本家追求超额剩余价值的结果"
+    ],
+    "correctAnswers": [
+      "各个资本家追求超额剩余价值的结果"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-45",
+    "chapter": 4,
+    "position": 45,
+    "selectionMode": "SINGLE",
+    "stem": "绝对剩余价值生产和相对剩余价值生产的主要区别是：（）",
+    "options": [
+      "前者是靠延长工作日取得的，后者是靠提高社会劳动生产率取得的",
+      "前者是靠提高社会劳动生产率取得的，后者是靠延长工作日取得的",
+      "前者是靠缩短工人必要劳动时间取得的，后者是靠延长工人必要劳动时间取得的",
+      "前者是以技术进步为条件的，后者是以技术不变为条件的"
+    ],
+    "correctAnswers": [
+      "前者是靠延长工作日取得的，后者是靠提高社会劳动生产率取得的"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-46",
+    "chapter": 4,
+    "position": 46,
+    "selectionMode": "SINGLE",
+    "stem": "假设原来工作日为8小时，其中必要劳动时间为4小时，剩余劳动时间为4小时，若使劳动时间延长至10小时，则剩余价值率就会：（）",
+    "options": [
+      "从100%增加到150％",
+      "不变",
+      "从100%增加到120％",
+      "从100%增加到200％"
+    ],
+    "correctAnswers": [
+      "从100%增加到150％"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-47",
+    "chapter": 4,
+    "position": 47,
+    "selectionMode": "SINGLE",
+    "stem": "某企业工作日为8小时，原来的必要劳动时间为4小时。现在工作日长度不变，而将必要劳动时间从4小时缩短到3小时，那么企业的剩余价值率就会：（）",
+    "options": [
+      "从100%增加到150%",
+      "从100%增加到167%",
+      "从100%增加到175%",
+      "从100%增加到200%"
+    ],
+    "correctAnswers": [
+      "从100%增加到167%"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-48",
+    "chapter": 4,
+    "position": 48,
+    "selectionMode": "SINGLE",
+    "stem": "资本积累就是：（）",
+    "options": [
+      "投资规模的扩大",
+      "生产规模的扩大",
+      "生产能力的提高",
+      "把剩余价值转化为资本"
+    ],
+    "correctAnswers": [
+      "把剩余价值转化为资本"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-49",
+    "chapter": 4,
+    "position": 49,
+    "selectionMode": "SINGLE",
+    "stem": "资本积累的源泉是：（）",
+    "options": [
+      "剩余价值",
+      "剩余劳动",
+      "社会财富",
+      "不变资本"
+    ],
+    "correctAnswers": [
+      "剩余价值"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-50",
+    "chapter": 4,
+    "position": 50,
+    "selectionMode": "SINGLE",
+    "stem": "资本主义再生产的特征是：（）",
+    "options": [
+      "简单再生产",
+      "扩大再生产",
+      "简单再生产和扩大再生产同步进行",
+      "简单再生产和扩大再生产交替进行"
+    ],
+    "correctAnswers": [
+      "扩大再生产"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-51",
+    "chapter": 4,
+    "position": 51,
+    "selectionMode": "SINGLE",
+    "stem": "对资本主义扩大再生产的分析，可以看出资本积累的实质是：（）",
+    "options": [
+      "资本家靠自己的劳动所得发家致富",
+      "资本家靠节衣缩食发家致富",
+      "资本家靠辛勤劳动发家致富",
+      "资本家靠把无偿占有的剩余价值转化为资本再榨取更多的剩余价值而发家致富"
+    ],
+    "correctAnswers": [
+      "资本家靠把无偿占有的剩余价值转化为资本再榨取更多的剩余价值而发家致富"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-52",
+    "chapter": 4,
+    "position": 52,
+    "selectionMode": "SINGLE",
+    "stem": "资本主义再生产过程的实质是：（）",
+    "options": [
+      "劳动过程和价值形成过程的统一",
+      "劳动过程和价值增殖过程的统一",
+      "物质资料再生产与资本主义生产关系再生产的统一",
+      "物质资料再生产与劳动力再生产的统一"
+    ],
+    "correctAnswers": [
+      "物质资料再生产与资本主义生产关系再生产的统一"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-53",
+    "chapter": 4,
+    "position": 53,
+    "selectionMode": "SINGLE",
+    "stem": "资本的技术构成是指由生产技术水平决定的：（）",
+    "options": [
+      "固定资本和流动资本的比例",
+      "固定资本和劳动力的比例",
+      "不变资本和可变资本的比例",
+      "生产资料和劳动力的比例"
+    ],
+    "correctAnswers": [
+      "生产资料和劳动力的比例"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-54",
+    "chapter": 4,
+    "position": 54,
+    "selectionMode": "SINGLE",
+    "stem": "资本价值构成是指：（）",
+    "options": [
+      "不变资本与可变资本的比例",
+      "固定资本和流动资本的比例",
+      "购买原料的价值与购买劳动力价值的比例",
+      "劳动力转移的生产资料价值和新创造的价值的比例"
+    ],
+    "correctAnswers": [
+      "不变资本与可变资本的比例"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-single-55",
+    "chapter": 4,
+    "position": 55,
+    "selectionMode": "SINGLE",
+    "stem": "资本主义基本矛盾是：（）",
+    "options": [
+      "生产与需要的矛盾",
+      "无产阶级和资产阶级的矛盾",
+      "生产力和生产关系之间的矛盾",
+      "生产社会化和生产资料资本主义私人占有的矛盾"
+    ],
+    "correctAnswers": [
+      "生产社会化和生产资料资本主义私人占有的矛盾"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-1",
+    "chapter": 4,
+    "position": 101,
+    "selectionMode": "MULTIPLE",
+    "stem": "商品经济得以产生的历史条件有：（）",
+    "options": [
+      "自然分工",
+      "社会分工",
+      "交换产生",
+      "生产资料和劳动产品属于不同的所有者"
+    ],
+    "correctAnswers": [
+      "社会分工",
+      "生产资料和劳动产品属于不同的所有者"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-2",
+    "chapter": 4,
+    "position": 102,
+    "selectionMode": "MULTIPLE",
+    "stem": "自然经济的基本特征是：（）",
+    "options": [
+      "以社会分工为基础",
+      "以商品生产为目的",
+      "自给自足的经济",
+      "以简单再生产为特征的经济"
+    ],
+    "correctAnswers": [
+      "自给自足的经济",
+      "以简单再生产为特征的经济"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-3",
+    "chapter": 4,
+    "position": 103,
+    "selectionMode": "MULTIPLE",
+    "stem": "商品经济作为劳动联系的一种经济形式，其特点在于：（）",
+    "options": [
+      "生产的直接目的是自给自足",
+      "生产的目的是为了进行交换",
+      "劳动联系是通过商品交换而实现的",
+      "以社会分工和生产专业化为基础"
+    ],
+    "correctAnswers": [
+      "生产的目的是为了进行交换",
+      "劳动联系是通过商品交换而实现的",
+      "以社会分工和生产专业化为基础"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-4",
+    "chapter": 4,
+    "position": 104,
+    "selectionMode": "MULTIPLE",
+    "stem": "商品所具有的特征是：（）",
+    "options": [
+      "能满足人们某种需要的物品",
+      "人们劳动的产品",
+      "为满足他人或社会需要而生产的产品",
+      "通过有代价的交换方式来满足人们需要的产品"
+    ],
+    "correctAnswers": [
+      "能满足人们某种需要的物品",
+      "人们劳动的产品",
+      "为满足他人或社会需要而生产的产品",
+      "通过有代价的交换方式来满足人们需要的产品"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-5",
+    "chapter": 4,
+    "position": 105,
+    "selectionMode": "MULTIPLE",
+    "stem": "商品的二因素是：（）",
+    "options": [
+      "使用价值",
+      "交换价值",
+      "价值",
+      "价格"
+    ],
+    "correctAnswers": [
+      "使用价值",
+      "价值"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-6",
+    "chapter": 4,
+    "position": 106,
+    "selectionMode": "MULTIPLE",
+    "stem": "商品的使用价值是：（）",
+    "options": [
+      "能满足人的某种需要的属性",
+      "构成社会财富的物质内容",
+      "交换价值的物质承担者",
+      "价值的表现形式"
+    ],
+    "correctAnswers": [
+      "能满足人的某种需要的属性",
+      "构成社会财富的物质内容",
+      "交换价值的物质承担者"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-7",
+    "chapter": 4,
+    "position": 107,
+    "selectionMode": "MULTIPLE",
+    "stem": "商品的价值是：（）",
+    "options": [
+      "凝结在商品中的无差别的一般人类劳动",
+      "商品的社会属性，反映商品生产者之间的社会关系",
+      "交换价值的基础",
+      "商品的本质属性"
+    ],
+    "correctAnswers": [
+      "凝结在商品中的无差别的一般人类劳动",
+      "商品的社会属性，反映商品生产者之间的社会关系",
+      "交换价值的基础",
+      "商品的本质属性"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-8",
+    "chapter": 4,
+    "position": 108,
+    "selectionMode": "MULTIPLE",
+    "stem": "一切商品都包含着使用价值和价值二因素，商品是使用价值和价值的统一。这表明：（）",
+    "options": [
+      "缺少使用价值和价值任何一方面，都不能成为商品",
+      "没有使用价值就没有价值",
+      "有使用价值，但不是劳动产品，也不是商品",
+      "有使用价值，也是劳动产品，但只是供生产者自己消费，也不是商品"
+    ],
+    "correctAnswers": [
+      "缺少使用价值和价值任何一方面，都不能成为商品",
+      "没有使用价值就没有价值",
+      "有使用价值，但不是劳动产品，也不是商品",
+      "有使用价值，也是劳动产品，但只是供生产者自己消费，也不是商品"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-9",
+    "chapter": 4,
+    "position": 109,
+    "selectionMode": "MULTIPLE",
+    "stem": "商品的价值和使用价值的关系：（）",
+    "options": [
+      "任何商品必须同时具有使用价值和价值两个因素",
+      "要获得商品的价值，就必须放弃商品的使用价值，反之亦然",
+      "两者是对立统一的",
+      "使用价值是价值的物质承担者，价值寓于使用价值之中"
+    ],
+    "correctAnswers": [
+      "任何商品必须同时具有使用价值和价值两个因素",
+      "要获得商品的价值，就必须放弃商品的使用价值，反之亦然",
+      "两者是对立统一的",
+      "使用价值是价值的物质承担者，价值寓于使用价值之中"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-10",
+    "chapter": 4,
+    "position": 110,
+    "selectionMode": "MULTIPLE",
+    "stem": "使用价值、交换价值、价值三者之间的关系是：（）",
+    "options": [
+      "使用价值是交换价值和价值的物质承担者",
+      "交换价值和价值寓于使用价值之中",
+      "价值是交换价值的基础和内容",
+      "交换价值是价值的表现形式"
+    ],
+    "correctAnswers": [
+      "使用价值是交换价值和价值的物质承担者",
+      "交换价值和价值寓于使用价值之中",
+      "价值是交换价值的基础和内容",
+      "交换价值是价值的表现形式"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-11",
+    "chapter": 4,
+    "position": 111,
+    "selectionMode": "MULTIPLE",
+    "stem": "价值和交换价值的本质联系是：（）",
+    "options": [
+      "价值是交换价值的物质承担者",
+      "价值是交换价值的基础",
+      "价值是交换价值的表现形式",
+      "交换价值是价值的表现形式"
+    ],
+    "correctAnswers": [
+      "价值是交换价值的基础",
+      "交换价值是价值的表现形式"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-12",
+    "chapter": 4,
+    "position": 112,
+    "selectionMode": "MULTIPLE",
+    "stem": "生产商品的劳动二重性是：（）",
+    "options": [
+      "具体劳动",
+      "社会劳动",
+      "抽象劳动",
+      "私人劳动"
+    ],
+    "correctAnswers": [
+      "具体劳动",
+      "抽象劳动"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-13",
+    "chapter": 4,
+    "position": 113,
+    "selectionMode": "MULTIPLE",
+    "stem": "具体劳动和抽象劳动的区别是：（）",
+    "options": [
+      "不同的具体劳动有质的不同，抽象劳动没有质的差别",
+      "具体劳动是体力劳动，抽象劳动是脑力劳动",
+      "具体劳动反映人与自然的关系，抽象劳动反映商品生产者的社会关系",
+      "具体劳动不是使用价值的唯一源泉，抽象劳动是价值的唯一源泉"
+    ],
+    "correctAnswers": [
+      "不同的具体劳动有质的不同，抽象劳动没有质的差别",
+      "具体劳动反映人与自然的关系，抽象劳动反映商品生产者的社会关系",
+      "具体劳动不是使用价值的唯一源泉，抽象劳动是价值的唯一源泉"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-14",
+    "chapter": 4,
+    "position": 114,
+    "selectionMode": "MULTIPLE",
+    "stem": "商品的价值量：（）",
+    "options": [
+      "由体现在商品中的劳动量来计量",
+      "在同类商品生产者的竞争中实现的",
+      "取决于生产商品时所耗费的社会必要劳动时间",
+      "随着劳动生产率的变化而变化"
+    ],
+    "correctAnswers": [
+      "由体现在商品中的劳动量来计量",
+      "在同类商品生产者的竞争中实现的",
+      "取决于生产商品时所耗费的社会必要劳动时间",
+      "随着劳动生产率的变化而变化"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-15",
+    "chapter": 4,
+    "position": 115,
+    "selectionMode": "MULTIPLE",
+    "stem": "单位商品的价值量和生产这种商品的：（）",
+    "options": [
+      "劳动生产率成正比",
+      "社会必要劳动时间成正比",
+      "劳动生产率成反比",
+      "社会必要劳动时间成反比"
+    ],
+    "correctAnswers": [
+      "社会必要劳动时间成正比",
+      "劳动生产率成反比"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-16",
+    "chapter": 4,
+    "position": 116,
+    "selectionMode": "MULTIPLE",
+    "stem": "价值规律的内容和要求是：（）",
+    "options": [
+      "商品的价值量由生产商品的社会必要劳动时间决定",
+      "商品交换以商品的价值量为基础",
+      "商品交换必须实行等价交换",
+      "商品价格围绕商品价值自发波动"
+    ],
+    "correctAnswers": [
+      "商品的价值量由生产商品的社会必要劳动时间决定",
+      "商品交换以商品的价值量为基础",
+      "商品交换必须实行等价交换",
+      "商品价格围绕商品价值自发波动"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-17",
+    "chapter": 4,
+    "position": 117,
+    "selectionMode": "MULTIPLE",
+    "stem": "价值规律在私有制商品经济中的作用主要表现为：（）",
+    "options": [
+      "自发地调节社会资源的配置",
+      "自觉地促进社会生产关系变革",
+      "自发地刺激社会生产力的发展",
+      "自发地调节社会收入的分配"
+    ],
+    "correctAnswers": [
+      "自发地调节社会资源的配置",
+      "自发地刺激社会生产力的发展",
+      "自发地调节社会收入的分配"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-18",
+    "chapter": 4,
+    "position": 118,
+    "selectionMode": "MULTIPLE",
+    "stem": "简单商品经济的基本矛盾是私人劳动和社会劳动的矛盾。这是因为：（）",
+    "options": [
+      "它是商品经济其它一切矛盾的基础",
+      "它决定着商品生产者的命运",
+      "它是决定和影响价格的重要因素",
+      "它决定着商品经济的本质及其发展过程"
+    ],
+    "correctAnswers": [
+      "它是商品经济其它一切矛盾的基础",
+      "它决定着商品生产者的命运",
+      "它决定着商品经济的本质及其发展过程"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-19",
+    "chapter": 4,
+    "position": 119,
+    "selectionMode": "MULTIPLE",
+    "stem": "劳动力成为商品的两个基本条件：（）更多大工学习考试资料加QQ：DLUT0911",
+    "options": [
+      "劳动者是自由人，能把自己的劳动力当作商品支配",
+      "劳动者没有别的商品可出卖，没有实现自己的劳动力所必需的物质条件",
+      "工人与资本家的关系是自由平等的关系",
+      "资本家占有生产资料"
+    ],
+    "correctAnswers": [
+      "劳动者是自由人，能把自己的劳动力当作商品支配",
+      "劳动者没有别的商品可出卖，没有实现自己的劳动力所必需的物质条件"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-20",
+    "chapter": 4,
+    "position": 120,
+    "selectionMode": "MULTIPLE",
+    "stem": "劳动力的价值包括：（）",
+    "options": [
+      "维护自身生存必需的生活资料的价值",
+      "劳动者家属必需的生活资料的价值",
+      "劳动者接受教育和训练所支出的费用",
+      "劳动者实际需要的生活资料的价值"
+    ],
+    "correctAnswers": [
+      "维护自身生存必需的生活资料的价值",
+      "劳动者家属必需的生活资料的价值",
+      "劳动者接受教育和训练所支出的费用"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-21",
+    "chapter": 4,
+    "position": 121,
+    "selectionMode": "MULTIPLE",
+    "stem": "资本主义生产过程：（）",
+    "options": [
+      "生产出新的使用价值",
+      "转移生产资料价值",
+      "再生产出劳动力价值并创造剩余价值",
+      "再生产出耗费的原材料价值"
+    ],
+    "correctAnswers": [
+      "生产出新的使用价值",
+      "转移生产资料价值",
+      "再生产出劳动力价值并创造剩余价值"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-22",
+    "chapter": 4,
+    "position": 122,
+    "selectionMode": "MULTIPLE",
+    "stem": "剩余价值：（）",
+    "options": [
+      "是工人在剩余劳动时间内创造的价值",
+      "是资本家全部预付资本所带来的收益",
+      "是资本主义生产的根本目的",
+      "体现了资本家对工人的剥削关系"
+    ],
+    "correctAnswers": [
+      "是工人在剩余劳动时间内创造的价值",
+      "是资本主义生产的根本目的",
+      "体现了资本家对工人的剥削关系"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-23",
+    "chapter": 4,
+    "position": 123,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列对资本的理解正确的应当是：（）",
+    "options": [
+      "资本是带来剩余价值的价值",
+      "资本就是生产资料",
+      "资本不是静止物，而是一种运动",
+      "资本是一个历史范畴"
+    ],
+    "correctAnswers": [
+      "资本是带来剩余价值的价值",
+      "资本不是静止物，而是一种运动",
+      "资本是一个历史范畴"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-24",
+    "chapter": 4,
+    "position": 124,
+    "selectionMode": "MULTIPLE",
+    "stem": "可变资本是资本主义生产过程中：（）",
+    "options": [
+      "价值转移到新产品中去的资本",
+      "以劳动力形式存在的资本",
+      "价值发生增殖的资本",
+      "价值量不变的资本"
+    ],
+    "correctAnswers": [
+      "以劳动力形式存在的资本",
+      "价值发生增殖的资本"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-25",
+    "chapter": 4,
+    "position": 125,
+    "selectionMode": "MULTIPLE",
+    "stem": "不变资本是资本主义生产过程中：（）",
+    "options": [
+      "其价值转移到新产品中去的资本",
+      "以生产资料形式存在的资本",
+      "价值发生增殖的资本",
+      "价值量不变的资本"
+    ],
+    "correctAnswers": [
+      "其价值转移到新产品中去的资本",
+      "以生产资料形式存在的资本",
+      "价值量不变的资本"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-26",
+    "chapter": 4,
+    "position": 126,
+    "selectionMode": "MULTIPLE",
+    "stem": "反映资本家对工人的剥削程度的比率公式是：（）",
+    "options": [
+      "剩余劳动与必要劳动的比率",
+      "剩余劳动时间与必要劳动时间的比率",
+      "剩余价值与可变资本的比率",
+      "剩余价值与全部预付资本的比率"
+    ],
+    "correctAnswers": [
+      "剩余劳动与必要劳动的比率",
+      "剩余劳动时间与必要劳动时间的比率",
+      "剩余价值与可变资本的比率"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-27",
+    "chapter": 4,
+    "position": 127,
+    "selectionMode": "MULTIPLE",
+    "stem": "相对剩余价值生产是通过下列办法实现的：（）",
+    "options": [
+      "缩短必要劳动时间，降低劳动力商品价值",
+      "降低生活资料价值",
+      "提高全社会劳动生产率",
+      "延长工人劳动时间"
+    ],
+    "correctAnswers": [
+      "缩短必要劳动时间，降低劳动力商品价值",
+      "降低生活资料价值",
+      "提高全社会劳动生产率"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-28",
+    "chapter": 4,
+    "position": 128,
+    "selectionMode": "MULTIPLE",
+    "stem": "相对剩余价值同超额剩余价值的关系是：（）",
+    "options": [
+      "超额剩余价值生产是变相的相对剩余价值生产",
+      "超额剩余价值、相对剩余价值的产生都要求劳动生产率的提高",
+      "超额剩余价值通常是暂时的，而相对剩余价值是比较持久的",
+      "超额剩余价值为少数资本家所获得，相对剩余价值为整个资本家阶级普遍获得"
+    ],
+    "correctAnswers": [
+      "超额剩余价值生产是变相的相对剩余价值生产",
+      "超额剩余价值、相对剩余价值的产生都要求劳动生产率的提高",
+      "超额剩余价值通常是暂时的，而相对剩余价值是比较持久的",
+      "超额剩余价值为少数资本家所获得，相对剩余价值为整个资本家阶级普遍获得"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-29",
+    "chapter": 4,
+    "position": 129,
+    "selectionMode": "MULTIPLE",
+    "stem": "在资本主义制度下，社会劳动生产率的提高会导致：（）",
+    "options": [
+      "商品价值下降",
+      "劳动力价值下降",
+      "必要劳动时间缩短",
+      "相对剩余价值增加"
+    ],
+    "correctAnswers": [
+      "商品价值下降",
+      "劳动力价值下降",
+      "必要劳动时间缩短",
+      "相对剩余价值增加"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-30",
+    "chapter": 4,
+    "position": 130,
+    "selectionMode": "MULTIPLE",
+    "stem": "二战后，发达资本主义国家工人工作日有所缩短，这表明：（）",
+    "options": [
+      "对工人剥削程度有所减轻",
+      "劳动生产率明显提高",
+      "必要劳动时间大为缩短",
+      "相对剩余价值成为主要剥削形式"
+    ],
+    "correctAnswers": [
+      "劳动生产率明显提高",
+      "必要劳动时间大为缩短",
+      "相对剩余价值成为主要剥削形式"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-4-multiple-31",
+    "chapter": 4,
+    "position": 131,
+    "selectionMode": "MULTIPLE",
+    "stem": "资本积累规模的大小取决于：（）",
+    "options": [
+      "对工人的剥削程度",
+      "资本家垫付资本的大小",
+      "所用资本和所费资本之间的差额",
+      "劳动生产率的高低"
+    ],
+    "correctAnswers": [
+      "对工人的剥削程度",
+      "资本家垫付资本的大小",
+      "所用资本和所费资本之间的差额",
+      "劳动生产率的高低"
+    ],
+    "sourceName": "马原机考题库"
+  },
+  {
+    "id": "mayuan-exam-f5e00186d4e4b797",
+    "chapter": 5,
+    "position": 1,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义哲学所实现的革命变革意味着（）",
+    "options": [
+      "科学的哲学体系最终的完成",
+      "哲学发展达到顶峰",
+      "人类终于摆脱了相对真理",
+      "开辟了发展真理的新道路"
+    ],
+    "correctAnswers": [
+      "开辟了发展真理的新道路"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-13c7e16e8fc7ca46",
+    "chapter": 5,
+    "position": 2,
+    "selectionMode": "SINGLE",
+    "stem": "马克思、恩格斯在创立自己哲学的过程中，对待黑格尔的辩证法和费尔巴哈的唯物主义采取了正确的科学的态度。这种态度是（）",
+    "options": [
+      "全盘否定和抛弃",
+      "全盘肯定和继承",
+      "把二者结合起来",
+      "批判地继承"
+    ],
+    "correctAnswers": [
+      "批判地继承"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-cd4e2793e170540b",
+    "chapter": 5,
+    "position": 3,
+    "selectionMode": "SINGLE",
+    "stem": "《坛经》中记载：“时有风吹幡动，一僧曰幡动，一僧曰风动，议论不已.惠能进曰：“不是风动，不是幡动，仁者心动.”这段话表明惠能关于运动观的基本观点是：（）",
+    "options": [
+      "运动是物质的根本属性",
+      "运动和物质是不可分割的",
+      "精神运动是物质运动的一种形式",
+      "精神是运动的主体"
+    ],
+    "correctAnswers": [
+      "精神是运动的主体"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-c70179b589df8d6b",
+    "chapter": 5,
+    "position": 4,
+    "selectionMode": "SINGLE",
+    "stem": "世界上本没有鬼，可是人们能画出牛头马面人身等各种各样的鬼的图形来，这仍然表明（）",
+    "options": [
+      "意识的内容来自人脑",
+      "意识的内容来自主观能动性",
+      "意识的内容来自人的思维活动",
+      "意识的内容来自外部世界"
+    ],
+    "correctAnswers": [
+      "意识的内容来自外部世界"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-04b3d254347983b8",
+    "chapter": 5,
+    "position": 5,
+    "selectionMode": "SINGLE",
+    "stem": "所谓意识是“客观存在的主观映像”是指（）",
+    "options": [
+      "意识是客观精神和主观感觉的产物",
+      "意识是沟通客观和主观的桥梁",
+      "意识的形式是客观的，而它的内容和源泉是主观的",
+      "意识的内容和源泉是客观的，而它的形式是主观的"
+    ],
+    "correctAnswers": [
+      "意识的内容和源泉是客观的，而它的形式是主观的"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-a8bced396efb7b01",
+    "chapter": 5,
+    "position": 6,
+    "selectionMode": "SINGLE",
+    "stem": "“近朱者赤，近墨者黑”。这句话强调的是（）",
+    "options": [
+      "内因是事物变化的根据",
+      "外部条件对事物发展有重要影响",
+      "外因通过内因而起作用",
+      "内因和外因共同推动事物发展"
+    ],
+    "correctAnswers": [
+      "外部条件对事物发展有重要影响"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-e3edf3ab4a9c910d",
+    "chapter": 5,
+    "position": 7,
+    "selectionMode": "SINGLE",
+    "stem": "辩证法所要回答的是（）",
+    "options": [
+      "世界的本原是什么的问题",
+      "世界的本质是什么的问题",
+      "世界的状况是怎么样的问题",
+      "世界是否可知的问题"
+    ],
+    "correctAnswers": [
+      "世界的本质是什么的问题"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-1fa369d2064d59e0",
+    "chapter": 5,
+    "position": 8,
+    "selectionMode": "SINGLE",
+    "stem": "资本主义工资，本质上是资本家支付给工人的（）",
+    "options": [
+      "剩余劳动的报酬",
+      "劳动力的价值或价格",
+      "全部劳动的报酬",
+      "实际劳动的价格"
+    ],
+    "correctAnswers": [
+      "劳动力的价值或价格"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-4372874d19fa0816",
+    "chapter": 5,
+    "position": 9,
+    "selectionMode": "SINGLE",
+    "stem": "各国垄断组织从经济上瓜分世界产生了（）",
+    "options": [
+      "国家垄断资本主义",
+      "国际垄断同盟",
+      "金融资本和金融寡头",
+      "殖民地和宗主国"
+    ],
+    "correctAnswers": [
+      "国际垄断同盟"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-3a40a5964d3a5f92",
+    "chapter": 5,
+    "position": 10,
+    "selectionMode": "SINGLE",
+    "stem": "无产阶级夺取政权的根本目的是（）",
+    "options": [
+      "改变无产阶级及其他劳动群众受剥削、受压迫的地位",
+      "彻底打碎旧的资产阶级国家机器",
+      "解放和促进社会生产力的发展",
+      "实现共产主义"
+    ],
+    "correctAnswers": [
+      "解放和促进社会生产力的发展"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-bfb886aacc6b603e",
+    "chapter": 5,
+    "position": 11,
+    "selectionMode": "MULTIPLE",
+    "stem": "形而上学唯物主义物质观的主要缺陷在于（）",
+    "options": [
+      "把物质归结为某种“不可分”的实物粒子",
+      "把原子的属性看成为物质的一般属性",
+      "把特殊的物质形态认为是物质的一般",
+      "混淆了自然科学的物质结构理论同哲学物质范畴的界限",
+      "割裂了自然界和人类社会的物质统一性"
+    ],
+    "correctAnswers": [
+      "把物质归结为某种“不可分”的实物粒子",
+      "把原子的属性看成为物质的一般属性",
+      "把特殊的物质形态认为是物质的一般",
+      "混淆了自然科学的物质结构理论同哲学物质范畴的界限",
+      "割裂了自然界和人类社会的物质统一性"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-984553028e894b09",
+    "chapter": 5,
+    "position": 12,
+    "selectionMode": "MULTIPLE",
+    "stem": "辩证法的总特征要求人们（）",
+    "options": [
+      "用具体的历史的观点观察事物",
+      "用整体性的观点观察事物",
+      "一切以条件、时间、地点为转移",
+      "用变化发展的观点观察事物",
+      "在观察事物时，不要把部分从整体中分离出来加以研究"
+    ],
+    "correctAnswers": [
+      "用具体的历史的观点观察事物",
+      "用整体性的观点观察事物",
+      "一切以条件、时间、地点为转移",
+      "用变化发展的观点观察事物",
+      "在观察事物时，不要把部分从整体中分离出来加以研究"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-83af9d207589bd5e",
+    "chapter": 5,
+    "position": 13,
+    "selectionMode": "MULTIPLE",
+    "stem": "下列说法体现质变与量变关系的有（）",
+    "options": [
+      "九层之台，起于垒土；千里之行，始于足下",
+      "不积跬步，无以至千里；不积小流，无以成江海",
+      "防微杜渐",
+      "拔苗助长",
+      "适可而止"
+    ],
+    "correctAnswers": [
+      "九层之台，起于垒土；千里之行，始于足下",
+      "不积跬步，无以至千里；不积小流，无以成江海",
+      "防微杜渐"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-4a463f37e54272f9",
+    "chapter": 5,
+    "position": 14,
+    "selectionMode": "MULTIPLE",
+    "stem": "当代垄断资本主义国家的生产和技术，在一定时期内仍能迅速发展的原因有（）",
+    "options": [
+      "垄断的统治并没有消除竞争",
+      "新科技革命的推动",
+      "垄断价格作用的加强",
+      "对第三世界国家的不等价交换",
+      "生产关系的局部调整"
+    ],
+    "correctAnswers": [
+      "垄断的统治并没有消除竞争",
+      "新科技革命的推动",
+      "垄断价格作用的加强",
+      "生产关系的局部调整"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-d088b0c5ddb020d7",
+    "chapter": 5,
+    "position": 15,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义新世界观创立的关键在于马克思确立了（）",
+    "options": [
+      "剩余价值论",
+      "阶级斗争学说",
+      "科学的实践观",
+      "无产阶级历史使命说"
+    ],
+    "correctAnswers": [
+      "科学的实践观"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-5199ccc5bd8f308e",
+    "chapter": 5,
+    "position": 16,
+    "selectionMode": "SINGLE",
+    "stem": "“观念的东西不外是移入人的头脑并在人的头脑中改造过的物质的东西而已。”这个命题表明（）",
+    "options": [
+      "观念的东西和物质的东西没有本质的区别",
+      "人脑是意识的源泉",
+      "意识是客观存在的主观映像",
+      "意识是人脑特有的物质"
+    ],
+    "correctAnswers": [
+      "意识是客观存在的主观映像"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-2fc8850f8f30d65f",
+    "chapter": 5,
+    "position": 17,
+    "selectionMode": "SINGLE",
+    "stem": "唯物辩证法的实质和核心是（）",
+    "options": [
+      "质量互变规律",
+      "否定之否定规律",
+      "对立统一规律",
+      "联系和发展的规律"
+    ],
+    "correctAnswers": [
+      "对立统一规律"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-3bd59262649cf11d",
+    "chapter": 5,
+    "position": 18,
+    "selectionMode": "SINGLE",
+    "stem": "划分唯物史观和唯心史观的根本标准是（）",
+    "options": [
+      "是否承认阶级斗争",
+      "是否承认社会意识的能动作用",
+      "是否承认社会存在决定社会意识",
+      "是否承认社会历史的规律性"
+    ],
+    "correctAnswers": [
+      "是否承认社会存在决定社会意识"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-148bcaf4444974a4",
+    "chapter": 5,
+    "position": 19,
+    "selectionMode": "SINGLE",
+    "stem": "实践作为检验认识真理性的标准，其主要依据是（）",
+    "options": [
+      "它具有客观实在性",
+      "它具有直接现实性",
+      "它具有形式的多样性",
+      "它具有社会历史性"
+    ],
+    "correctAnswers": [
+      "它具有直接现实性"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-95ab26c7c0921bae",
+    "chapter": 5,
+    "position": 20,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义认为，自由是人们（）",
+    "options": [
+      "选择的自由",
+      "对必然的认识和对客观世界的改造",
+      "随心所欲，为所欲为",
+      "摆脱必然性而独立"
+    ],
+    "correctAnswers": [
+      "对必然的认识和对客观世界的改造"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-355d5ec4b3f307bc",
+    "chapter": 5,
+    "position": 21,
+    "selectionMode": "SINGLE",
+    "stem": "人的价值包括两个方面，它们是（）",
+    "options": [
+      "人的经济价值和政治价值",
+      "人的物质价值和精神价值",
+      "人的潜在价值和现实价值",
+      "人的自我价值和社会价值"
+    ],
+    "correctAnswers": [
+      "人的自我价值和社会价值"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-1d0fcebdc1750eee",
+    "chapter": 5,
+    "position": 22,
+    "selectionMode": "SINGLE",
+    "stem": "资本主义基本经济规律是（）",
+    "options": [
+      "剩余价值规律",
+      "价值规律",
+      "平均利润规律",
+      "竞争规律"
+    ],
+    "correctAnswers": [
+      "剩余价值规律"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-5e7582e3038193d0",
+    "chapter": 5,
+    "position": 23,
+    "selectionMode": "SINGLE",
+    "stem": "商品内在的使用价值和价值的矛盾，其完备的外在表现是（）",
+    "options": [
+      "商品与商品之间的对立",
+      "具体劳动与抽象劳动之间的对立",
+      "资本与劳动之间的对立",
+      "商品与货币之间的对立"
+    ],
+    "correctAnswers": [
+      "商品与货币之间的对立"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-5fba98cab566e84c",
+    "chapter": 5,
+    "position": 24,
+    "selectionMode": "SINGLE",
+    "stem": "资本社会化的最高形式是（）",
+    "options": [
+      "垄断资本主义",
+      "国家垄断资本主义",
+      "生产社会化",
+      "经营管理社会化"
+    ],
+    "correctAnswers": [
+      "国家垄断资本主义"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-bc834052cd8bff16",
+    "chapter": 5,
+    "position": 25,
+    "selectionMode": "SINGLE",
+    "stem": "马克思在（）提出了“两个绝不会”。",
+    "options": [
+      "《共产党宣言》",
+      "《哥达纲领批判》",
+      "《〈政治经济学批判〉序言》",
+      "《反杜林论》"
+    ],
+    "correctAnswers": [
+      "《〈政治经济学批判〉序言》"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-106893136ca7947a",
+    "chapter": 5,
+    "position": 26,
+    "selectionMode": "SINGLE",
+    "stem": "社会主义必然代替资本主义的主要依据是（）",
+    "options": [
+      "无产阶级与资产阶级斗争尖锐化",
+      "个别企业有组织生产与整个社会生产无政府状态之间的矛盾",
+      "现代无产阶级的日益壮大",
+      "生产的社会化与资本主义私人占有制之间的矛盾"
+    ],
+    "correctAnswers": [
+      "生产的社会化与资本主义私人占有制之间的矛盾"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-c496e522a2cd7059",
+    "chapter": 5,
+    "position": 27,
+    "selectionMode": "MULTIPLE",
+    "stem": "客观唯心主义者认为（）",
+    "options": [
+      "知识是头脑自生的",
+      "世界的本原是宇宙精神",
+      "“理在事先”",
+      "“存在就是被感知”",
+      "整个世界是客观精神发展的产物"
+    ],
+    "correctAnswers": [
+      "世界的本原是宇宙精神",
+      "“理在事先”",
+      "整个世界是客观精神发展的产物"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-7207ec74110515b1",
+    "chapter": 5,
+    "position": 28,
+    "selectionMode": "MULTIPLE",
+    "stem": "马克思主义认识论认为，主体与客体关系的内涵包括（）",
+    "options": [
+      "实践关系",
+      "主从关系",
+      "认识关系",
+      "审美关系",
+      "价值关系"
+    ],
+    "correctAnswers": [
+      "实践关系",
+      "认识关系",
+      "审美关系",
+      "价值关系"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-ebf16125be8ac033",
+    "chapter": 5,
+    "position": 29,
+    "selectionMode": "MULTIPLE",
+    "stem": "绝对真理和相对真理的辩证关系是指（）",
+    "options": [
+      "相对真理离不开绝对真理，绝对真理可以离开相对真理",
+      "任何真理都是绝对性和相对性的统一",
+      "绝对真理和相对真理相互联结",
+      "绝对真理和相对真理在一定条件下可以相互转化",
+      "绝对真理和相对真理相互包含、相互渗透"
+    ],
+    "correctAnswers": [
+      "任何真理都是绝对性和相对性的统一",
+      "绝对真理和相对真理相互联结",
+      "绝对真理和相对真理在一定条件下可以相互转化",
+      "绝对真理和相对真理相互包含、相互渗透"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-e315eb9e50f7071f",
+    "chapter": 5,
+    "position": 30,
+    "selectionMode": "MULTIPLE",
+    "stem": "价值规律发挥作用的表现形式有（）",
+    "options": [
+      "价格围绕价值上下波动",
+      "价格围绕交换价值上下波动",
+      "价格围绕成本价格上下波动",
+      "市场价格围绕生产价格上下波动",
+      "市场价格围绕垄断价格上下波动"
+    ],
+    "correctAnswers": [
+      "价格围绕价值上下波动",
+      "价格围绕交换价值上下波动"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-47f43996c4162b47",
+    "chapter": 5,
+    "position": 31,
+    "selectionMode": "MULTIPLE",
+    "stem": "社会主义建设的几种主要模式是（）",
+    "options": [
+      "苏联模式",
+      "南斯拉夫模式",
+      "中国特色的社会主义道路",
+      "民主社会主义模式"
+    ],
+    "correctAnswers": [
+      "苏联模式",
+      "南斯拉夫模式",
+      "中国特色的社会主义道路"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-ae7b72e8ef6d7b42",
+    "chapter": 5,
+    "position": 32,
+    "selectionMode": "SINGLE",
+    "stem": "当生产某种商品的社会劳动生产率提高时，在单位时间里（）",
+    "options": [
+      "生产的使用价值量增加，单个商品的价值量上升",
+      "生产的使用价值量增加，单个商品的价值量下降",
+      "生产的使用价值量减少，单个商品的价值量不变",
+      "生产的使用价值量不变，单个商品的价值量不变"
+    ],
+    "correctAnswers": [
+      "生产的使用价值量增加，单个商品的价值量下降"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-bee3e6fbc301916c",
+    "chapter": 5,
+    "position": 33,
+    "selectionMode": "SINGLE",
+    "stem": "经济全球化的实质决定了他的发展必然是（）",
+    "options": [
+      "有利于所有国家",
+      "有利于社会主义国家",
+      "有利于发展中国家",
+      "有利于发达资本主义国家"
+    ],
+    "correctAnswers": [
+      "有利于发达资本主义国家"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-a9e9a0c166a8c34c",
+    "chapter": 5,
+    "position": 34,
+    "selectionMode": "SINGLE",
+    "stem": "社会主义的根本任务是（）",
+    "options": [
+      "进行阶级斗争",
+      "改革生产资料所有制",
+      "进行政治体制改革、经济体制改革",
+      "解放生产力、发展生产力"
+    ],
+    "correctAnswers": [
+      "解放生产力、发展生产力"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-dfcea0d3195e332b",
+    "chapter": 5,
+    "position": 35,
+    "selectionMode": "SINGLE",
+    "stem": "无产阶级解放斗争的最终目标是（）",
+    "options": [
+      "建立社会主义国家",
+      "实现共产主义",
+      "消灭剥削",
+      "消除贫困"
+    ],
+    "correctAnswers": [
+      "实现共产主义"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-46e1f6b210ec11f9",
+    "chapter": 5,
+    "position": 36,
+    "selectionMode": "MULTIPLE",
+    "stem": "垄断资本主义的发展向社会主义过渡准备了物质条件，主要表现在（）",
+    "options": [
+      "生产全面社会化",
+      "管理日益社会化",
+      "工会组织日益社会化",
+      "资本日益社会化",
+      "社会保障日益社会化"
+    ],
+    "correctAnswers": [
+      "生产全面社会化",
+      "管理日益社会化",
+      "资本日益社会化"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-a5bfd5f5e71c9958",
+    "chapter": 5,
+    "position": 37,
+    "selectionMode": "MULTIPLE",
+    "stem": "空想社会主义的发展经历了哪些阶段（）",
+    "options": [
+      "16—17世纪早期空想社会主义",
+      "18世纪空想平均共产主义",
+      "19世纪批判的空想社会主义",
+      "不成熟、不科学的空想社会主义"
+    ],
+    "correctAnswers": [
+      "16—17世纪早期空想社会主义",
+      "18世纪空想平均共产主义",
+      "19世纪批判的空想社会主义"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-b576187e5646d949",
+    "chapter": 5,
+    "position": 38,
+    "selectionMode": "SINGLE",
+    "stem": "马克思主义哲学和具体科学的关系是（）",
+    "options": [
+      "共性和个性的关系",
+      "整体和部分的关系",
+      "代替和被代替的关系",
+      "理性认识和感性认识的关系"
+    ],
+    "correctAnswers": [
+      "共性和个性的关系"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-3ab00988fb57c676",
+    "chapter": 5,
+    "position": 39,
+    "selectionMode": "SINGLE",
+    "stem": "彻底的唯物主义一元论的根本要求是（）",
+    "options": [
+      "承认世界是多样性的统一",
+      "承认物质对意识的根源性",
+      "坚持一切从实际出发",
+      "反对一切形式的二元论"
+    ],
+    "correctAnswers": [
+      "坚持一切从实际出发"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-3d865d8ab88cc7e1",
+    "chapter": 5,
+    "position": 40,
+    "selectionMode": "SINGLE",
+    "stem": "唯物辩证法的否定之否定规律揭示了事物发展的（）",
+    "options": [
+      "方向和道路",
+      "形式和状态",
+      "结构和功能",
+      "源泉和动力"
+    ],
+    "correctAnswers": [
+      "方向和道路"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-8676cf162c2835da",
+    "chapter": 5,
+    "position": 41,
+    "selectionMode": "SINGLE",
+    "stem": "“防微杜渐”的哲学依据是（）",
+    "options": [
+      "对立统一规律",
+      "否定之否定规律",
+      "量质互变规律",
+      "矛盾普遍性和特殊性辨证关系原理"
+    ],
+    "correctAnswers": [
+      "量质互变规律"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-2c8c5d0659d7c1f9",
+    "chapter": 5,
+    "position": 42,
+    "selectionMode": "SINGLE",
+    "stem": "一种认识是不是真理，要看它（）",
+    "options": [
+      "能否满足人的需要",
+      "能否被多数人认可",
+      "能否付诸实践",
+      "能否在实践中最终取得预期效果"
+    ],
+    "correctAnswers": [
+      "能否在实践中最终取得预期效果"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-54366cf2b594e2c2",
+    "chapter": 5,
+    "position": 43,
+    "selectionMode": "SINGLE",
+    "stem": "认识论就是反映论，这是（）",
+    "options": [
+      "一切唯物主义的共同原则",
+      "唯心主义和唯物主义都承认的",
+      "是可知论坚持的原则",
+      "一切不可知论都坚持的共同原则"
+    ],
+    "correctAnswers": [
+      "是可知论坚持的原则"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-4bff8f58099b87ab",
+    "chapter": 5,
+    "position": 44,
+    "selectionMode": "SINGLE",
+    "stem": "下列各组社会意识诸形式中，全部属于意识形态范围的是（）",
+    "options": [
+      "自然科学、道德、宗教",
+      "法律思想、逻辑学、宗教",
+      "政治思想、艺术、语言学",
+      "法律思想、哲学、宗教"
+    ],
+    "correctAnswers": [
+      "法律思想、哲学、宗教"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-80e646b460c0b8cc",
+    "chapter": 5,
+    "position": 45,
+    "selectionMode": "SINGLE",
+    "stem": "人的本质在于（）",
+    "options": [
+      "人有智慧、有文化",
+      "它是社会关系的总和",
+      "它能自觉地创造历史",
+      "它在任何社会都具有阶级性"
+    ],
+    "correctAnswers": [
+      "它是社会关系的总和"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-c21a053ee0e729ab",
+    "chapter": 5,
+    "position": 46,
+    "selectionMode": "SINGLE",
+    "stem": "推动人类社会发展的最深刻的原因是（）",
+    "options": [
+      "生产关系的变革",
+      "生产力的发展",
+      "上层建筑的变革",
+      "社会形态的更替"
+    ],
+    "correctAnswers": [
+      "生产力的发展"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-287e9ca3613e1bb9",
+    "chapter": 5,
+    "position": 47,
+    "selectionMode": "SINGLE",
+    "stem": "资本主义经济危机周期性的物质基础是（）",
+    "options": [
+      "生产的日益社会化",
+      "大规模的固定资本更新",
+      "国内有效需求的扩大",
+      "生产集中程度的提高"
+    ],
+    "correctAnswers": [
+      "大规模的固定资本更新"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-e48ab6446216266f",
+    "chapter": 5,
+    "position": 48,
+    "selectionMode": "SINGLE",
+    "stem": "资本主义由自由竞争进入垄断阶段，最根本的标志在于（）",
+    "options": [
+      "垄断代替自由竞争在经济生活中占统治地位",
+      "资本输出代替商品输出在经济生活中占统治地位",
+      "银行资本代替工业资本在经济生活中占统治地位",
+      "国家垄断代替私人垄断在经济生活中占统治地位"
+    ],
+    "correctAnswers": [
+      "垄断代替自由竞争在经济生活中占统治地位"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-01c572cc15a8bc79",
+    "chapter": 5,
+    "position": 49,
+    "selectionMode": "SINGLE",
+    "stem": "社会主义实现由空想到科学发展的标志是（）",
+    "options": [
+      "《共产党宣言》的发表",
+      "“共产主义者同盟”的建立",
+      "空想社会主义理想的破灭",
+      "无产阶级革命的胜利"
+    ],
+    "correctAnswers": [
+      "《共产党宣言》的发表"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-0432635aa2bd233c",
+    "chapter": 5,
+    "position": 50,
+    "selectionMode": "MULTIPLE",
+    "stem": "在下列命题中，属于客观唯心主义哲学观点的是（）",
+    "options": [
+      "世界统一于存在",
+      "世界是观念的集合",
+      "世界是绝对观念的异化",
+      "世界是上帝意志的创造物",
+      "物是感觉的复合."
+    ],
+    "correctAnswers": [
+      "世界是绝对观念的异化",
+      "世界是上帝意志的创造物"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-7ef060515987d03c",
+    "chapter": 5,
+    "position": 51,
+    "selectionMode": "MULTIPLE",
+    "stem": "造成意识主观性的差异是（）",
+    "options": [
+      "人的先天因素的差异",
+      "人所处的社会环境的差异性",
+      "人的实践经验的差异",
+      "意识对象的差异",
+      "人的立场、世界观的差异"
+    ],
+    "correctAnswers": [
+      "人的先天因素的差异",
+      "人所处的社会环境的差异性",
+      "人的实践经验的差异",
+      "人的立场、世界观的差异"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-e31a5a91094e8d42",
+    "chapter": 5,
+    "position": 52,
+    "selectionMode": "MULTIPLE",
+    "stem": "私人垄断资本主义向国家垄断资本主义过渡（）",
+    "options": [
+      "是资本主义生产社会化的客观要求",
+      "是资本主义基本矛盾发展的必然结果",
+      "在一定程度上促进了资本主义生产的发展",
+      "能够从根本上解决资本主义的基本矛盾",
+      "能够消除资本主义生产的无政府状态"
+    ],
+    "correctAnswers": [
+      "是资本主义生产社会化的客观要求",
+      "是资本主义基本矛盾发展的必然结果",
+      "在一定程度上促进了资本主义生产的发展"
+    ],
+    "sourceName": "大工复习试卷"
+  },
+  {
+    "id": "mayuan-exam-680ea0e8f0026ee5",
+    "chapter": 5,
+    "position": 53,
+    "selectionMode": "MULTIPLE",
+    "stem": "无产阶级政党的领导主要是（）",
+    "options": [
+      "政治领导",
+      "组织领导",
+      "思想领导",
+      "集体领导"
+    ],
+    "correctAnswers": [
+      "政治领导",
+      "组织领导",
+      "思想领导"
+    ],
+    "sourceName": "大工复习试卷"
+  }
+]
